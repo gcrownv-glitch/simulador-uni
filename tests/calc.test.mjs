@@ -201,3 +201,17 @@ test('IEN UNI: cutoffs & reach computation across 34 careers', () => {
   const gauge = computeGaugeMetrics({ score: 13.5, projected: 14.2, lo: 12.0, avg: 13.0, hi: 14.5 });
   assert.ok(gauge.bandLeft >= 0 && gauge.bandWidth > 0 && gauge.scorePct >= 0 && gauge.scorePct <= 100);
 });
+
+test('Pattern ML & Cross-Modality datasets satisfy integrity invariants', () => {
+  const pat = loadJson('pattern_predictions.json');
+  const mc = loadJson('modality_correlations.json');
+
+  assert.ok(pat.mlValidation.rocAucEnsemble >= 0.7);
+  assert.equal(pat.plan10Dias.length, 10);
+  assert.ok(pat.topics.length >= 240);
+  assert.ok(pat.topics.every((t) => t.ien2027Prob >= 0 && t.ien2027Prob <= 100));
+
+  assert.equal(Object.keys(mc.careerForecasts).length, 34);
+  assert.ok(mc.microdataRowsAnalyzed > 60000);
+  assert.ok(mc.pairwiseCorrelations.every((c) => c.pearsonR == null || (c.pearsonR >= -1 && c.pearsonR <= 1)));
+});

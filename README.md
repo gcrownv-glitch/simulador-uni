@@ -14,6 +14,11 @@ Aplicación web estática (sin dependencias ni build step) inspirada en la Calcu
 4. **Archivo de Exámenes Pasados IEN UNI (2007–2027)**:
    - **47 documentos** organizados y filtrables por año, tipo (`Examen`, `Solucionario`, `Claves`) y fuente (`Oficial UNI`, `Saco Oliveros`, `ASEUNI`, `Delta`, `Pamer`, `Logical`, `Nostradamus`).
    - Acceso directo a la carpeta maestra en Google Drive y al simulacro IEN 2027 en línea.
+5. **Predictor IA (`#predictor`) — Patrones ML, Correlación y Plan Express 10 Días**:
+   - **Modelo de recurrencia temática** (`LogisticRegression + RandomForestClassifier` entrenado causalmente sobre CEPRE-UNI 2.º Parcial 13 ciclos y Examen Final 8 ciclos, alineado con 420 preguntas reales 2026–2027 por TF-IDF): **`ROC-AUC = 0.8601`**, **`Precision@Top-40 = 85.0%`** fuera de muestra.
+   - **Correlación inter-modalidad** sobre **69,434 microdatos oficiales UNI** (`2021-1` a `2026-1`): `Ordinario ↔ CEPRE-UNI r = 0.9636` (`ρ = 0.9126`), `IEN ↔ Ordinario r = 0.5655` (`Δ = +0.889 / 20`).
+   - **Pronóstico de corte IEN 2027-1 por carrera** (`RidgeCV + RandomForestRegressor`, validación Leave-One-Out sobre IEN 2025-1: `MAE = ±1.10 pts / 20` o `±32.9 pts / 600`).
+   - **Plan Express Pareto de 10 días** interactivo con checklist guardado en el navegador.
 
 ---
 
@@ -40,14 +45,19 @@ simulador-uni/
 │   ├── ien_rules.json       # Estructura oficial 60 preguntas IEN, Ordinario y CEPRE
 │   ├── ien_exams.json       # 47 documentos históricos IEN UNI (2007–2027)
 │   ├── ordinario_cutoffs.json
-│   └── cepre_cutoffs.json
+│   ├── cepre_cutoffs.json
+│   ├── pattern_predictions.json  # Temas fijos ML, arquetipos y plan 10 días
+│   └── modality_correlations.json # Correlaciones y pronóstico IEN 2027-1
 ├── docs/
-│   └── IEN_UNI_GUIA.md      # Guía en Markdown con tabla de cortes y exámenes IEN
+│   ├── IEN_UNI_GUIA.md      # Guía en Markdown con tabla de cortes y exámenes IEN
+│   └── ANALISIS_PATRONES_IEN.md # Informe completo de patrones ML y correlaciones
 ├── scripts/
 │   ├── fetch_uni_data.py    # Descarga fuentes públicas oficiales
 │   ├── fetch_datosabiertos.py
+│   ├── fetch_pattern_data.py
+│   ├── train_pattern_models.py # Entrena modelos ML y calcula correlaciones
 │   ├── build_data.py        # Normaliza datasets y genera docs/IEN_UNI_GUIA.md
-│   └── validate_data.py     # Valida integridad de los JSON
+│   └── validate_data.py     # Valida integridad de los 8 JSON
 └── tests/
     └── calc.test.mjs        # Pruebas unitarias (node --test)
 ```

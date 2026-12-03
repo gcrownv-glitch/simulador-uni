@@ -1,0 +1,1034 @@
+{
+  "microdataRowsAnalyzed": 69434,
+  "modalitySummary": [
+    {
+      "modality": "IEN",
+      "postulantesRows": 7403,
+      "ingresantes": 490,
+      "admissionRatePct": 6.62,
+      "min20": 10.0,
+      "mean20": 13.622,
+      "median20": 13.403,
+      "max20": 19.05
+    },
+    {
+      "modality": "ORDINARIO",
+      "postulantesRows": 47748,
+      "ingresantes": 6117,
+      "admissionRatePct": 12.81,
+      "min20": 6.914,
+      "mean20": 12.613,
+      "median20": 12.657,
+      "max20": 20.0
+    },
+    {
+      "modality": "CEPRE-UNI",
+      "postulantesRows": 11422,
+      "ingresantes": 4487,
+      "admissionRatePct": 39.28,
+      "min20": 0.011,
+      "mean20": 12.833,
+      "median20": 12.896,
+      "max20": 18.22
+    },
+    {
+      "modality": "TALENTO BECA 18",
+      "postulantesRows": 434,
+      "ingresantes": 78,
+      "admissionRatePct": 17.97,
+      "min20": 10.006,
+      "mean20": 12.186,
+      "median20": 12.02,
+      "max20": 18.36
+    },
+    {
+      "modality": "PRIMEROS PUESTOS",
+      "postulantesRows": 1145,
+      "ingresantes": 384,
+      "admissionRatePct": 33.54,
+      "min20": 2.024,
+      "mean20": 11.884,
+      "median20": 12.05,
+      "max20": 17.943
+    },
+    {
+      "modality": "OTROS EXTRAORDINARIOS",
+      "postulantesRows": 1282,
+      "ingresantes": 456,
+      "admissionRatePct": 35.57,
+      "min20": 1.753,
+      "mean20": 12.98,
+      "median20": 12.833,
+      "max20": 20.0
+    }
+  ],
+  "regionalIen2023_2024": [
+    {
+      "region": "Lima Met. y Callao",
+      "postulantes": 4927,
+      "ingresantes": 170,
+      "admissionRatePct": 3.45,
+      "meanAdmitted20": 13.908,
+      "minAdmitted20": 10.073
+    },
+    {
+      "region": "Otras Regiones / Lima Prov.",
+      "postulantes": 2318,
+      "ingresantes": 162,
+      "admissionRatePct": 6.99,
+      "meanAdmitted20": 13.26,
+      "minAdmitted20": 10.076
+    }
+  ],
+  "pairwiseCorrelations": [
+    {
+      "modalityA": "IEN",
+      "modalityB": "Ordinario",
+      "nCareers": 29,
+      "pearsonR": 0.5655,
+      "spearmanRho": 0.5576,
+      "pValuePearson": 0.001389,
+      "meanDeltaAminusB": 0.889
+    },
+    {
+      "modalityA": "IEN",
+      "modalityB": "CEPRE-UNI",
+      "nCareers": 29,
+      "pearsonR": 0.4783,
+      "spearmanRho": 0.497,
+      "pValuePearson": 0.008686,
+      "meanDeltaAminusB": -0.239
+    },
+    {
+      "modalityA": "IEN",
+      "modalityB": "Talento Beca 18",
+      "nCareers": 19,
+      "pearsonR": 0.1522,
+      "spearmanRho": 0.0105,
+      "pValuePearson": 0.533939,
+      "meanDeltaAminusB": 0.38
+    },
+    {
+      "modalityA": "IEN",
+      "modalityB": "Primeros Puestos",
+      "nCareers": 27,
+      "pearsonR": 0.1511,
+      "spearmanRho": 0.1648,
+      "pValuePearson": 0.451945,
+      "meanDeltaAminusB": 1.196
+    },
+    {
+      "modalityA": "Ordinario",
+      "modalityB": "CEPRE-UNI",
+      "nCareers": 34,
+      "pearsonR": 0.9636,
+      "spearmanRho": 0.9126,
+      "pValuePearson": 0.0,
+      "meanDeltaAminusB": -1.067
+    },
+    {
+      "modalityA": "Ordinario",
+      "modalityB": "Talento Beca 18",
+      "nCareers": 19,
+      "pearsonR": 0.3918,
+      "spearmanRho": 0.4123,
+      "pValuePearson": 0.097155,
+      "meanDeltaAminusB": -0.424
+    },
+    {
+      "modalityA": "Ordinario",
+      "modalityB": "Primeros Puestos",
+      "nCareers": 30,
+      "pearsonR": 0.2991,
+      "spearmanRho": 0.156,
+      "pValuePearson": 0.108323,
+      "meanDeltaAminusB": 0.509
+    },
+    {
+      "modalityA": "CEPRE-UNI",
+      "modalityB": "Talento Beca 18",
+      "nCareers": 19,
+      "pearsonR": 0.3944,
+      "spearmanRho": 0.414,
+      "pValuePearson": 0.094754,
+      "meanDeltaAminusB": 0.771
+    },
+    {
+      "modalityA": "CEPRE-UNI",
+      "modalityB": "Primeros Puestos",
+      "nCareers": 30,
+      "pearsonR": 0.3315,
+      "spearmanRho": 0.2645,
+      "pValuePearson": 0.073532,
+      "meanDeltaAminusB": 1.613
+    },
+    {
+      "modalityA": "Talento Beca 18",
+      "modalityB": "Primeros Puestos",
+      "nCareers": 17,
+      "pearsonR": 0.1589,
+      "spearmanRho": -0.0662,
+      "pValuePearson": 0.542472,
+      "meanDeltaAminusB": 1.052
+    }
+  ],
+  "cutoffModelValidation": {
+    "description": "Validación temporal Leave-One-Out prediciendo corte real IEN 2025-1 desde ciclos previos IEN + Ordinario + CEPRE-UNI (ensamble RidgeCV + RandomForestRegressor)",
+    "careersEvaluated": 27,
+    "mae20": 1.097,
+    "mae600": 32.9,
+    "r2": 0.3335
+  },
+  "careerForecasts": {
+    "A1": {
+      "code": "A1",
+      "name": "Arquitectura",
+      "faculty": "FAUA",
+      "vacancies2027Total": 25,
+      "vacancies2027": {
+        "lima": 15,
+        "regiones": 10,
+        "beca18": 0
+      },
+      "ienAvgMin20": 10.771,
+      "ienLatestMin20": 10.706,
+      "ordAvgMin20": 11.742,
+      "cepreAvgMin20": 13.234,
+      "becaAvgMin20": 12.699,
+      "ppAvgMin20": 10.889,
+      "predictedIen2027": {
+        "min20": 11.82,
+        "low20": 10.72,
+        "high20": 12.91,
+        "min600": 354.5,
+        "recommendedNetCorrect": 36,
+        "confidence": "alta"
+      }
+    },
+    "A2": {
+      "code": "A2",
+      "name": "Urbanismo",
+      "faculty": "FAUA",
+      "vacancies2027Total": 0,
+      "vacancies2027": {
+        "lima": 0,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": null,
+      "ienLatestMin20": null,
+      "ordAvgMin20": 9.271,
+      "cepreAvgMin20": 10.557,
+      "becaAvgMin20": null,
+      "ppAvgMin20": null,
+      "predictedIen2027": {
+        "min20": 11.74,
+        "low20": 10.26,
+        "high20": 13.22,
+        "min600": 352.1,
+        "recommendedNetCorrect": 36,
+        "confidence": "transferencia"
+      }
+    },
+    "C1": {
+      "code": "C1",
+      "name": "Ingeniería Civil",
+      "faculty": "FIC",
+      "vacancies2027Total": 45,
+      "vacancies2027": {
+        "lima": 25,
+        "regiones": 15,
+        "beca18": 5
+      },
+      "ienAvgMin20": 14.15,
+      "ienLatestMin20": 15.04,
+      "ordAvgMin20": 13.216,
+      "cepreAvgMin20": 14.431,
+      "becaAvgMin20": 10.87,
+      "ppAvgMin20": 11.18,
+      "predictedIen2027": {
+        "min20": 14.21,
+        "low20": 13.12,
+        "high20": 15.31,
+        "min600": 426.4,
+        "recommendedNetCorrect": 43,
+        "confidence": "alta"
+      }
+    },
+    "M3": {
+      "code": "M3",
+      "name": "Ingeniería Mecánica",
+      "faculty": "FIM",
+      "vacancies2027Total": 34,
+      "vacancies2027": {
+        "lima": 18,
+        "regiones": 12,
+        "beca18": 4
+      },
+      "ienAvgMin20": 14.994,
+      "ienLatestMin20": 14.94,
+      "ordAvgMin20": 12.416,
+      "cepreAvgMin20": 13.459,
+      "becaAvgMin20": 12.781,
+      "ppAvgMin20": 9.873,
+      "predictedIen2027": {
+        "min20": 14.22,
+        "low20": 13.12,
+        "high20": 15.32,
+        "min600": 426.6,
+        "recommendedNetCorrect": 43,
+        "confidence": "alta"
+      }
+    },
+    "M4": {
+      "code": "M4",
+      "name": "Ingeniería Mecánica Eléctrica",
+      "faculty": "FIM",
+      "vacancies2027Total": 0,
+      "vacancies2027": {
+        "lima": 0,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 14.08,
+      "ienLatestMin20": 16.753,
+      "ordAvgMin20": 11.899,
+      "cepreAvgMin20": 13.164,
+      "becaAvgMin20": 14.093,
+      "ppAvgMin20": 11.292,
+      "predictedIen2027": {
+        "min20": 14.07,
+        "low20": 12.98,
+        "high20": 15.17,
+        "min600": 422.2,
+        "recommendedNetCorrect": 43,
+        "confidence": "alta"
+      }
+    },
+    "M5": {
+      "code": "M5",
+      "name": "Ingeniería Naval",
+      "faculty": "FIM",
+      "vacancies2027Total": 0,
+      "vacancies2027": {
+        "lima": 0,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 12.56,
+      "ienLatestMin20": 12.56,
+      "ordAvgMin20": 11.233,
+      "cepreAvgMin20": 11.829,
+      "becaAvgMin20": 12.29,
+      "ppAvgMin20": null,
+      "predictedIen2027": {
+        "min20": 12.87,
+        "low20": 11.78,
+        "high20": 13.97,
+        "min600": 386.2,
+        "recommendedNetCorrect": 39,
+        "confidence": "media"
+      }
+    },
+    "M6": {
+      "code": "M6",
+      "name": "Ingeniería Mecatrónica",
+      "faculty": "FIM",
+      "vacancies2027Total": 22,
+      "vacancies2027": {
+        "lima": 14,
+        "regiones": 8,
+        "beca18": 0
+      },
+      "ienAvgMin20": 12.24,
+      "ienLatestMin20": 12.936,
+      "ordAvgMin20": 13.536,
+      "cepreAvgMin20": 14.805,
+      "becaAvgMin20": 12.189,
+      "ppAvgMin20": 10.839,
+      "predictedIen2027": {
+        "min20": 12.97,
+        "low20": 11.87,
+        "high20": 14.07,
+        "min600": 389.1,
+        "recommendedNetCorrect": 39,
+        "confidence": "alta"
+      }
+    },
+    "M7": {
+      "code": "M7",
+      "name": "Ingeniería Aeroespacial",
+      "faculty": "FIM",
+      "vacancies2027Total": 0,
+      "vacancies2027": {
+        "lima": 0,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": null,
+      "ienLatestMin20": null,
+      "ordAvgMin20": 13.162,
+      "cepreAvgMin20": 14.296,
+      "becaAvgMin20": null,
+      "ppAvgMin20": 9.474,
+      "predictedIen2027": {
+        "min20": 13.15,
+        "low20": 11.67,
+        "high20": 14.63,
+        "min600": 394.5,
+        "recommendedNetCorrect": 40,
+        "confidence": "transferencia"
+      }
+    },
+    "N1": {
+      "code": "N1",
+      "name": "Física",
+      "faculty": "FC",
+      "vacancies2027Total": 16,
+      "vacancies2027": {
+        "lima": 10,
+        "regiones": 6,
+        "beca18": 0
+      },
+      "ienAvgMin20": 10.692,
+      "ienLatestMin20": 10.213,
+      "ordAvgMin20": 10.196,
+      "cepreAvgMin20": 11.351,
+      "becaAvgMin20": null,
+      "ppAvgMin20": 10.486,
+      "predictedIen2027": {
+        "min20": 10.9,
+        "low20": 10.0,
+        "high20": 12.0,
+        "min600": 327.1,
+        "recommendedNetCorrect": 33,
+        "confidence": "alta"
+      }
+    },
+    "N2": {
+      "code": "N2",
+      "name": "Matemática",
+      "faculty": "FC",
+      "vacancies2027Total": 18,
+      "vacancies2027": {
+        "lima": 10,
+        "regiones": 6,
+        "beca18": 2
+      },
+      "ienAvgMin20": 11.54,
+      "ienLatestMin20": 11.806,
+      "ordAvgMin20": 9.736,
+      "cepreAvgMin20": 10.261,
+      "becaAvgMin20": null,
+      "ppAvgMin20": 6.407,
+      "predictedIen2027": {
+        "min20": 11.76,
+        "low20": 10.66,
+        "high20": 12.85,
+        "min600": 352.7,
+        "recommendedNetCorrect": 36,
+        "confidence": "alta"
+      }
+    },
+    "N3": {
+      "code": "N3",
+      "name": "Química",
+      "faculty": "FC",
+      "vacancies2027Total": 8,
+      "vacancies2027": {
+        "lima": 8,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 10.947,
+      "ienLatestMin20": 12.126,
+      "ordAvgMin20": 9.25,
+      "cepreAvgMin20": 9.815,
+      "becaAvgMin20": null,
+      "ppAvgMin20": 9.753,
+      "predictedIen2027": {
+        "min20": 11.56,
+        "low20": 10.46,
+        "high20": 12.66,
+        "min600": 346.8,
+        "recommendedNetCorrect": 35,
+        "confidence": "alta"
+      }
+    },
+    "N5": {
+      "code": "N5",
+      "name": "Ingeniería Física",
+      "faculty": "FC",
+      "vacancies2027Total": 8,
+      "vacancies2027": {
+        "lima": 8,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 10.953,
+      "ienLatestMin20": 10.516,
+      "ordAvgMin20": 9.707,
+      "cepreAvgMin20": 10.59,
+      "becaAvgMin20": null,
+      "ppAvgMin20": 7.55,
+      "predictedIen2027": {
+        "min20": 11.2,
+        "low20": 10.1,
+        "high20": 12.3,
+        "min600": 336.0,
+        "recommendedNetCorrect": 34,
+        "confidence": "alta"
+      }
+    },
+    "N6": {
+      "code": "N6",
+      "name": "Ciencia de la Computación",
+      "faculty": "FC",
+      "vacancies2027Total": 25,
+      "vacancies2027": {
+        "lima": 14,
+        "regiones": 8,
+        "beca18": 3
+      },
+      "ienAvgMin20": 11.176,
+      "ienLatestMin20": 12.486,
+      "ordAvgMin20": 11.045,
+      "cepreAvgMin20": 12.667,
+      "becaAvgMin20": null,
+      "ppAvgMin20": 10.246,
+      "predictedIen2027": {
+        "min20": 11.82,
+        "low20": 10.72,
+        "high20": 12.91,
+        "min600": 354.5,
+        "recommendedNetCorrect": 36,
+        "confidence": "alta"
+      }
+    },
+    "L1": {
+      "code": "L1",
+      "name": "Ingeniería Eléctrica",
+      "faculty": "FIEE",
+      "vacancies2027Total": 23,
+      "vacancies2027": {
+        "lima": 12,
+        "regiones": 8,
+        "beca18": 3
+      },
+      "ienAvgMin20": 11.882,
+      "ienLatestMin20": 12.446,
+      "ordAvgMin20": 11.374,
+      "cepreAvgMin20": 12.845,
+      "becaAvgMin20": 11.447,
+      "ppAvgMin20": 11.855,
+      "predictedIen2027": {
+        "min20": 12.26,
+        "low20": 11.17,
+        "high20": 13.36,
+        "min600": 367.9,
+        "recommendedNetCorrect": 37,
+        "confidence": "alta"
+      }
+    },
+    "L2": {
+      "code": "L2",
+      "name": "Ingeniería Electrónica",
+      "faculty": "FIEE",
+      "vacancies2027Total": 23,
+      "vacancies2027": {
+        "lima": 12,
+        "regiones": 8,
+        "beca18": 3
+      },
+      "ienAvgMin20": 11.879,
+      "ienLatestMin20": 11.81,
+      "ordAvgMin20": 11.937,
+      "cepreAvgMin20": 12.844,
+      "becaAvgMin20": 12.099,
+      "ppAvgMin20": 9.37,
+      "predictedIen2027": {
+        "min20": 12.38,
+        "low20": 11.28,
+        "high20": 13.47,
+        "min600": 371.3,
+        "recommendedNetCorrect": 38,
+        "confidence": "alta"
+      }
+    },
+    "L3": {
+      "code": "L3",
+      "name": "Ingeniería de Telecomunicaciones",
+      "faculty": "FIEE",
+      "vacancies2027Total": 10,
+      "vacancies2027": {
+        "lima": 10,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 12.035,
+      "ienLatestMin20": 13.133,
+      "ordAvgMin20": 11.018,
+      "cepreAvgMin20": 12.362,
+      "becaAvgMin20": 12.563,
+      "ppAvgMin20": 11.085,
+      "predictedIen2027": {
+        "min20": 12.53,
+        "low20": 11.44,
+        "high20": 13.63,
+        "min600": 376.0,
+        "recommendedNetCorrect": 38,
+        "confidence": "alta"
+      }
+    },
+    "L4": {
+      "code": "L4",
+      "name": "Ingeniería de Ciberseguridad",
+      "faculty": "FIEE",
+      "vacancies2027Total": 0,
+      "vacancies2027": {
+        "lima": 0,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 11.264,
+      "ienLatestMin20": 11.443,
+      "ordAvgMin20": 11.563,
+      "cepreAvgMin20": 12.922,
+      "becaAvgMin20": 12.186,
+      "ppAvgMin20": 11.686,
+      "predictedIen2027": {
+        "min20": 11.91,
+        "low20": 10.81,
+        "high20": 13.01,
+        "min600": 357.3,
+        "recommendedNetCorrect": 36,
+        "confidence": "alta"
+      }
+    },
+    "L5": {
+      "code": "L5",
+      "name": "Ingeniería Biomédica",
+      "faculty": "FIEE",
+      "vacancies2027Total": 0,
+      "vacancies2027": {
+        "lima": 0,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": null,
+      "ienLatestMin20": null,
+      "ordAvgMin20": 9.423,
+      "cepreAvgMin20": 10.486,
+      "becaAvgMin20": null,
+      "ppAvgMin20": null,
+      "predictedIen2027": {
+        "min20": 10.4,
+        "low20": 10.0,
+        "high20": 11.88,
+        "min600": 312.1,
+        "recommendedNetCorrect": 32,
+        "confidence": "transferencia"
+      }
+    },
+    "I1": {
+      "code": "I1",
+      "name": "Ingeniería Industrial",
+      "faculty": "FIIS",
+      "vacancies2027Total": 30,
+      "vacancies2027": {
+        "lima": 16,
+        "regiones": 10,
+        "beca18": 4
+      },
+      "ienAvgMin20": 12.096,
+      "ienLatestMin20": 12.026,
+      "ordAvgMin20": 12.561,
+      "cepreAvgMin20": 13.87,
+      "becaAvgMin20": 10.934,
+      "ppAvgMin20": 11.069,
+      "predictedIen2027": {
+        "min20": 12.66,
+        "low20": 11.56,
+        "high20": 13.75,
+        "min600": 379.7,
+        "recommendedNetCorrect": 38,
+        "confidence": "alta"
+      }
+    },
+    "I2": {
+      "code": "I2",
+      "name": "Ingeniería de Sistemas",
+      "faculty": "FIIS",
+      "vacancies2027Total": 28,
+      "vacancies2027": {
+        "lima": 14,
+        "regiones": 10,
+        "beca18": 4
+      },
+      "ienAvgMin20": 12.131,
+      "ienLatestMin20": 13.213,
+      "ordAvgMin20": 13.205,
+      "cepreAvgMin20": 14.74,
+      "becaAvgMin20": 11.459,
+      "ppAvgMin20": 10.754,
+      "predictedIen2027": {
+        "min20": 12.94,
+        "low20": 11.84,
+        "high20": 14.03,
+        "min600": 388.1,
+        "recommendedNetCorrect": 39,
+        "confidence": "alta"
+      }
+    },
+    "I3": {
+      "code": "I3",
+      "name": "Ingeniería de Software",
+      "faculty": "FIIS",
+      "vacancies2027Total": 0,
+      "vacancies2027": {
+        "lima": 0,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 13.759,
+      "ienLatestMin20": 12.946,
+      "ordAvgMin20": 13.291,
+      "cepreAvgMin20": 15.021,
+      "becaAvgMin20": null,
+      "ppAvgMin20": 12.872,
+      "predictedIen2027": {
+        "min20": 13.95,
+        "low20": 12.85,
+        "high20": 15.05,
+        "min600": 418.5,
+        "recommendedNetCorrect": 42,
+        "confidence": "media"
+      }
+    },
+    "I4": {
+      "code": "I4",
+      "name": "Ingeniería de Inteligencia Artificial",
+      "faculty": "FIIS",
+      "vacancies2027Total": 0,
+      "vacancies2027": {
+        "lima": 0,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": null,
+      "ienLatestMin20": null,
+      "ordAvgMin20": 12.593,
+      "cepreAvgMin20": 12.904,
+      "becaAvgMin20": null,
+      "ppAvgMin20": 12.42,
+      "predictedIen2027": {
+        "min20": 13.03,
+        "low20": 11.55,
+        "high20": 14.52,
+        "min600": 391.0,
+        "recommendedNetCorrect": 40,
+        "confidence": "transferencia"
+      }
+    },
+    "G1": {
+      "code": "G1",
+      "name": "Ingeniería Geológica",
+      "faculty": "FIGMM",
+      "vacancies2027Total": 8,
+      "vacancies2027": {
+        "lima": 8,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 11.731,
+      "ienLatestMin20": 10.49,
+      "ordAvgMin20": 9.919,
+      "cepreAvgMin20": 11.129,
+      "becaAvgMin20": 10.498,
+      "ppAvgMin20": 7.323,
+      "predictedIen2027": {
+        "min20": 11.62,
+        "low20": 10.53,
+        "high20": 12.72,
+        "min600": 348.7,
+        "recommendedNetCorrect": 35,
+        "confidence": "alta"
+      }
+    },
+    "G2": {
+      "code": "G2",
+      "name": "Ingeniería Metalúrgica",
+      "faculty": "FIGMM",
+      "vacancies2027Total": 8,
+      "vacancies2027": {
+        "lima": 8,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 11.532,
+      "ienLatestMin20": 12.22,
+      "ordAvgMin20": 9.633,
+      "cepreAvgMin20": 10.844,
+      "becaAvgMin20": null,
+      "ppAvgMin20": 11.141,
+      "predictedIen2027": {
+        "min20": 12.01,
+        "low20": 10.91,
+        "high20": 13.11,
+        "min600": 360.3,
+        "recommendedNetCorrect": 37,
+        "confidence": "media"
+      }
+    },
+    "G3": {
+      "code": "G3",
+      "name": "Ingeniería de Minas",
+      "faculty": "FIGMM",
+      "vacancies2027Total": 10,
+      "vacancies2027": {
+        "lima": 10,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 10.647,
+      "ienLatestMin20": 11.386,
+      "ordAvgMin20": 11.416,
+      "cepreAvgMin20": 12.69,
+      "becaAvgMin20": 12.914,
+      "ppAvgMin20": 11.252,
+      "predictedIen2027": {
+        "min20": 12.04,
+        "low20": 10.95,
+        "high20": 13.14,
+        "min600": 361.3,
+        "recommendedNetCorrect": 37,
+        "confidence": "alta"
+      }
+    },
+    "S1": {
+      "code": "S1",
+      "name": "Ingeniería Sanitaria",
+      "faculty": "FIA",
+      "vacancies2027Total": 10,
+      "vacancies2027": {
+        "lima": 10,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 10.596,
+      "ienLatestMin20": 10.413,
+      "ordAvgMin20": 9.373,
+      "cepreAvgMin20": 10.363,
+      "becaAvgMin20": null,
+      "ppAvgMin20": 11.525,
+      "predictedIen2027": {
+        "min20": 11.16,
+        "low20": 10.06,
+        "high20": 12.26,
+        "min600": 334.8,
+        "recommendedNetCorrect": 34,
+        "confidence": "media"
+      }
+    },
+    "S2": {
+      "code": "S2",
+      "name": "Ingeniería de Higiene y Seguridad Industrial",
+      "faculty": "FIA",
+      "vacancies2027Total": 0,
+      "vacancies2027": {
+        "lima": 0,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 10.64,
+      "ienLatestMin20": 10.36,
+      "ordAvgMin20": 9.783,
+      "cepreAvgMin20": 9.898,
+      "becaAvgMin20": null,
+      "ppAvgMin20": 10.83,
+      "predictedIen2027": {
+        "min20": 10.88,
+        "low20": 10.0,
+        "high20": 11.98,
+        "min600": 326.5,
+        "recommendedNetCorrect": 33,
+        "confidence": "alta"
+      }
+    },
+    "S3": {
+      "code": "S3",
+      "name": "Ingeniería Ambiental",
+      "faculty": "FIA",
+      "vacancies2027Total": 23,
+      "vacancies2027": {
+        "lima": 12,
+        "regiones": 8,
+        "beca18": 3
+      },
+      "ienAvgMin20": 10.203,
+      "ienLatestMin20": 10.0,
+      "ordAvgMin20": 9.516,
+      "cepreAvgMin20": 10.73,
+      "becaAvgMin20": null,
+      "ppAvgMin20": 10.771,
+      "predictedIen2027": {
+        "min20": 10.71,
+        "low20": 10.0,
+        "high20": 11.81,
+        "min600": 321.4,
+        "recommendedNetCorrect": 33,
+        "confidence": "alta"
+      }
+    },
+    "E1": {
+      "code": "E1",
+      "name": "Ingeniería Económica",
+      "faculty": "FIEECS",
+      "vacancies2027Total": 16,
+      "vacancies2027": {
+        "lima": 10,
+        "regiones": 6,
+        "beca18": 0
+      },
+      "ienAvgMin20": 10.94,
+      "ienLatestMin20": 10.263,
+      "ordAvgMin20": 10.34,
+      "cepreAvgMin20": 11.949,
+      "becaAvgMin20": 11.613,
+      "ppAvgMin20": 11.046,
+      "predictedIen2027": {
+        "min20": 11.05,
+        "low20": 10.0,
+        "high20": 12.15,
+        "min600": 331.5,
+        "recommendedNetCorrect": 34,
+        "confidence": "alta"
+      }
+    },
+    "E3": {
+      "code": "E3",
+      "name": "Ingeniería Estadística",
+      "faculty": "FIEECS",
+      "vacancies2027Total": 8,
+      "vacancies2027": {
+        "lima": 8,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 11.338,
+      "ienLatestMin20": 10.663,
+      "ordAvgMin20": 9.614,
+      "cepreAvgMin20": 11.136,
+      "becaAvgMin20": 10.888,
+      "ppAvgMin20": 11.609,
+      "predictedIen2027": {
+        "min20": 11.68,
+        "low20": 10.59,
+        "high20": 12.78,
+        "min600": 350.5,
+        "recommendedNetCorrect": 36,
+        "confidence": "alta"
+      }
+    },
+    "Q1": {
+      "code": "Q1",
+      "name": "Ingeniería Química",
+      "faculty": "FIQT",
+      "vacancies2027Total": 12,
+      "vacancies2027": {
+        "lima": 10,
+        "regiones": 0,
+        "beca18": 2
+      },
+      "ienAvgMin20": 10.689,
+      "ienLatestMin20": 10.053,
+      "ordAvgMin20": 9.749,
+      "cepreAvgMin20": 11.072,
+      "becaAvgMin20": 11.183,
+      "ppAvgMin20": 10.015,
+      "predictedIen2027": {
+        "min20": 10.78,
+        "low20": 10.0,
+        "high20": 11.88,
+        "min600": 323.5,
+        "recommendedNetCorrect": 33,
+        "confidence": "alta"
+      }
+    },
+    "Q2": {
+      "code": "Q2",
+      "name": "Ingeniería Textil",
+      "faculty": "FIQT",
+      "vacancies2027Total": 8,
+      "vacancies2027": {
+        "lima": 8,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": null,
+      "ienLatestMin20": null,
+      "ordAvgMin20": 9.75,
+      "cepreAvgMin20": 9.529,
+      "becaAvgMin20": null,
+      "ppAvgMin20": 10.307,
+      "predictedIen2027": {
+        "min20": 12.39,
+        "low20": 10.91,
+        "high20": 13.87,
+        "min600": 371.8,
+        "recommendedNetCorrect": 38,
+        "confidence": "transferencia"
+      }
+    },
+    "P2": {
+      "code": "P2",
+      "name": "Ingeniería Petroquímica",
+      "faculty": "FIP",
+      "vacancies2027Total": 8,
+      "vacancies2027": {
+        "lima": 8,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 11.962,
+      "ienLatestMin20": 12.89,
+      "ordAvgMin20": 9.502,
+      "cepreAvgMin20": 10.239,
+      "becaAvgMin20": 10.46,
+      "ppAvgMin20": 11.854,
+      "predictedIen2027": {
+        "min20": 12.11,
+        "low20": 11.01,
+        "high20": 13.2,
+        "min600": 363.2,
+        "recommendedNetCorrect": 37,
+        "confidence": "alta"
+      }
+    },
+    "P3": {
+      "code": "P3",
+      "name": "Ingeniería de Petróleo y Gas Natural",
+      "faculty": "FIP",
+      "vacancies2027Total": 8,
+      "vacancies2027": {
+        "lima": 8,
+        "regiones": 0,
+        "beca18": 0
+      },
+      "ienAvgMin20": 13.786,
+      "ienLatestMin20": 13.126,
+      "ordAvgMin20": 9.671,
+      "cepreAvgMin20": 9.887,
+      "becaAvgMin20": 10.796,
+      "ppAvgMin20": null,
+      "predictedIen2027": {
+        "min20": 13.33,
+        "low20": 12.23,
+        "high20": 14.43,
+        "min600": 399.9,
+        "recommendedNetCorrect": 40,
+        "confidence": "alta"
+      }
+    }
+  }
+}

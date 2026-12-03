@@ -27,6 +27,8 @@ def main() -> None:
         "ien_cutoffs.json",
         "ien_rules.json",
         "ien_exams.json",
+        "pattern_predictions.json",
+        "modality_correlations.json",
     ]
     loaded = {}
     for f in files:
@@ -69,11 +71,32 @@ def main() -> None:
             for code in code_map:
                 assert code in codes, f"Unknown career code {code} in CEPRE {sede}/{cy}"
 
+    # Check pattern_predictions.json
+    pat = loaded["pattern_predictions.json"]
+    assert 0.5 <= pat["mlValidation"]["rocAucEnsemble"] <= 1.0
+    assert len(pat["topics"]) >= 240
+    for tp in pat["topics"]:
+        assert 0.0 <= tp["ien2027Prob"] <= 100.0
+    assert len(pat["plan10Dias"]) == 10
+
+    # Check modality_correlations.json
+    mc = loaded["modality_correlations.json"]
+    assert mc["microdataRowsAnalyzed"] > 50000
+    for pc in mc["pairwiseCorrelations"]:
+        for key in ("pearsonR", "spearmanRho"):
+            if pc[key] is not None:
+                assert -1.0001 <= pc[key] <= 1.0001
+    assert len(mc["careerForecasts"]) == 34
+    for code in mc["careerForecasts"]:
+        assert code in codes
+
     print(
         f"VALIDATION PASSED: {len(careers)} careers, "
         f"{len(ien['cycles'])} IEN cycles, "
         f"{len(ord_d['cycles'])} Ordinario cycles, "
-        f"{len(exams)} IEN exams."
+        f"{len(exams)} IEN exams, "
+        f"{len(pat['topics'])} ML-scored topics, "
+        f"{mc['microdataRowsAnalyzed']} microdata rows."
     )
 
 

@@ -81,6 +81,12 @@ function defaultState() {
       year: 'all',
       type: 'all',
     },
+    predictor: {
+      tier: 'fijo',
+      course: 'all',
+      query: '',
+      doneDays: [],
+    },
     compSearch: '',
   };
 }
@@ -92,7 +98,7 @@ function loadSavedState() {
   try {
     const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
     if (raw.theme === 'light' || raw.theme === 'dark') state.theme = raw.theme;
-    if (['ien', 'ordinario', 'cepre', 'examenes'].includes(raw.tab)) state.tab = raw.tab;
+    if (['ien', 'ordinario', 'cepre', 'examenes', 'predictor'].includes(raw.tab)) state.tab = raw.tab;
     if (typeof raw.career === 'string') state.career = raw.career;
     if (['lo', 'avg', 'hi'].includes(raw.targetKey)) state.targetKey = raw.targetKey;
     if (raw.ien) state.ien = { ...state.ien, ...raw.ien, blocks: { ...state.ien.blocks, ...(raw.ien.blocks || {}) } };
@@ -103,11 +109,18 @@ function loadSavedState() {
         state.cepre.values = new Array(17).fill(null);
       }
     }
+    if (raw.predictor) {
+      state.predictor = {
+        ...state.predictor,
+        ...raw.predictor,
+        doneDays: Array.isArray(raw.predictor.doneDays) ? raw.predictor.doneDays : [],
+      };
+    }
   } catch {
     // Ignore private mode storage errors
   }
   const hashTab = location.hash.replace('#', '');
-  if (['ien', 'ordinario', 'cepre', 'examenes'].includes(hashTab)) {
+  if (['ien', 'ordinario', 'cepre', 'examenes', 'predictor'].includes(hashTab)) {
     state.tab = hashTab;
   }
 }
@@ -122,6 +135,7 @@ function saveState() {
       ien: state.ien,
       ordinario: state.ordinario,
       cepre: state.cepre,
+      predictor: { doneDays: state.predictor.doneDays },
     }));
   } catch {
     // Ignore private mode storage errors
@@ -141,6 +155,8 @@ async function loadAllData() {
     'ien_cutoffs.json',
     'ien_rules.json',
     'ien_exams.json',
+    'pattern_predictions.json',
+    'modality_correlations.json',
   ];
   const results = await Promise.all(
     files.map((f) => fetch(`./data/${f}`).then((r) => {
@@ -155,6 +171,8 @@ async function loadAllData() {
     ien: results[3],
     rules: results[4],
     exams: results[5],
+    patterns: results[6],
+    correlations: results[7],
   };
 }
 
@@ -899,6 +917,223 @@ function renderExamsArchive() {
     : `<div class="card"><p class="muted-sm">No se encontraron documentos con los filtros actuales.</p></div>`;
 }
 
+function renderPredictorView() {
+  const pat = DATA.patterns;
+  const corr = DATA.correlations;
+  const mv = pat.mlValidation;
+  const cv = corr.cutoffModelValidation;
+  const ienOrd = corr.pairwiseCorrelations.find((c) => c.modalityA === 'IEN' && c.modalityB === 'Ordinario');
+  const ordCepre = corr.pairwiseCorrelations.find((c) => c.modalityA === 'Ordinario' && c.modalityB === 'CEPRE-UNI');
+
+  $('#ia-kpis').innerHTML = `
+    <div class="card ia-kpi-card">
+      <div class="ia-kpi-label">ROC-AUC Modelo de Temas</div>
+      <div class="ia-kpi-val">${fmt(mv.rocAucEnsemble, 3)}</div>
+      <div class="ia-kpi-sub">Precisión Top-40: ${Math.round(mv.precisionAtTop40 * 100)}% fuera de muestra</div>
+    </div>
+    <div class="card ia-kpi-card">
+      <div class="ia-kpi-label">Microdatos UNI analizados</div>
+      <div class="ia-kpi-val">${corr.microdataRowsAnalyzed.toLocaleString('es-PE')}</div>
+      <div class="ia-kpi-sub">Procesos 2021-1 a 2026-1 (todas las modalidades)</div>
+    </div>
+    <div class="card ia-kpi-card">
+      <div class="ia-kpi-label">Correlación IEN ↔ Ordinario</div>
+      <div class="ia-kpi-val">r = ${fmt(ienOrd?.pearsonR, 2)}</div>
+      <div class="ia-kpi-sub">Ordinario ↔ CEPRE-UNI: r = ${fmt(ordCepre?.pearsonR, 2)}</div>
+    </div>
+    <div class="card ia-kpi-card">
+      <div class="ia-kpi-label">Error pronóstico corte IEN</div>
+      <div class="ia-kpi-val">±${fmt(cv.mae20, 2)}</div>
+      <div class="ia-kpi-sub">±${fmt(cv.mae600, 1)} pts (/600) · LOO IEN 2025-1</div>
+    </div>
+  `;
+
+  // 10-Day Pareto Plan
+  const doneSet = new Set(state.predictor.doneDays);
+  const doneCount = pat.plan10Dias.filter((d) => doneSet.has(d.day)).length;
+  $('#plan-progress-label').textContent = `${doneCount} / ${pat.plan10Dias.length} días completados`;
+  $('#plan-progress-fill').style.width = `${(doneCount / pat.plan10Dias.length) * 100}%`;
+
+  $('#ia-plan-grid').innerHTML = pat.plan10Dias
+    .map((d) => {
+      const done = doneSet.has(d.day);
+      return `
+        <article class="plan-day-card ${done ? 'is-done' : ''}">
+          <div class="plan-day-head">
+            <label class="plan-check">
+              <input type="checkbox" data-plan-day="${d.day}" ${done ? 'checked' : ''} />
+              <span>Día ${d.day} (${esc(d.dateLabel)}) · ${esc(d.title)}</span>
+            </label>
+            <span class="type-badge">${d.estimatedHours} h</span>
+          </div>
+          <p class="muted-sm">${esc(d.focus)}</p>
+          <ul class="plan-topics-list">
+            ${d.topics
+              .map(
+                (tp) =>
+                  `<li><strong>${esc(tp.course)}:</strong> ${esc(tp.title)} <span class="mono-muted">(${fmt(tp.prob, 1)}%)</span></li>`
+              )
+              .join('')}
+          </ul>
+          <div class="plan-exam-note">Práctica: <strong>${esc(d.practiceExam)}</strong></div>
+        </article>
+      `;
+    })
+    .join('');
+
+  // Populate course filter once
+  const crsSel = $('#ia-course-select');
+  if (crsSel.options.length <= 1) {
+    crsSel.innerHTML =
+      '<option value="all">Todos los cursos (17)</option>' +
+      pat.courseSummaries
+        .map(
+          (c) =>
+            `<option value="${esc(c.id)}">${esc(c.name)}${c.ienQuestions ? ` · ${c.ienQuestions} preg.` : ''}</option>`
+        )
+        .join('');
+    crsSel.value = state.predictor.course;
+  }
+
+  $$('[data-ia-tier]').forEach((b) => {
+    const active = b.dataset.iaTier === state.predictor.tier;
+    b.classList.toggle('is-active', active);
+    b.setAttribute('aria-pressed', active);
+  });
+
+  renderIaTopics();
+
+  // Populate IA career dropdown synced with state.career
+  const iaCarSel = $('#ia-career-select');
+  if (!iaCarSel.options.length) {
+    iaCarSel.innerHTML = $('#career-select').innerHTML;
+  }
+  iaCarSel.value = state.career;
+  renderIaCareerComparison();
+
+  // Cross-modality correlations table
+  $('#ia-corr-tbody').innerHTML = corr.pairwiseCorrelations
+    .map(
+      (c) => `
+      <tr>
+        <td><strong>${esc(c.modalityA)} ↔ ${esc(c.modalityB)}</strong></td>
+        <td class="num-col">${c.nCareers}</td>
+        <td class="num-col">${c.pearsonR != null ? fmt(c.pearsonR, 3) : '—'}</td>
+        <td class="num-col">${c.spearmanRho != null ? fmt(c.spearmanRho, 3) : '—'}</td>
+        <td class="num-col">${c.meanDeltaAminusB != null ? `${c.meanDeltaAminusB >= 0 ? '+' : ''}${fmt(c.meanDeltaAminusB, 2)}` : '—'}</td>
+      </tr>
+    `
+    )
+    .join('');
+
+  $('#ia-mod-tbody').innerHTML = corr.modalitySummary
+    .map(
+      (m) => `
+      <tr>
+        <td><strong>${esc(m.modality)}</strong></td>
+        <td class="num-col">${m.postulantesRows.toLocaleString('es-PE')}</td>
+        <td class="num-col">${m.ingresantes.toLocaleString('es-PE')}</td>
+        <td class="num-col">${fmt(m.admissionRatePct, 1)}%</td>
+        <td class="num-col">${m.mean20 != null ? fmt(m.mean20, 2) : '—'}</td>
+      </tr>
+    `
+    )
+    .join('');
+
+  $('#ia-topic-corr-tbody').innerHTML = pat.crossModalityTopicCorrelations
+    .map(
+      (p) => `
+      <tr>
+        <td><strong>${esc(p.pair)}</strong></td>
+        <td class="num-col">${p.nTopics}</td>
+        <td class="num-col">${fmt(p.pearsonR, 4)}</td>
+        <td class="num-col">${fmt(p.spearmanRho, 4)}</td>
+        <td class="num-col">${fmt(p.pValue, 5)}</td>
+      </tr>
+    `
+    )
+    .join('');
+}
+
+function renderIaTopics() {
+  const q = state.predictor.query.trim().toLowerCase();
+  const tier = state.predictor.tier;
+  const crs = state.predictor.course;
+
+  const filtered = DATA.patterns.topics.filter((t) => {
+    if (tier !== 'all' && t.tier !== tier) return false;
+    if (crs !== 'all' && t.courseId !== crs) return false;
+    if (q) {
+      const archText = (t.archetypes || []).map((a) => `${a.name} ${a.hint}`).join(' ');
+      const hay = `${t.title} ${t.courseName} ${(t.subtopics || []).join(' ')} ${archText}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  const shown = filtered.slice(0, 60);
+  $('#ia-topics-grid').innerHTML = shown.length
+    ? shown
+        .map(
+          (t) => `
+          <article class="topic-ia-card">
+            <div class="topic-ia-top">
+              <div>
+                <span class="type-badge">${esc(t.courseName)}</span>
+                <h3 class="topic-ia-title">${esc(t.title)}</h3>
+              </div>
+              <span class="prob-pill">${fmt(t.ien2027Prob, 1)}%</span>
+            </div>
+            <div class="prob-bar"><div class="prob-bar-fill" style="width:${Math.min(100, t.ien2027Prob)}%"></div></div>
+            <div class="courses-tags">
+              ${(t.flags || []).map((f) => `<span class="course-tag">${esc(f)}</span>`).join('')}
+            </div>
+            ${
+              t.archetypes && t.archetypes.length
+                ? `<div class="archetype-box"><strong>Patrón repetido:</strong> ${esc(t.archetypes[0].name)}${t.archetypes[0].hint ? ` · ${esc(t.archetypes[0].hint)}` : ''}</div>`
+                : ''
+            }
+          </article>
+        `
+        )
+        .join('')
+    : `<p class="muted-sm">No hay temas que coincidan con el filtro actual.</p>`;
+}
+
+function renderIaCareerComparison() {
+  const f = DATA.correlations.careerForecasts[state.career];
+  if (!f) return;
+  const pr = f.predictedIen2027;
+  const rows = [
+    { label: 'Predicción IA IEN 2027-1', val: pr.min20, cls: 'is-accent' },
+    { label: 'IEN histórico (prom.)', val: f.ienAvgMin20, cls: 'is-good' },
+    { label: 'Admisión Ordinario', val: f.ordAvgMin20, cls: '' },
+    { label: 'CEPRE-UNI (Lima)', val: f.cepreAvgMin20, cls: '' },
+    { label: 'Talento Beca 18', val: f.becaAvgMin20, cls: '' },
+    { label: 'Primeros Puestos', val: f.ppAvgMin20, cls: '' },
+  ];
+
+  $('#ia-career-bars').innerHTML = rows
+    .map((r) => {
+      const pct = r.val != null ? Math.max(4, Math.min(100, (r.val / 20) * 100)) : 0;
+      return `
+        <div class="ia-bar-row">
+          <span>${esc(r.label)}</span>
+          <div class="ia-bar-track"><div class="ia-bar-fill ${r.cls}" style="width:${pct}%"></div></div>
+          <strong class="num-col">${r.val != null ? fmt(r.val, 2) : '—'}</strong>
+        </div>
+      `;
+    })
+    .join('');
+
+  const summary = $('#ia-career-summary');
+  if (pr.min20 != null) {
+    summary.innerHTML = `<p>Para <strong>${esc(f.name)}</strong> (vacantes 2027-1: <strong>${f.vacancies2027Total}</strong>), el modelo proyecta un corte de <strong>${fmt(pr.min20, 2)} / 20</strong> (rango ${fmt(pr.low20, 2)}–${fmt(pr.high20, 2)}), equivalente a <strong>${Math.round(pr.min600)} / 600 pts</strong> (~<strong>${pr.recommendedNetCorrect} aciertos netos</strong> de 60). Confianza: <strong>${esc(pr.confidence)}</strong>.</p>`;
+  } else {
+    summary.innerHTML = `<p>Sin suficientes datos históricos cruzados para <strong>${esc(f.name)}</strong>.</p>`;
+  }
+}
+
 function renderActiveTab() {
   const heroMeta = {
     ien: {
@@ -925,6 +1160,12 @@ function renderActiveTab() {
       sub: 'Todos los exámenes oficiales, solucionarios de academias, simulacros y compilaciones históricas (2007–2027).',
       pills: [`${DATA.exams.count} documentos en Google Drive`, 'Oficial UNI · Saco Oliveros · ASEUNI · Delta'],
     },
+    predictor: {
+      crumb: 'INTELIGENCIA ARTIFICIAL · PATRONES HISTÓRICOS UNI',
+      title: 'Predictor <span class="accent">IA 2027-1</span>',
+      sub: 'Modelos entrenados con 69,434 registros oficiales, series históricas de admisión y 420 preguntas reales para maximizar el puntaje de tu hermano en 10 días.',
+      pills: [`ROC-AUC ${fmt(DATA.patterns.mlValidation.rocAucEnsemble, 3)}`, 'Correlación IEN · Ordinario · CEPRE-UNI · Plan 10 días'],
+    },
   }[state.tab];
 
   $('#hero-crumb').textContent = heroMeta.crumb;
@@ -939,10 +1180,16 @@ function renderActiveTab() {
   });
 
   const isExams = state.tab === 'examenes';
-  $('#sim-view').hidden = isExams;
+  const isPredictor = state.tab === 'predictor';
+  $('#sim-view').hidden = isExams || isPredictor;
   $('#exams-view').hidden = !isExams;
+  $('#predictor-view').hidden = !isPredictor;
 
-  if (!isExams) {
+  if (isExams) {
+    renderExamsArchive();
+  } else if (isPredictor) {
+    renderPredictorView();
+  } else {
     $('#panel-ien').hidden = state.tab !== 'ien';
     $('#panel-ordinario').hidden = state.tab !== 'ordinario';
     $('#panel-cepre').hidden = state.tab !== 'cepre';
@@ -950,8 +1197,6 @@ function renderActiveTab() {
     if (state.tab === 'ien') renderIenBlocks();
     if (state.tab === 'ordinario') renderOrdinarioRows();
     updateOutputAndLower();
-  } else {
-    renderExamsArchive();
   }
 }
 
@@ -1215,6 +1460,48 @@ function bindEvents() {
     if (!pill) return;
     state.examsFilter.category = pill.dataset.examCat;
     renderExamsArchive();
+  });
+
+  // Predictor IA events
+  $('#ia-plan-grid').addEventListener('change', (ev) => {
+    const chk = ev.target.closest('[data-plan-day]');
+    if (!chk) return;
+    const day = Number(chk.dataset.planDay);
+    const set = new Set(state.predictor.doneDays);
+    if (chk.checked) set.add(day);
+    else set.delete(day);
+    state.predictor.doneDays = [...set];
+    saveState();
+    renderPredictorView();
+  });
+
+  $('#ia-topic-search').addEventListener('input', (ev) => {
+    state.predictor.query = ev.target.value;
+    renderIaTopics();
+  });
+
+  $('#ia-course-select').addEventListener('change', (ev) => {
+    state.predictor.course = ev.target.value;
+    renderIaTopics();
+  });
+
+  $('#ia-tier-seg').addEventListener('click', (ev) => {
+    const btn = ev.target.closest('[data-ia-tier]');
+    if (!btn) return;
+    state.predictor.tier = btn.dataset.iaTier;
+    $$('[data-ia-tier]').forEach((b) => {
+      const active = b.dataset.iaTier === state.predictor.tier;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-pressed', active);
+    });
+    renderIaTopics();
+  });
+
+  $('#ia-career-select').addEventListener('change', (ev) => {
+    state.career = ev.target.value;
+    $('#career-select').value = state.career;
+    saveState();
+    renderIaCareerComparison();
   });
 }
 

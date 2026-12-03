@@ -22,6 +22,7 @@
         <button type="button" class="nav-tab" data-tab="ordinario" aria-pressed="false">Admisión Ordinario</button>
         <button type="button" class="nav-tab" data-tab="cepre" aria-pressed="false">CEPRE-UNI</button>
         <button type="button" class="nav-tab" data-tab="examenes" aria-pressed="false">Exámenes IEN</button>
+        <button type="button" class="nav-tab" data-tab="predictor" aria-pressed="false">Predictor IA</button>
       </nav>
       <button type="button" id="theme-toggle" class="theme-btn" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema claro u oscuro">
         <span id="theme-icon" aria-hidden="true">☀</span>
@@ -319,6 +320,126 @@
 
       <div class="exams-grid" id="exams-grid"></div>
     </section>
+
+    <!-- Predictor IA View -->
+    <section id="predictor-view" hidden>
+      <div class="ia-kpi-grid" id="ia-kpis"></div>
+
+      <!-- 10-Day Pareto Plan -->
+      <div class="card ia-section-card">
+        <div class="section-head comparator-head">
+          <div>
+            <h2>Plan Express Pareto · 10 Días hasta el Examen (3 dic → 13 dic)</h2>
+            <p class="muted-sm">Ordenado por puntos esperados por hora de estudio. Marca cada día conforme lo completes.</p>
+          </div>
+          <div class="plan-progress-wrap">
+            <span class="mono-muted" id="plan-progress-label">0 / 10 días</span>
+            <div class="plan-progress-bar"><div class="plan-progress-fill" id="plan-progress-fill"></div></div>
+          </div>
+        </div>
+        <div class="plan-grid" id="ia-plan-grid"></div>
+      </div>
+
+      <!-- Topic Recurrence Predictor -->
+      <div class="card ia-section-card">
+        <div class="section-head comparator-head">
+          <div>
+            <h2>Temas Fijos y Patrones Repetidos (ML + Correlación Temática)</h2>
+            <p class="muted-sm">Ensamble LogisticRegression + RandomForest sobre 243 temas del temario UNI y 420 preguntas reales 2026–2027.</p>
+          </div>
+        </div>
+        <div class="filter-bar ia-filter-bar">
+          <input type="search" id="ia-topic-search" class="search-input" placeholder="Buscar tema o arquetipo (ej. Estequiometría, Oscilaciones, Circunferencia)…" />
+          <select id="ia-course-select" class="select-sm">
+            <option value="all">Todos los cursos</option>
+          </select>
+          <div class="seg seg-sm" id="ia-tier-seg" role="group" aria-label="Nivel de probabilidad">
+            <button type="button" class="seg-btn is-active" data-ia-tier="fijo" aria-pressed="true">Fijos (≥62%)</button>
+            <button type="button" class="seg-btn" data-ia-tier="alta" aria-pressed="false">Alta (40–62%)</button>
+            <button type="button" class="seg-btn" data-ia-tier="all" aria-pressed="false">Todos (243)</button>
+          </div>
+        </div>
+        <div class="topics-ia-grid" id="ia-topics-grid"></div>
+      </div>
+
+      <!-- Cross-Modality Correlation & Career Forecast -->
+      <div class="lower-two-col ia-section-card">
+        <div class="card">
+          <div class="section-head">
+            <div>
+              <h2>Pronóstico IA IEN 2027-1 por Carrera</h2>
+              <p class="muted-sm">Comparativa entre modalidades para la especialidad seleccionada</p>
+            </div>
+          </div>
+          <div class="ia-career-picker">
+            <label class="visually-hidden" for="ia-career-select">Carrera pronóstico</label>
+            <select id="ia-career-select" class="career-select"></select>
+          </div>
+          <div id="ia-career-bars" class="ia-bars-wrap"></div>
+          <div id="ia-career-summary" class="callout-box"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <div>
+              <h2>Correlación entre Modalidades UNI</h2>
+              <p class="muted-sm">69,434 registros oficiales (2021-1 a 2026-1, escala /20)</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="ia-corr-table">
+              <thead>
+                <tr>
+                  <th>Modalidades</th>
+                  <th class="num-col">Carr.</th>
+                  <th class="num-col">Pearson r</th>
+                  <th class="num-col">Spearman ρ</th>
+                  <th class="num-col">Δ (A−B)</th>
+                </tr>
+              </thead>
+              <tbody id="ia-corr-tbody"></tbody>
+            </table>
+          </div>
+          <div class="table-wrap" style="margin-top:16px">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Modalidad</th>
+                  <th class="num-col">Post.</th>
+                  <th class="num-col">Ing.</th>
+                  <th class="num-col">Tasa</th>
+                  <th class="num-col">Media /20</th>
+                </tr>
+              </thead>
+              <tbody id="ia-mod-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card ia-section-card">
+        <div class="section-head">
+          <div>
+            <h2>Correlación Temática entre Bancos de Exámenes</h2>
+            <p class="muted-sm">Cómo se relacionan los temas frecuentes entre Admisión Ordinario, CEPRE-UNI y el banco 2026–2027</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Comparación de bancos</th>
+                <th class="num-col">Temas</th>
+                <th class="num-col">Pearson r</th>
+                <th class="num-col">Spearman ρ</th>
+                <th class="num-col">p-valor</th>
+              </tr>
+            </thead>
+            <tbody id="ia-topic-corr-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
@@ -334,7 +455,8 @@
         </p>
       </div>
       <div class="footer-links">
-        <a href="./docs/IEN_UNI_GUIA.md" target="_blank" rel="noopener noreferrer">Guía IEN (Markdown)</a>
+        <a href="./docs/IEN_UNI_GUIA.md" target="_blank" rel="noopener noreferrer">Guía IEN</a> ·
+        <a href="./docs/ANALISIS_PATRONES_IEN.md" target="_blank" rel="noopener noreferrer">Informe IA (Markdown)</a>
       </div>
     </div>
   </footer>
