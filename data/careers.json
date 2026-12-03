@@ -1,0 +1,240 @@
+[
+  {
+    "code": "A1",
+    "name": "Arquitectura",
+    "faculty": "FAUA",
+    "facultyName": "Facultad de Arquitectura, Urbanismo y Artes",
+    "isVocational": true
+  },
+  {
+    "code": "A2",
+    "name": "Urbanismo",
+    "faculty": "FAUA",
+    "facultyName": "Facultad de Arquitectura, Urbanismo y Artes",
+    "isVocational": true
+  },
+  {
+    "code": "C1",
+    "name": "Ingeniería Civil",
+    "faculty": "FIC",
+    "facultyName": "Facultad de Ingeniería Civil",
+    "isVocational": false
+  },
+  {
+    "code": "M3",
+    "name": "Ingeniería Mecánica",
+    "faculty": "FIM",
+    "facultyName": "Facultad de Ingeniería Mecánica",
+    "isVocational": false
+  },
+  {
+    "code": "M4",
+    "name": "Ingeniería Mecánica Eléctrica",
+    "faculty": "FIM",
+    "facultyName": "Facultad de Ingeniería Mecánica",
+    "isVocational": false
+  },
+  {
+    "code": "M5",
+    "name": "Ingeniería Naval",
+    "faculty": "FIM",
+    "facultyName": "Facultad de Ingeniería Mecánica",
+    "isVocational": false
+  },
+  {
+    "code": "M6",
+    "name": "Ingeniería Mecatrónica",
+    "faculty": "FIM",
+    "facultyName": "Facultad de Ingeniería Mecánica",
+    "isVocational": false
+  },
+  {
+    "code": "M7",
+    "name": "Ingeniería Aeroespacial",
+    "faculty": "FIM",
+    "facultyName": "Facultad de Ingeniería Mecánica",
+    "isVocational": false
+  },
+  {
+    "code": "N1",
+    "name": "Física",
+    "faculty": "FC",
+    "facultyName": "Facultad de Ciencias",
+    "isVocational": false
+  },
+  {
+    "code": "N2",
+    "name": "Matemática",
+    "faculty": "FC",
+    "facultyName": "Facultad de Ciencias",
+    "isVocational": false
+  },
+  {
+    "code": "N3",
+    "name": "Química",
+    "faculty": "FC",
+    "facultyName": "Facultad de Ciencias",
+    "isVocational": false
+  },
+  {
+    "code": "N5",
+    "name": "Ingeniería Física",
+    "faculty": "FC",
+    "facultyName": "Facultad de Ciencias",
+    "isVocational": false
+  },
+  {
+    "code": "N6",
+    "name": "Ciencia de la Computación",
+    "faculty": "FC",
+    "facultyName": "Facultad de Ciencias",
+    "isVocational": false
+  },
+  {
+    "code": "L1",
+    "name": "Ingeniería Eléctrica",
+    "faculty": "FIEE",
+    "facultyName": "Facultad de Ingeniería Eléctrica y Electrónica",
+    "isVocational": false
+  },
+  {
+    "code": "L2",
+    "name": "Ingeniería Electrónica",
+    "faculty": "FIEE",
+    "facultyName": "Facultad de Ingeniería Eléctrica y Electrónica",
+    "isVocational": false
+  },
+  {
+    "code": "L3",
+    "name": "Ingeniería de Telecomunicaciones",
+    "faculty": "FIEE",
+    "facultyName": "Facultad de Ingeniería Eléctrica y Electrónica",
+    "isVocational": false
+  },
+  {
+    "code": "L4",
+    "name": "Ingeniería de Ciberseguridad",
+    "faculty": "FIEE",
+    "facultyName": "Facultad de Ingeniería Eléctrica y Electrónica",
+    "isVocational": false
+  },
+  {
+    "code": "L5",
+    "name": "Ingeniería Biomédica",
+    "faculty": "FIEE",
+    "facultyName": "Facultad de Ingeniería Eléctrica y Electrónica",
+    "isVocational": false
+  },
+  {
+    "code": "I1",
+    "name": "Ingeniería Industrial",
+    "faculty": "FIIS",
+    "facultyName": "Facultad de Ingeniería Industrial y de Sistemas",
+    "isVocational": false
+  },
+  {
+    "code": "I2",
+    "name": "Ingeniería de Sistemas",
+    "faculty": "FIIS",
+    "facultyName": "Facultad de Ingeniería Industrial y de Sistemas",
+    "isVocational": false
+  },
+  {
+    "code": "I3",
+    "name": "Ingeniería de Software",
+    "faculty": "FIIS",
+    "facultyName": "Facultad de Ingeniería Industrial y de Sistemas",
+    "isVocational": false
+  },
+  {
+    "code": "I4",
+    "name": "Ingeniería de Inteligencia Artificial",
+    "faculty": "FIIS",
+    "facultyName": "Facultad de Ingeniería Industrial y de Sistemas",
+    "isVocational": false
+  },
+  {
+    "code": "G1",
+    "name": "Ingeniería Geológica",
+    "faculty": "FIGMM",
+    "facultyName": "Facultad de Ingeniería Geológica, Minera y Metalúrgica",
+    "isVocational": false
+  },
+  {
+    "code": "G2",
+    "name": "Ingeniería Metalúrgica",
+    "faculty": "FIGMM",
+    "facultyName": "Facultad de Ingeniería Geológica, Minera y Metalúrgica",
+    "isVocational": false
+  },
+  {
+    "code": "G3",
+    "name": "Ingeniería de Minas",
+    "faculty": "FIGMM",
+    "facultyName": "Facultad de Ingeniería Geológica, Minera y Metalúrgica",
+    "isVocational": false
+  },
+  {
+    "code": "S1",
+    "name": "Ingeniería Sanitaria",
+    "faculty": "FIA",
+    "facultyName": "Facultad de Ingeniería Ambiental",
+    "isVocational": false
+  },
+  {
+    "code": "S2",
+    "name": "Ingeniería de Higiene y Seguridad Industrial",
+    "faculty": "FIA",
+    "facultyName": "Facultad de Ingeniería Ambiental",
+    "isVocational": false
+  },
+  {
+    "code": "S3",
+    "name": "Ingeniería Ambiental",
+    "faculty": "FIA",
+    "facultyName": "Facultad de Ingeniería Ambiental",
+    "isVocational": false
+  },
+  {
+    "code": "E1",
+    "name": "Ingeniería Económica",
+    "faculty": "FIEECS",
+    "facultyName": "Facultad de Ingeniería Económica, Estadística y Ciencias Sociales",
+    "isVocational": false
+  },
+  {
+    "code": "E3",
+    "name": "Ingeniería Estadística",
+    "faculty": "FIEECS",
+    "facultyName": "Facultad de Ingeniería Económica, Estadística y Ciencias Sociales",
+    "isVocational": false
+  },
+  {
+    "code": "Q1",
+    "name": "Ingeniería Química",
+    "faculty": "FIQT",
+    "facultyName": "Facultad de Ingeniería Química y Textil",
+    "isVocational": false
+  },
+  {
+    "code": "Q2",
+    "name": "Ingeniería Textil",
+    "faculty": "FIQT",
+    "facultyName": "Facultad de Ingeniería Química y Textil",
+    "isVocational": false
+  },
+  {
+    "code": "P2",
+    "name": "Ingeniería Petroquímica",
+    "faculty": "FIP",
+    "facultyName": "Facultad de Ingeniería de Petróleo, Gas Natural y Petroquímica",
+    "isVocational": false
+  },
+  {
+    "code": "P3",
+    "name": "Ingeniería de Petróleo y Gas Natural",
+    "faculty": "FIP",
+    "facultyName": "Facultad de Ingeniería de Petróleo, Gas Natural y Petroquímica",
+    "isVocational": false
+  }
+]

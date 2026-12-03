@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simulador UNI · IEN UNI, Admisión Ordinario, CEPRE-UNI y Exámenes Pasados</title>
+  <meta name="description" content="Simulador de notas por carrera para IEN UNI, Admisión Ordinario y CEPRE-UNI, con cortes históricos oficiales y archivo completo de exámenes pasados IEN UNI (2007–2027)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#ien" data-tab-link="ien">
+        <span class="brand-mark">UNI</span>
+        <span class="brand-name">Simulador<b>UNI</b></span>
+      </a>
+      <nav class="topnav" aria-label="Modalidades y recursos">
+        <button type="button" class="nav-tab is-active" data-tab="ien" aria-pressed="true">IEN UNI</button>
+        <button type="button" class="nav-tab" data-tab="ordinario" aria-pressed="false">Admisión Ordinario</button>
+        <button type="button" class="nav-tab" data-tab="cepre" aria-pressed="false">CEPRE-UNI</button>
+        <button type="button" class="nav-tab" data-tab="examenes" aria-pressed="false">Exámenes IEN</button>
+      </nav>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema claro u oscuro">
+        <span id="theme-icon" aria-hidden="true">☀</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap main-shell">
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <p class="breadcrumb" id="hero-crumb">ADMISIÓN UNI · INGRESO ESCOLAR NACIONAL</p>
+      <h1 id="hero-title">Simulador <span class="accent">IEN UNI</span></h1>
+      <p class="hero-sub" id="hero-sub">Calcula tu puntaje sobre 600, tu nota vigesimal y compárate con los cortes históricos oficiales por carrera.</p>
+      <div class="hero-meta" id="hero-meta">
+        <span class="pill-info">IEN 2027-1 · Examen: dom 13 dic 2026</span>
+        <span class="pill-info">60 preguntas · 3 horas · Máx. 600 pts</span>
+      </div>
+    </section>
+
+    <!-- Simulator Grid (hidden on Exámenes tab) -->
+    <section id="sim-view">
+      <div class="sim-grid">
+        <!-- Left Input Column -->
+        <div class="sim-left">
+          <!-- IEN INPUT PANEL -->
+          <div id="panel-ien" class="card panel">
+            <div class="panel-head">
+              <div>
+                <h2>Tu evaluación IEN</h2>
+                <p class="muted-sm">Ingresa aciertos y errores o tu puntaje directo</p>
+              </div>
+              <div class="seg" role="group" aria-label="Modo de ingreso IEN">
+                <button type="button" class="seg-btn is-active" data-ien-mode="questions" aria-pressed="true">Por preguntas</button>
+                <button type="button" class="seg-btn" data-ien-mode="direct" aria-pressed="false">Puntaje directo</button>
+              </div>
+            </div>
+
+            <div id="ien-questions-box">
+              <div class="preset-row">
+                <label class="field-label" for="ien-preset">Regla de calificación</label>
+                <select id="ien-preset" class="select-sm"></select>
+              </div>
+              <div id="ien-blocks" class="eval-list"></div>
+              <p class="helper-note" id="ien-preset-desc"></p>
+            </div>
+
+            <div id="ien-direct-box" hidden>
+              <div class="direct-row">
+                <div class="direct-input-wrap">
+                  <label class="field-label" for="ien-direct-input">Puntaje obtenido</label>
+                  <input type="number" id="ien-direct-input" class="num-input big-num-input" min="0" step="0.01" placeholder="Ej. 415" />
+                </div>
+                <div class="seg" role="group" aria-label="Escala puntaje directo">
+                  <button type="button" class="seg-btn is-active" data-ien-scale="600" aria-pressed="true">/ 600</button>
+                  <button type="button" class="seg-btn" data-ien-scale="20" aria-pressed="false">/ 20</button>
+                </div>
+              </div>
+            </div>
+
+            <div id="ien-errors" class="alert-box" hidden></div>
+
+            <div class="panel-actions">
+              <button type="button" class="btn-ghost" id="ien-sample">Cargar ejemplo</button>
+              <button type="button" class="btn-ghost" id="ien-clear">Limpiar</button>
+            </div>
+          </div>
+
+          <!-- ORDINARIO INPUT PANEL -->
+          <div id="panel-ordinario" class="card panel" hidden>
+            <div class="panel-head">
+              <div>
+                <h2>Tus 3 exámenes Ordinario</h2>
+                <p class="muted-sm">Ingresa los puntajes parciales o simula por preguntas</p>
+              </div>
+              <div class="seg" role="group" aria-label="Modo Admisión Ordinario">
+                <button type="button" class="seg-btn is-active" data-ord-mode="scores" aria-pressed="true">Puntaje (/600)</button>
+                <button type="button" class="seg-btn" data-ord-mode="questions" aria-pressed="false">Por preguntas</button>
+              </div>
+            </div>
+            <div id="ord-rows" class="eval-list"></div>
+            <div id="ord-errors" class="alert-box" hidden></div>
+            <div class="panel-actions">
+              <button type="button" class="btn-ghost" id="ord-sample">Cargar ejemplo</button>
+              <button type="button" class="btn-ghost" id="ord-clear">Limpiar</button>
+            </div>
+          </div>
+
+          <!-- CEPRE INPUT PANEL -->
+          <div id="panel-cepre" class="card panel" hidden>
+            <div class="panel-head">
+              <div>
+                <h2>Tus notas CEPRE-UNI</h2>
+                <p class="muted-sm">La práctica más baja (1.ª–6.ª) se elimina al tener 2 o más</p>
+              </div>
+              <div class="seg" role="group" aria-label="Escala CEPRE-UNI">
+                <button type="button" class="seg-btn" data-cepre-scale="20" aria-pressed="false">/ 20</button>
+                <button type="button" class="seg-btn is-active" data-cepre-scale="150" aria-pressed="true">/ 150</button>
+              </div>
+            </div>
+            <div id="cepre-rows" class="eval-list"></div>
+            <div id="cepre-voc-box" class="voc-box" hidden>
+              <div class="voc-head">
+                <h3>Evaluaciones vocacionales (FAUA)</h3>
+                <span class="muted-sm">Se consideran las 5 mejores de 6 (×1.54) + PVD (×1.54)</span>
+              </div>
+              <div id="cepre-voc-rows" class="eval-list"></div>
+            </div>
+            <div class="panel-actions">
+              <button type="button" class="btn-ghost" id="cepre-sample">Cargar ejemplo</button>
+              <button type="button" class="btn-ghost" id="cepre-clear">Limpiar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Sticky Output Card -->
+        <aside class="sim-right">
+          <div class="card out-card" id="out-card">
+            <div class="out-top">
+              <div class="career-select-wrap">
+                <label class="visually-hidden" for="career-select">Carrera</label>
+                <select id="career-select" class="career-select"></select>
+              </div>
+              <div class="seg seg-sm" id="scope-seg" role="group" aria-label="Sede o ámbito"></div>
+            </div>
+
+            <div class="score-block">
+              <span class="score-label" id="out-label">Nota estimada</span>
+              <div class="score-main">
+                <span class="score-big" id="out-score">—</span>
+                <span class="score-denom" id="out-denom">/ 20</span>
+              </div>
+              <div class="score-subline">
+                <span class="mono-muted" id="out-raw">—</span>
+                <span class="mono-muted" id="out-progress">0 de 60 preguntas</span>
+              </div>
+              <div class="status-row">
+                <span class="status-badge is-neutral" id="out-status">Ingresa tus notas</span>
+                <span class="percentile-badge" id="out-percentile" hidden></span>
+              </div>
+            </div>
+
+            <!-- Cutoff Gauge -->
+            <div class="gauge-wrap">
+              <div class="gauge-bar">
+                <div class="gauge-band" id="gauge-band"></div>
+                <div class="gauge-avg-tick" id="gauge-avg" title="Corte promedio"></div>
+                <div class="gauge-marker is-proj" id="gauge-proj" hidden title="Proyección"></div>
+                <div class="gauge-marker is-cur" id="gauge-cur" hidden title="Tu nota"></div>
+              </div>
+              <div class="gauge-ticks">
+                <span id="gauge-min-tick">8</span>
+                <span id="gauge-mid-tick">14</span>
+                <span id="gauge-max-tick">20</span>
+              </div>
+            </div>
+
+            <!-- 3 Target Cards -->
+            <div class="targets-grid" id="targets-grid">
+              <button type="button" class="target-card" data-target="lo" aria-pressed="false">
+                <span class="target-title" id="t-lo-label">Mínimo</span>
+                <strong class="target-val" id="t-lo-val">—</strong>
+                <span class="target-sub" id="t-lo-sub">—</span>
+              </button>
+              <button type="button" class="target-card is-active" data-target="avg" aria-pressed="true">
+                <span class="target-title" id="t-avg-label">Promedio</span>
+                <strong class="target-val" id="t-avg-val">—</strong>
+                <span class="target-sub" id="t-avg-sub">—</span>
+              </button>
+              <button type="button" class="target-card" data-target="hi" aria-pressed="false">
+                <span class="target-title" id="t-hi-label">Más alto</span>
+                <strong class="target-val" id="t-hi-val">—</strong>
+                <span class="target-sub" id="t-hi-sub">—</span>
+              </button>
+            </div>
+
+            <!-- Actionable Gap / Needed Info -->
+            <div class="callout-box" id="out-callout">
+              <p id="out-callout-text">Selecciona una carrera e ingresa tus respuestas o puntajes para ver qué necesitas para ingresar.</p>
+            </div>
+
+            <!-- Vacancies Strip (IEN) -->
+            <div class="vacancies-strip" id="ien-vacancies-strip" hidden>
+              <span class="vac-title">Vacantes IEN 2027-1</span>
+              <div class="vac-pills" id="ien-vacancies-pills"></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Lower Section: Reach, Historical Cutoffs, 34-Career Comparator -->
+      <section class="lower-section">
+        <div class="card reach-card" id="reach-card" hidden>
+          <div class="section-head">
+            <div>
+              <h2>Carreras a tu alcance</h2>
+              <p class="muted-sm" id="reach-summary">Con tu puntaje actual alcanzas el corte promedio de 0 carreras.</p>
+            </div>
+          </div>
+          <div class="reach-groups">
+            <div>
+              <span class="reach-label">Alcanzas el corte promedio</span>
+              <div class="chip-grid" id="reach-ok"></div>
+            </div>
+            <div id="reach-near-wrap" hidden>
+              <span class="reach-label">Cerca del corte (≤ 0.60 pts)</span>
+              <div class="chip-grid" id="reach-near"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lower-two-col">
+          <div class="card hist-card">
+            <div class="section-head">
+              <div>
+                <h2 id="hist-title">Cortes históricos</h2>
+                <p class="muted-sm" id="hist-subtitle">Evolución por proceso de admisión</p>
+              </div>
+            </div>
+            <div id="hist-body"></div>
+          </div>
+
+          <div class="card sim-dist-card" id="ien-sim-card">
+            <div class="section-head">
+              <div>
+                <h2>Simulacro Oficial IEN 2027-1</h2>
+                <p class="muted-sm" id="sim-dist-sub">Distribución real de 2,781 participantes (escala /600)</p>
+              </div>
+            </div>
+            <div id="sim-dist-chart" class="mini-hist"></div>
+            <div id="sim-dist-stats" class="mini-stats"></div>
+          </div>
+        </div>
+
+        <div class="card comparator-card">
+          <div class="section-head comparator-head">
+            <div>
+              <h2>Comparador de las 34 carreras</h2>
+              <p class="muted-sm" id="comp-subtitle">Explora cortes mínimos, promedios y tu estado por especialidad</p>
+            </div>
+            <div class="comp-controls">
+              <input type="search" id="comp-search" class="search-input" placeholder="Buscar carrera o facultad…" />
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Carrera</th>
+                  <th>Facultad</th>
+                  <th class="num-col">Mínimo</th>
+                  <th class="num-col">Promedio</th>
+                  <th class="num-col">Más alto</th>
+                  <th class="num-col" id="comp-extra-col">Vac. 2027-1</th>
+                  <th>Tu estado</th>
+                </tr>
+              </thead>
+              <tbody id="comp-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Exámenes IEN Archive View -->
+    <section id="exams-view" hidden>
+      <div class="card exams-banner">
+        <div class="banner-text">
+          <h2>Archivo Completo de Exámenes IEN UNI (2007–2027)</h2>
+          <p>Recopilación de exámenes oficiales, solucionarios, simulacros y compilaciones para el Ingreso Escolar Nacional de la UNI.</p>
+        </div>
+        <div class="banner-actions">
+          <a id="master-drive-link" class="btn-primary" target="_blank" rel="noopener noreferrer">Carpeta Drive Completa</a>
+          <a id="online-sim-link" class="btn-outline" target="_blank" rel="noopener noreferrer">Simulacro IEN 2027 en línea</a>
+        </div>
+      </div>
+
+      <div class="rules-summary-grid" id="ien-rules-cards"></div>
+
+      <div class="card exams-filter-card">
+        <div class="filter-bar">
+          <input type="search" id="exam-search" class="search-input" placeholder="Buscar por año, academia o título (ej. 2025, Saco Oliveros, Delta)…" />
+          <select id="exam-year" class="select-sm">
+            <option value="all">Todos los años</option>
+          </select>
+          <select id="exam-type" class="select-sm">
+            <option value="all">Todos los tipos</option>
+            <option value="examen">Solo exámenes</option>
+            <option value="solucionario">Solo solucionarios</option>
+            <option value="ambos">Claves / ambos</option>
+            <option value="simulacro">Simulacros</option>
+          </select>
+        </div>
+        <div class="cat-pills" id="exam-cats"></div>
+      </div>
+
+      <div class="exams-grid" id="exams-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>Simulador UNI</strong> · Proyecto abierto para postulantes UNI e IEN.
+        <p class="muted-sm">
+          Fuentes verificadas:
+          <a href="https://ien.admision.uni.edu.pe/" target="_blank" rel="noopener noreferrer">ien.admision.uni.edu.pe</a> ·
+          <a href="https://www.datosabiertos.gob.pe/" target="_blank" rel="noopener noreferrer">datosabiertos.gob.pe (ODC-BY)</a> ·
+          <a href="https://github.com/unimauro/uni-admision-stats" target="_blank" rel="noopener noreferrer">unimauro/uni-admision-stats</a> ·
+          <a href="https://universetostudy.com/" target="_blank" rel="noopener noreferrer">universetostudy.com</a>
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="./docs/IEN_UNI_GUIA.md" target="_blank" rel="noopener noreferrer">Guía IEN (Markdown)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

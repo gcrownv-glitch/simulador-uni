@@ -1,0 +1,2479 @@
+{
+  "hasOfficialIenCutoffs": true,
+  "scale": 20,
+  "rawMaxScore": 600,
+  "cycles": [
+    "2023-1",
+    "2024-1",
+    "2025-1"
+  ],
+  "cycleNotes": {
+    "2023-1": "Microdatos oficiales UNI (postulantes e ingresantes IEN).",
+    "2024-1": "Microdatos oficiales UNI (postulantes e ingresantes IEN).",
+    "2025-1": "Microdatos oficiales UNI (solo ingresantes publicados para IEN 2025-1)."
+  },
+  "data": {
+    "2023-1": {
+      "A1": {
+        "general": {
+          "min20": 11.186,
+          "max20": 16.387,
+          "avg20": 12.919,
+          "min600": 335.6,
+          "max600": 491.6,
+          "admitted": 10,
+          "applicants": 405
+        },
+        "lima": {
+          "min20": 11.186,
+          "max20": 16.387,
+          "avg20": 13.026,
+          "min600": 335.6,
+          "max600": 491.6,
+          "admitted": 6,
+          "applicants": 289
+        },
+        "regiones": {
+          "min20": 12.288,
+          "max20": 13.207,
+          "avg20": 12.757,
+          "min600": 368.6,
+          "max600": 396.2,
+          "admitted": 4,
+          "applicants": 116
+        }
+      },
+      "C1": {
+        "general": {
+          "min20": 13.303,
+          "max20": 17.966,
+          "avg20": 15.161,
+          "min600": 399.1,
+          "max600": 539.0,
+          "admitted": 20,
+          "applicants": 712
+        },
+        "lima": {
+          "min20": 13.63,
+          "max20": 17.966,
+          "avg20": 15.87,
+          "min600": 408.9,
+          "max600": 539.0,
+          "admitted": 9,
+          "applicants": 445
+        },
+        "regiones": {
+          "min20": 13.303,
+          "max20": 16.343,
+          "avg20": 14.581,
+          "min600": 399.1,
+          "max600": 490.3,
+          "admitted": 11,
+          "applicants": 267
+        }
+      },
+      "M3": {
+        "general": {
+          "min20": 12.993,
+          "max20": 17.806,
+          "avg20": 15.158,
+          "min600": 389.8,
+          "max600": 534.2,
+          "admitted": 4,
+          "applicants": 76
+        },
+        "lima": {
+          "min20": 14.703,
+          "max20": 17.806,
+          "avg20": 15.88,
+          "min600": 441.1,
+          "max600": 534.2,
+          "admitted": 3,
+          "applicants": 54
+        },
+        "regiones": {
+          "min20": 12.993,
+          "max20": 12.993,
+          "avg20": 12.993,
+          "min600": 389.8,
+          "max600": 389.8,
+          "admitted": 1,
+          "applicants": 22
+        }
+      },
+      "M4": {
+        "general": {
+          "min20": 12.716,
+          "max20": 12.716,
+          "avg20": 12.716,
+          "min600": 381.5,
+          "max600": 381.5,
+          "admitted": 1,
+          "applicants": 33
+        },
+        "regiones": {
+          "min20": 12.716,
+          "max20": 12.716,
+          "avg20": 12.716,
+          "min600": 381.5,
+          "max600": 381.5,
+          "admitted": 1,
+          "applicants": 15
+        }
+      },
+      "M5": {
+        "general": {
+          "min20": 12.56,
+          "max20": 12.61,
+          "avg20": 12.585,
+          "min600": 376.8,
+          "max600": 378.3,
+          "admitted": 2,
+          "applicants": 12
+        },
+        "regiones": {
+          "min20": 12.56,
+          "max20": 12.61,
+          "avg20": 12.585,
+          "min600": 376.8,
+          "max600": 378.3,
+          "admitted": 2,
+          "applicants": 4
+        }
+      },
+      "M6": {
+        "general": {
+          "min20": 12.42,
+          "max20": 17.926,
+          "avg20": 14.708,
+          "min600": 372.6,
+          "max600": 537.8,
+          "admitted": 14,
+          "applicants": 330
+        },
+        "lima": {
+          "min20": 12.42,
+          "max20": 17.926,
+          "avg20": 14.897,
+          "min600": 372.6,
+          "max600": 537.8,
+          "admitted": 7,
+          "applicants": 214
+        },
+        "regiones": {
+          "min20": 12.673,
+          "max20": 16.733,
+          "avg20": 14.52,
+          "min600": 380.2,
+          "max600": 502.0,
+          "admitted": 7,
+          "applicants": 116
+        }
+      },
+      "N1": {
+        "general": {
+          "min20": 10.28,
+          "max20": 17.136,
+          "avg20": 13.002,
+          "min600": 308.4,
+          "max600": 514.1,
+          "admitted": 6,
+          "applicants": 36
+        },
+        "lima": {
+          "min20": 11.03,
+          "max20": 14.236,
+          "avg20": 12.546,
+          "min600": 330.9,
+          "max600": 427.1,
+          "admitted": 3,
+          "applicants": 25
+        },
+        "regiones": {
+          "min20": 10.28,
+          "max20": 17.136,
+          "avg20": 13.457,
+          "min600": 308.4,
+          "max600": 514.1,
+          "admitted": 3,
+          "applicants": 11
+        }
+      },
+      "N2": {
+        "general": {
+          "min20": 11.38,
+          "max20": 13.58,
+          "avg20": 12.481,
+          "min600": 341.4,
+          "max600": 407.4,
+          "admitted": 4,
+          "applicants": 18
+        },
+        "lima": {
+          "min20": 11.38,
+          "max20": 13.58,
+          "avg20": 12.251,
+          "min600": 341.4,
+          "max600": 407.4,
+          "admitted": 3,
+          "applicants": 14
+        },
+        "regiones": {
+          "min20": 13.17,
+          "max20": 13.17,
+          "avg20": 13.17,
+          "min600": 395.1,
+          "max600": 395.1,
+          "admitted": 1,
+          "applicants": 4
+        }
+      },
+      "N3": {
+        "general": {
+          "min20": 10.073,
+          "max20": 10.073,
+          "avg20": 10.073,
+          "min600": 302.2,
+          "max600": 302.2,
+          "admitted": 1,
+          "applicants": 5
+        },
+        "lima": {
+          "min20": 10.073,
+          "max20": 10.073,
+          "avg20": 10.073,
+          "min600": 302.2,
+          "max600": 302.2,
+          "admitted": 1,
+          "applicants": 4
+        }
+      },
+      "N5": {
+        "general": {
+          "min20": 11.706,
+          "max20": 18.21,
+          "avg20": 14.264,
+          "min600": 351.2,
+          "max600": 546.3,
+          "admitted": 4,
+          "applicants": 19
+        },
+        "lima": {
+          "min20": 11.706,
+          "max20": 18.21,
+          "avg20": 14.081,
+          "min600": 351.2,
+          "max600": 546.3,
+          "admitted": 3,
+          "applicants": 13
+        },
+        "regiones": {
+          "min20": 14.813,
+          "max20": 14.813,
+          "avg20": 14.813,
+          "min600": 444.4,
+          "max600": 444.4,
+          "admitted": 1,
+          "applicants": 6
+        }
+      },
+      "N6": {
+        "general": {
+          "min20": 10.28,
+          "max20": 13.863,
+          "avg20": 11.317,
+          "min600": 308.4,
+          "max600": 415.9,
+          "admitted": 7,
+          "applicants": 32
+        },
+        "lima": {
+          "min20": 10.28,
+          "max20": 13.863,
+          "avg20": 11.612,
+          "min600": 308.4,
+          "max600": 415.9,
+          "admitted": 5,
+          "applicants": 26
+        },
+        "regiones": {
+          "min20": 10.5,
+          "max20": 10.66,
+          "avg20": 10.58,
+          "min600": 315.0,
+          "max600": 319.8,
+          "admitted": 2,
+          "applicants": 6
+        }
+      },
+      "L1": {
+        "general": {
+          "min20": 12.003,
+          "max20": 15.543,
+          "avg20": 13.356,
+          "min600": 360.1,
+          "max600": 466.3,
+          "admitted": 3,
+          "applicants": 37
+        },
+        "lima": {
+          "min20": 15.543,
+          "max20": 15.543,
+          "avg20": 15.543,
+          "min600": 466.3,
+          "max600": 466.3,
+          "admitted": 1,
+          "applicants": 23
+        },
+        "regiones": {
+          "min20": 12.003,
+          "max20": 12.523,
+          "avg20": 12.263,
+          "min600": 360.1,
+          "max600": 375.7,
+          "admitted": 2,
+          "applicants": 14
+        }
+      },
+      "L2": {
+        "general": {
+          "min20": 11.363,
+          "max20": 16.246,
+          "avg20": 14.321,
+          "min600": 340.9,
+          "max600": 487.4,
+          "admitted": 6,
+          "applicants": 86
+        },
+        "lima": {
+          "min20": 14.156,
+          "max20": 16.246,
+          "avg20": 15.195,
+          "min600": 424.7,
+          "max600": 487.4,
+          "admitted": 3,
+          "applicants": 60
+        },
+        "regiones": {
+          "min20": 11.363,
+          "max20": 15.233,
+          "avg20": 13.447,
+          "min600": 340.9,
+          "max600": 457.0,
+          "admitted": 3,
+          "applicants": 26
+        }
+      },
+      "L3": {
+        "general": {
+          "min20": 11.43,
+          "max20": 19.05,
+          "avg20": 14.578,
+          "min600": 342.9,
+          "max600": 571.5,
+          "admitted": 5,
+          "applicants": 40
+        },
+        "lima": {
+          "min20": 14.563,
+          "max20": 19.05,
+          "avg20": 16.191,
+          "min600": 436.9,
+          "max600": 571.5,
+          "admitted": 3,
+          "applicants": 27
+        },
+        "regiones": {
+          "min20": 11.43,
+          "max20": 12.886,
+          "avg20": 12.158,
+          "min600": 342.9,
+          "max600": 386.6,
+          "admitted": 2,
+          "applicants": 13
+        }
+      },
+      "L4": {
+        "general": {
+          "min20": 10.87,
+          "max20": 16.166,
+          "avg20": 13.841,
+          "min600": 326.1,
+          "max600": 485.0,
+          "admitted": 4,
+          "applicants": 68
+        },
+        "lima": {
+          "min20": 13.713,
+          "max20": 16.166,
+          "avg20": 14.939,
+          "min600": 411.4,
+          "max600": 485.0,
+          "admitted": 2,
+          "applicants": 47
+        },
+        "regiones": {
+          "min20": 10.87,
+          "max20": 14.613,
+          "avg20": 12.741,
+          "min600": 326.1,
+          "max600": 438.4,
+          "admitted": 2,
+          "applicants": 21
+        }
+      },
+      "I1": {
+        "general": {
+          "min20": 11.26,
+          "max20": 17.0,
+          "avg20": 13.372,
+          "min600": 337.8,
+          "max600": 510.0,
+          "admitted": 8,
+          "applicants": 299
+        },
+        "lima": {
+          "min20": 13.826,
+          "max20": 17.0,
+          "avg20": 15.413,
+          "min600": 414.8,
+          "max600": 510.0,
+          "admitted": 2,
+          "applicants": 221
+        },
+        "regiones": {
+          "min20": 11.26,
+          "max20": 16.19,
+          "avg20": 12.692,
+          "min600": 337.8,
+          "max600": 485.7,
+          "admitted": 6,
+          "applicants": 78
+        }
+      },
+      "I2": {
+        "general": {
+          "min20": 11.123,
+          "max20": 16.986,
+          "avg20": 14.541,
+          "min600": 333.7,
+          "max600": 509.6,
+          "admitted": 13,
+          "applicants": 647
+        },
+        "lima": {
+          "min20": 13.62,
+          "max20": 16.986,
+          "avg20": 15.811,
+          "min600": 408.6,
+          "max600": 509.6,
+          "admitted": 7,
+          "applicants": 519
+        },
+        "regiones": {
+          "min20": 11.123,
+          "max20": 14.28,
+          "avg20": 13.059,
+          "min600": 333.7,
+          "max600": 428.4,
+          "admitted": 6,
+          "applicants": 128
+        }
+      },
+      "G1": {
+        "general": {
+          "min20": 14.626,
+          "max20": 14.626,
+          "avg20": 14.626,
+          "min600": 438.8,
+          "max600": 438.8,
+          "admitted": 1,
+          "applicants": 28
+        },
+        "regiones": {
+          "min20": 14.626,
+          "max20": 14.626,
+          "avg20": 14.626,
+          "min600": 438.8,
+          "max600": 438.8,
+          "admitted": 1,
+          "applicants": 11
+        }
+      },
+      "G2": {
+        "general": {
+          "min20": 10.843,
+          "max20": 10.843,
+          "avg20": 10.843,
+          "min600": 325.3,
+          "max600": 325.3,
+          "admitted": 1,
+          "applicants": 18
+        },
+        "lima": {
+          "min20": 10.843,
+          "max20": 10.843,
+          "avg20": 10.843,
+          "min600": 325.3,
+          "max600": 325.3,
+          "admitted": 1,
+          "applicants": 11
+        }
+      },
+      "G3": {
+        "general": {
+          "min20": 10.246,
+          "max20": 17.333,
+          "avg20": 12.058,
+          "min600": 307.4,
+          "max600": 520.0,
+          "admitted": 10,
+          "applicants": 111
+        },
+        "lima": {
+          "min20": 10.253,
+          "max20": 12.426,
+          "avg20": 11.207,
+          "min600": 307.6,
+          "max600": 372.8,
+          "admitted": 5,
+          "applicants": 71
+        },
+        "regiones": {
+          "min20": 10.246,
+          "max20": 17.333,
+          "avg20": 12.909,
+          "min600": 307.4,
+          "max600": 520.0,
+          "admitted": 5,
+          "applicants": 40
+        }
+      },
+      "S1": {
+        "general": {
+          "min20": 10.78,
+          "max20": 17.15,
+          "avg20": 13.337,
+          "min600": 323.4,
+          "max600": 514.5,
+          "admitted": 3,
+          "applicants": 20
+        },
+        "lima": {
+          "min20": 10.78,
+          "max20": 12.08,
+          "avg20": 11.43,
+          "min600": 323.4,
+          "max600": 362.4,
+          "admitted": 2,
+          "applicants": 14
+        },
+        "regiones": {
+          "min20": 17.15,
+          "max20": 17.15,
+          "avg20": 17.15,
+          "min600": 514.5,
+          "max600": 514.5,
+          "admitted": 1,
+          "applicants": 6
+        }
+      },
+      "S2": {
+        "general": {
+          "min20": 11.206,
+          "max20": 12.66,
+          "avg20": 11.933,
+          "min600": 336.2,
+          "max600": 379.8,
+          "admitted": 2,
+          "applicants": 8
+        },
+        "lima": {
+          "min20": 11.206,
+          "max20": 12.66,
+          "avg20": 11.933,
+          "min600": 336.2,
+          "max600": 379.8,
+          "admitted": 2,
+          "applicants": 5
+        }
+      },
+      "S3": {
+        "general": {
+          "min20": 10.416,
+          "max20": 16.18,
+          "avg20": 12.097,
+          "min600": 312.5,
+          "max600": 485.4,
+          "admitted": 8,
+          "applicants": 81
+        },
+        "lima": {
+          "min20": 12.63,
+          "max20": 12.63,
+          "avg20": 12.63,
+          "min600": 378.9,
+          "max600": 378.9,
+          "admitted": 1,
+          "applicants": 50
+        },
+        "regiones": {
+          "min20": 10.416,
+          "max20": 16.18,
+          "avg20": 12.021,
+          "min600": 312.5,
+          "max600": 485.4,
+          "admitted": 7,
+          "applicants": 31
+        }
+      },
+      "E1": {
+        "general": {
+          "min20": 10.076,
+          "max20": 15.806,
+          "avg20": 12.23,
+          "min600": 302.3,
+          "max600": 474.2,
+          "admitted": 12,
+          "applicants": 117
+        },
+        "lima": {
+          "min20": 10.763,
+          "max20": 15.806,
+          "avg20": 12.562,
+          "min600": 322.9,
+          "max600": 474.2,
+          "admitted": 7,
+          "applicants": 69
+        },
+        "regiones": {
+          "min20": 10.076,
+          "max20": 14.22,
+          "avg20": 11.764,
+          "min600": 302.3,
+          "max600": 426.6,
+          "admitted": 5,
+          "applicants": 48
+        }
+      },
+      "E3": {
+        "general": {
+          "min20": 10.556,
+          "max20": 16.196,
+          "avg20": 12.342,
+          "min600": 316.7,
+          "max600": 485.9,
+          "admitted": 6,
+          "applicants": 33
+        },
+        "lima": {
+          "min20": 10.556,
+          "max20": 16.196,
+          "avg20": 12.342,
+          "min600": 316.7,
+          "max600": 485.9,
+          "admitted": 6,
+          "applicants": 27
+        }
+      },
+      "Q1": {
+        "general": {
+          "min20": 11.83,
+          "max20": 17.793,
+          "avg20": 14.008,
+          "min600": 354.9,
+          "max600": 533.8,
+          "admitted": 7,
+          "applicants": 58
+        },
+        "lima": {
+          "min20": 11.83,
+          "max20": 17.793,
+          "avg20": 13.711,
+          "min600": 354.9,
+          "max600": 533.8,
+          "admitted": 4,
+          "applicants": 39
+        },
+        "regiones": {
+          "min20": 12.286,
+          "max20": 15.626,
+          "avg20": 14.405,
+          "min600": 368.6,
+          "max600": 468.8,
+          "admitted": 3,
+          "applicants": 19
+        }
+      },
+      "P2": {
+        "general": {
+          "min20": 12.353,
+          "max20": 12.353,
+          "avg20": 12.353,
+          "min600": 370.6,
+          "max600": 370.6,
+          "admitted": 1,
+          "applicants": 12
+        },
+        "lima": {
+          "min20": 12.353,
+          "max20": 12.353,
+          "avg20": 12.353,
+          "min600": 370.6,
+          "max600": 370.6,
+          "admitted": 1,
+          "applicants": 6
+        }
+      },
+      "P3": {
+        "general": {
+          "min20": 16.616,
+          "max20": 16.616,
+          "avg20": 16.616,
+          "min600": 498.5,
+          "max600": 498.5,
+          "admitted": 1,
+          "applicants": 7
+        },
+        "lima": {
+          "min20": 16.616,
+          "max20": 16.616,
+          "avg20": 16.616,
+          "min600": 498.5,
+          "max600": 498.5,
+          "admitted": 1,
+          "applicants": 5
+        }
+      }
+    },
+    "2024-1": {
+      "A1": {
+        "general": {
+          "min20": 10.422,
+          "max20": 13.094,
+          "avg20": 11.731,
+          "min600": 312.7,
+          "max600": 392.8,
+          "admitted": 11,
+          "applicants": 401
+        },
+        "lima": {
+          "min20": 10.627,
+          "max20": 12.608,
+          "avg20": 11.678,
+          "min600": 318.8,
+          "max600": 378.2,
+          "admitted": 4,
+          "applicants": 283
+        },
+        "regiones": {
+          "min20": 10.422,
+          "max20": 13.094,
+          "avg20": 11.762,
+          "min600": 312.7,
+          "max600": 392.8,
+          "admitted": 7,
+          "applicants": 118
+        }
+      },
+      "C1": {
+        "general": {
+          "min20": 14.106,
+          "max20": 18.03,
+          "avg20": 15.212,
+          "min600": 423.2,
+          "max600": 540.9,
+          "admitted": 14,
+          "applicants": 727
+        },
+        "lima": {
+          "min20": 15.213,
+          "max20": 18.03,
+          "avg20": 16.129,
+          "min600": 456.4,
+          "max600": 540.9,
+          "admitted": 6,
+          "applicants": 422
+        },
+        "regiones": {
+          "min20": 14.106,
+          "max20": 14.88,
+          "avg20": 14.524,
+          "min600": 423.2,
+          "max600": 446.4,
+          "admitted": 8,
+          "applicants": 305
+        }
+      },
+      "M3": {
+        "general": {
+          "min20": 17.05,
+          "max20": 17.05,
+          "avg20": 17.05,
+          "min600": 511.5,
+          "max600": 511.5,
+          "admitted": 1,
+          "applicants": 101
+        },
+        "lima": {
+          "min20": 17.05,
+          "max20": 17.05,
+          "avg20": 17.05,
+          "min600": 511.5,
+          "max600": 511.5,
+          "admitted": 1,
+          "applicants": 68
+        }
+      },
+      "M4": {
+        "general": {
+          "min20": 12.77,
+          "max20": 16.903,
+          "avg20": 14.699,
+          "min600": 383.1,
+          "max600": 507.1,
+          "admitted": 3,
+          "applicants": 46
+        },
+        "regiones": {
+          "min20": 12.77,
+          "max20": 16.903,
+          "avg20": 14.699,
+          "min600": 383.1,
+          "max600": 507.1,
+          "admitted": 3,
+          "applicants": 28
+        }
+      },
+      "M6": {
+        "general": {
+          "min20": 11.363,
+          "max20": 17.343,
+          "avg20": 15.153,
+          "min600": 340.9,
+          "max600": 520.3,
+          "admitted": 16,
+          "applicants": 366
+        },
+        "lima": {
+          "min20": 13.71,
+          "max20": 16.593,
+          "avg20": 15.25,
+          "min600": 411.3,
+          "max600": 497.8,
+          "admitted": 7,
+          "applicants": 227
+        },
+        "regiones": {
+          "min20": 11.363,
+          "max20": 17.343,
+          "avg20": 15.077,
+          "min600": 340.9,
+          "max600": 520.3,
+          "admitted": 9,
+          "applicants": 139
+        }
+      },
+      "N1": {
+        "general": {
+          "min20": 11.583,
+          "max20": 16.846,
+          "avg20": 13.86,
+          "min600": 347.5,
+          "max600": 505.4,
+          "admitted": 8,
+          "applicants": 35
+        },
+        "lima": {
+          "min20": 13.976,
+          "max20": 16.846,
+          "avg20": 15.371,
+          "min600": 419.3,
+          "max600": 505.4,
+          "admitted": 4,
+          "applicants": 25
+        },
+        "regiones": {
+          "min20": 11.583,
+          "max20": 12.826,
+          "avg20": 12.349,
+          "min600": 347.5,
+          "max600": 384.8,
+          "admitted": 4,
+          "applicants": 10
+        }
+      },
+      "N2": {
+        "general": {
+          "min20": 11.433,
+          "max20": 13.68,
+          "avg20": 12.556,
+          "min600": 343.0,
+          "max600": 410.4,
+          "admitted": 2,
+          "applicants": 24
+        },
+        "lima": {
+          "min20": 13.68,
+          "max20": 13.68,
+          "avg20": 13.68,
+          "min600": 410.4,
+          "max600": 410.4,
+          "admitted": 1,
+          "applicants": 16
+        },
+        "regiones": {
+          "min20": 11.433,
+          "max20": 11.433,
+          "avg20": 11.433,
+          "min600": 343.0,
+          "max600": 343.0,
+          "admitted": 1,
+          "applicants": 8
+        }
+      },
+      "N3": {
+        "general": {
+          "min20": 10.643,
+          "max20": 14.83,
+          "avg20": 12.736,
+          "min600": 319.3,
+          "max600": 444.9,
+          "admitted": 2,
+          "applicants": 9
+        },
+        "lima": {
+          "min20": 10.643,
+          "max20": 14.83,
+          "avg20": 12.736,
+          "min600": 319.3,
+          "max600": 444.9,
+          "admitted": 2,
+          "applicants": 6
+        }
+      },
+      "N5": {
+        "general": {
+          "min20": 10.636,
+          "max20": 15.02,
+          "avg20": 12.522,
+          "min600": 319.1,
+          "max600": 450.6,
+          "admitted": 3,
+          "applicants": 20
+        },
+        "lima": {
+          "min20": 11.91,
+          "max20": 15.02,
+          "avg20": 13.465,
+          "min600": 357.3,
+          "max600": 450.6,
+          "admitted": 2,
+          "applicants": 9
+        },
+        "regiones": {
+          "min20": 10.636,
+          "max20": 10.636,
+          "avg20": 10.636,
+          "min600": 319.1,
+          "max600": 319.1,
+          "admitted": 1,
+          "applicants": 11
+        }
+      },
+      "N6": {
+        "general": {
+          "min20": 10.763,
+          "max20": 12.23,
+          "avg20": 11.313,
+          "min600": 322.9,
+          "max600": 366.9,
+          "admitted": 4,
+          "applicants": 28
+        },
+        "lima": {
+          "min20": 10.763,
+          "max20": 12.23,
+          "avg20": 11.313,
+          "min600": 322.9,
+          "max600": 366.9,
+          "admitted": 4,
+          "applicants": 22
+        }
+      },
+      "L1": {
+        "general": {
+          "min20": 11.196,
+          "max20": 12.673,
+          "avg20": 11.903,
+          "min600": 335.9,
+          "max600": 380.2,
+          "admitted": 3,
+          "applicants": 55
+        },
+        "regiones": {
+          "min20": 11.196,
+          "max20": 12.673,
+          "avg20": 11.903,
+          "min600": 335.9,
+          "max600": 380.2,
+          "admitted": 3,
+          "applicants": 13
+        }
+      },
+      "L2": {
+        "general": {
+          "min20": 12.463,
+          "max20": 15.85,
+          "avg20": 13.904,
+          "min600": 373.9,
+          "max600": 475.5,
+          "admitted": 5,
+          "applicants": 94
+        },
+        "lima": {
+          "min20": 13.086,
+          "max20": 14.613,
+          "avg20": 13.736,
+          "min600": 392.6,
+          "max600": 438.4,
+          "admitted": 3,
+          "applicants": 68
+        },
+        "regiones": {
+          "min20": 12.463,
+          "max20": 15.85,
+          "avg20": 14.156,
+          "min600": 373.9,
+          "max600": 475.5,
+          "admitted": 2,
+          "applicants": 26
+        }
+      },
+      "L3": {
+        "general": {
+          "min20": 11.543,
+          "max20": 15.173,
+          "avg20": 13.508,
+          "min600": 346.3,
+          "max600": 455.2,
+          "admitted": 5,
+          "applicants": 44
+        },
+        "lima": {
+          "min20": 13.623,
+          "max20": 13.623,
+          "avg20": 13.623,
+          "min600": 408.7,
+          "max600": 408.7,
+          "admitted": 1,
+          "applicants": 26
+        },
+        "regiones": {
+          "min20": 11.543,
+          "max20": 15.173,
+          "avg20": 13.479,
+          "min600": 346.3,
+          "max600": 455.2,
+          "admitted": 4,
+          "applicants": 18
+        }
+      },
+      "L4": {
+        "general": {
+          "min20": 11.48,
+          "max20": 16.7,
+          "avg20": 14.363,
+          "min600": 344.4,
+          "max600": 501.0,
+          "admitted": 6,
+          "applicants": 57
+        },
+        "lima": {
+          "min20": 13.183,
+          "max20": 16.7,
+          "avg20": 14.578,
+          "min600": 395.5,
+          "max600": 501.0,
+          "admitted": 3,
+          "applicants": 34
+        },
+        "regiones": {
+          "min20": 11.48,
+          "max20": 15.623,
+          "avg20": 14.148,
+          "min600": 344.4,
+          "max600": 468.7,
+          "admitted": 3,
+          "applicants": 23
+        }
+      },
+      "I1": {
+        "general": {
+          "min20": 13.003,
+          "max20": 16.626,
+          "avg20": 14.806,
+          "min600": 390.1,
+          "max600": 498.8,
+          "admitted": 9,
+          "applicants": 395
+        },
+        "lima": {
+          "min20": 15.39,
+          "max20": 16.626,
+          "avg20": 16.076,
+          "min600": 461.7,
+          "max600": 498.8,
+          "admitted": 4,
+          "applicants": 297
+        },
+        "regiones": {
+          "min20": 13.003,
+          "max20": 14.626,
+          "avg20": 13.79,
+          "min600": 390.1,
+          "max600": 438.8,
+          "admitted": 5,
+          "applicants": 98
+        }
+      },
+      "I2": {
+        "general": {
+          "min20": 12.056,
+          "max20": 17.473,
+          "avg20": 14.285,
+          "min600": 361.7,
+          "max600": 524.2,
+          "admitted": 13,
+          "applicants": 643
+        },
+        "lima": {
+          "min20": 14.156,
+          "max20": 16.1,
+          "avg20": 15.336,
+          "min600": 424.7,
+          "max600": 483.0,
+          "admitted": 6,
+          "applicants": 508
+        },
+        "regiones": {
+          "min20": 12.056,
+          "max20": 17.473,
+          "avg20": 13.385,
+          "min600": 361.7,
+          "max600": 524.2,
+          "admitted": 7,
+          "applicants": 135
+        }
+      },
+      "I3": {
+        "general": {
+          "min20": 14.573,
+          "max20": 16.93,
+          "avg20": 15.918,
+          "min600": 437.2,
+          "max600": 507.9,
+          "admitted": 7,
+          "applicants": 187
+        },
+        "lima": {
+          "min20": 14.573,
+          "max20": 16.67,
+          "avg20": 15.428,
+          "min600": 437.2,
+          "max600": 500.1,
+          "admitted": 4,
+          "applicants": 117
+        },
+        "regiones": {
+          "min20": 15.95,
+          "max20": 16.93,
+          "avg20": 16.571,
+          "min600": 478.5,
+          "max600": 507.9,
+          "admitted": 3,
+          "applicants": 70
+        }
+      },
+      "G1": {
+        "general": {
+          "min20": 10.076,
+          "max20": 16.92,
+          "avg20": 12.819,
+          "min600": 302.3,
+          "max600": 507.6,
+          "admitted": 3,
+          "applicants": 46
+        },
+        "lima": {
+          "min20": 16.92,
+          "max20": 16.92,
+          "avg20": 16.92,
+          "min600": 507.6,
+          "max600": 507.6,
+          "admitted": 1,
+          "applicants": 26
+        },
+        "regiones": {
+          "min20": 10.076,
+          "max20": 11.46,
+          "avg20": 10.768,
+          "min600": 302.3,
+          "max600": 343.8,
+          "admitted": 2,
+          "applicants": 20
+        }
+      },
+      "G3": {
+        "general": {
+          "min20": 10.31,
+          "max20": 17.153,
+          "avg20": 13.386,
+          "min600": 309.3,
+          "max600": 514.6,
+          "admitted": 11,
+          "applicants": 152
+        },
+        "lima": {
+          "min20": 12.373,
+          "max20": 17.153,
+          "avg20": 14.592,
+          "min600": 371.2,
+          "max600": 514.6,
+          "admitted": 5,
+          "applicants": 86
+        },
+        "regiones": {
+          "min20": 10.31,
+          "max20": 14.443,
+          "avg20": 12.381,
+          "min600": 309.3,
+          "max600": 433.3,
+          "admitted": 6,
+          "applicants": 66
+        }
+      },
+      "S1": {
+        "general": {
+          "min20": 10.413,
+          "max20": 14.756,
+          "avg20": 12.181,
+          "min600": 312.4,
+          "max600": 442.7,
+          "admitted": 6,
+          "applicants": 28
+        },
+        "lima": {
+          "min20": 10.413,
+          "max20": 14.756,
+          "avg20": 12.152,
+          "min600": 312.4,
+          "max600": 442.7,
+          "admitted": 5,
+          "applicants": 15
+        },
+        "regiones": {
+          "min20": 12.326,
+          "max20": 12.326,
+          "avg20": 12.326,
+          "min600": 369.8,
+          "max600": 369.8,
+          "admitted": 1,
+          "applicants": 13
+        }
+      },
+      "S2": {
+        "general": {
+          "min20": 10.353,
+          "max20": 13.783,
+          "avg20": 12.068,
+          "min600": 310.6,
+          "max600": 413.5,
+          "admitted": 2,
+          "applicants": 14
+        },
+        "lima": {
+          "min20": 10.353,
+          "max20": 10.353,
+          "avg20": 10.353,
+          "min600": 310.6,
+          "max600": 310.6,
+          "admitted": 1,
+          "applicants": 12
+        },
+        "regiones": {
+          "min20": 13.783,
+          "max20": 13.783,
+          "avg20": 13.783,
+          "min600": 413.5,
+          "max600": 413.5,
+          "admitted": 1,
+          "applicants": 2
+        }
+      },
+      "S3": {
+        "general": {
+          "min20": 10.193,
+          "max20": 10.516,
+          "avg20": 10.354,
+          "min600": 305.8,
+          "max600": 315.5,
+          "admitted": 2,
+          "applicants": 69
+        },
+        "regiones": {
+          "min20": 10.193,
+          "max20": 10.516,
+          "avg20": 10.354,
+          "min600": 305.8,
+          "max600": 315.5,
+          "admitted": 2,
+          "applicants": 24
+        }
+      },
+      "E1": {
+        "general": {
+          "min20": 12.48,
+          "max20": 15.493,
+          "avg20": 13.817,
+          "min600": 374.4,
+          "max600": 464.8,
+          "admitted": 9,
+          "applicants": 150
+        },
+        "lima": {
+          "min20": 12.48,
+          "max20": 15.493,
+          "avg20": 13.856,
+          "min600": 374.4,
+          "max600": 464.8,
+          "admitted": 6,
+          "applicants": 103
+        },
+        "regiones": {
+          "min20": 13.08,
+          "max20": 14.256,
+          "avg20": 13.74,
+          "min600": 392.4,
+          "max600": 427.7,
+          "admitted": 3,
+          "applicants": 47
+        }
+      },
+      "E3": {
+        "general": {
+          "min20": 12.796,
+          "max20": 15.726,
+          "avg20": 13.978,
+          "min600": 383.9,
+          "max600": 471.8,
+          "admitted": 5,
+          "applicants": 41
+        },
+        "lima": {
+          "min20": 15.726,
+          "max20": 15.726,
+          "avg20": 15.726,
+          "min600": 471.8,
+          "max600": 471.8,
+          "admitted": 1,
+          "applicants": 21
+        },
+        "regiones": {
+          "min20": 12.796,
+          "max20": 15.423,
+          "avg20": 13.54,
+          "min600": 383.9,
+          "max600": 462.7,
+          "admitted": 4,
+          "applicants": 20
+        }
+      },
+      "Q1": {
+        "general": {
+          "min20": 10.183,
+          "max20": 16.683,
+          "avg20": 12.32,
+          "min600": 305.5,
+          "max600": 500.5,
+          "admitted": 16,
+          "applicants": 89
+        },
+        "lima": {
+          "min20": 10.183,
+          "max20": 16.683,
+          "avg20": 12.535,
+          "min600": 305.5,
+          "max600": 500.5,
+          "admitted": 10,
+          "applicants": 61
+        },
+        "regiones": {
+          "min20": 10.59,
+          "max20": 14.446,
+          "avg20": 11.962,
+          "min600": 317.7,
+          "max600": 433.4,
+          "admitted": 6,
+          "applicants": 28
+        }
+      },
+      "P2": {
+        "general": {
+          "min20": 10.643,
+          "max20": 10.643,
+          "avg20": 10.643,
+          "min600": 319.3,
+          "max600": 319.3,
+          "admitted": 1,
+          "applicants": 14
+        },
+        "regiones": {
+          "min20": 10.643,
+          "max20": 10.643,
+          "avg20": 10.643,
+          "min600": 319.3,
+          "max600": 319.3,
+          "admitted": 1,
+          "applicants": 6
+        }
+      },
+      "P3": {
+        "general": {
+          "min20": 11.616,
+          "max20": 11.616,
+          "avg20": 11.616,
+          "min600": 348.5,
+          "max600": 348.5,
+          "admitted": 1,
+          "applicants": 13
+        },
+        "lima": {
+          "min20": 11.616,
+          "max20": 11.616,
+          "avg20": 11.616,
+          "min600": 348.5,
+          "max600": 348.5,
+          "admitted": 1,
+          "applicants": 9
+        }
+      }
+    },
+    "2025-1": {
+      "A1": {
+        "general": {
+          "min20": 10.706,
+          "max20": 16.955,
+          "avg20": 13.359,
+          "min600": 321.2,
+          "max600": 508.6,
+          "admitted": 9,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 12.409,
+          "max20": 16.955,
+          "avg20": 14.02,
+          "min600": 372.3,
+          "max600": 508.6,
+          "admitted": 6,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 10.706,
+          "max20": 13.551,
+          "avg20": 12.035,
+          "min600": 321.2,
+          "max600": 406.5,
+          "admitted": 3,
+          "applicants": null
+        }
+      },
+      "C1": {
+        "general": {
+          "min20": 15.04,
+          "max20": 17.36,
+          "avg20": 16.074,
+          "min600": 451.2,
+          "max600": 520.8,
+          "admitted": 11,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 16.476,
+          "max20": 17.113,
+          "avg20": 16.708,
+          "min600": 494.3,
+          "max600": 513.4,
+          "admitted": 4,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 15.04,
+          "max20": 17.36,
+          "avg20": 15.712,
+          "min600": 451.2,
+          "max600": 520.8,
+          "admitted": 7,
+          "applicants": null
+        }
+      },
+      "M3": {
+        "general": {
+          "min20": 14.94,
+          "max20": 16.8,
+          "avg20": 15.904,
+          "min600": 448.2,
+          "max600": 504.0,
+          "admitted": 5,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 16.64,
+          "max20": 16.8,
+          "avg20": 16.72,
+          "min600": 499.2,
+          "max600": 504.0,
+          "admitted": 2,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 14.94,
+          "max20": 16.173,
+          "avg20": 15.36,
+          "min600": 448.2,
+          "max600": 485.2,
+          "admitted": 3,
+          "applicants": null
+        }
+      },
+      "M4": {
+        "general": {
+          "min20": 16.753,
+          "max20": 16.753,
+          "avg20": 16.753,
+          "min600": 502.6,
+          "max600": 502.6,
+          "admitted": 1,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 16.753,
+          "max20": 16.753,
+          "avg20": 16.753,
+          "min600": 502.6,
+          "max600": 502.6,
+          "admitted": 1,
+          "applicants": null
+        }
+      },
+      "M6": {
+        "general": {
+          "min20": 12.936,
+          "max20": 18.44,
+          "avg20": 15.754,
+          "min600": 388.1,
+          "max600": 553.2,
+          "admitted": 15,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 12.936,
+          "max20": 18.44,
+          "avg20": 15.67,
+          "min600": 388.1,
+          "max600": 553.2,
+          "admitted": 8,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 14.32,
+          "max20": 17.68,
+          "avg20": 15.849,
+          "min600": 429.6,
+          "max600": 530.4,
+          "admitted": 7,
+          "applicants": null
+        }
+      },
+      "N1": {
+        "general": {
+          "min20": 10.213,
+          "max20": 17.41,
+          "avg20": 13.018,
+          "min600": 306.4,
+          "max600": 522.3,
+          "admitted": 11,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 11.246,
+          "max20": 14.193,
+          "avg20": 12.764,
+          "min600": 337.4,
+          "max600": 425.8,
+          "admitted": 6,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 10.213,
+          "max20": 17.41,
+          "avg20": 13.322,
+          "min600": 306.4,
+          "max600": 522.3,
+          "admitted": 5,
+          "applicants": null
+        }
+      },
+      "N2": {
+        "general": {
+          "min20": 11.806,
+          "max20": 15.286,
+          "avg20": 13.435,
+          "min600": 354.2,
+          "max600": 458.6,
+          "admitted": 3,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 11.806,
+          "max20": 15.286,
+          "avg20": 13.546,
+          "min600": 354.2,
+          "max600": 458.6,
+          "admitted": 2,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 13.213,
+          "max20": 13.213,
+          "avg20": 13.213,
+          "min600": 396.4,
+          "max600": 396.4,
+          "admitted": 1,
+          "applicants": null
+        }
+      },
+      "N3": {
+        "general": {
+          "min20": 12.126,
+          "max20": 15.873,
+          "avg20": 13.999,
+          "min600": 363.8,
+          "max600": 476.2,
+          "admitted": 2,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 12.126,
+          "max20": 15.873,
+          "avg20": 13.999,
+          "min600": 363.8,
+          "max600": 476.2,
+          "admitted": 2,
+          "applicants": null
+        }
+      },
+      "N5": {
+        "general": {
+          "min20": 10.516,
+          "max20": 14.55,
+          "avg20": 12.246,
+          "min600": 315.5,
+          "max600": 436.5,
+          "admitted": 3,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 11.673,
+          "max20": 14.55,
+          "avg20": 13.111,
+          "min600": 350.2,
+          "max600": 436.5,
+          "admitted": 2,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 10.516,
+          "max20": 10.516,
+          "avg20": 10.516,
+          "min600": 315.5,
+          "max600": 315.5,
+          "admitted": 1,
+          "applicants": null
+        }
+      },
+      "N6": {
+        "general": {
+          "min20": 12.486,
+          "max20": 13.92,
+          "avg20": 13.144,
+          "min600": 374.6,
+          "max600": 417.6,
+          "admitted": 3,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 12.486,
+          "max20": 13.026,
+          "avg20": 12.756,
+          "min600": 374.6,
+          "max600": 390.8,
+          "admitted": 2,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 13.92,
+          "max20": 13.92,
+          "avg20": 13.92,
+          "min600": 417.6,
+          "max600": 417.6,
+          "admitted": 1,
+          "applicants": null
+        }
+      },
+      "L1": {
+        "general": {
+          "min20": 12.446,
+          "max20": 16.56,
+          "avg20": 14.405,
+          "min600": 373.4,
+          "max600": 496.8,
+          "admitted": 4,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 12.446,
+          "max20": 13.38,
+          "avg20": 12.913,
+          "min600": 373.4,
+          "max600": 401.4,
+          "admitted": 2,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 15.236,
+          "max20": 16.56,
+          "avg20": 15.898,
+          "min600": 457.1,
+          "max600": 496.8,
+          "admitted": 2,
+          "applicants": null
+        }
+      },
+      "L2": {
+        "general": {
+          "min20": 11.81,
+          "max20": 17.18,
+          "avg20": 14.563,
+          "min600": 354.3,
+          "max600": 515.4,
+          "admitted": 9,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 13.723,
+          "max20": 16.926,
+          "avg20": 14.827,
+          "min600": 411.7,
+          "max600": 507.8,
+          "admitted": 4,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 11.81,
+          "max20": 17.18,
+          "avg20": 14.352,
+          "min600": 354.3,
+          "max600": 515.4,
+          "admitted": 5,
+          "applicants": null
+        }
+      },
+      "L3": {
+        "general": {
+          "min20": 13.133,
+          "max20": 14.856,
+          "avg20": 13.994,
+          "min600": 394.0,
+          "max600": 445.7,
+          "admitted": 2,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 13.133,
+          "max20": 14.856,
+          "avg20": 13.994,
+          "min600": 394.0,
+          "max600": 445.7,
+          "admitted": 2,
+          "applicants": null
+        }
+      },
+      "L4": {
+        "general": {
+          "min20": 11.443,
+          "max20": 16.52,
+          "avg20": 14.063,
+          "min600": 343.3,
+          "max600": 495.6,
+          "admitted": 6,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 11.443,
+          "max20": 14.223,
+          "avg20": 13.339,
+          "min600": 343.3,
+          "max600": 426.7,
+          "admitted": 4,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 14.5,
+          "max20": 16.52,
+          "avg20": 15.51,
+          "min600": 435.0,
+          "max600": 495.6,
+          "admitted": 2,
+          "applicants": null
+        }
+      },
+      "I1": {
+        "general": {
+          "min20": 12.026,
+          "max20": 16.343,
+          "avg20": 13.636,
+          "min600": 360.8,
+          "max600": 490.3,
+          "admitted": 6,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 15.9,
+          "max20": 16.343,
+          "avg20": 16.122,
+          "min600": 477.0,
+          "max600": 490.3,
+          "admitted": 2,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 12.026,
+          "max20": 12.983,
+          "avg20": 12.393,
+          "min600": 360.8,
+          "max600": 389.5,
+          "admitted": 4,
+          "applicants": null
+        }
+      },
+      "I2": {
+        "general": {
+          "min20": 13.213,
+          "max20": 17.52,
+          "avg20": 15.487,
+          "min600": 396.4,
+          "max600": 525.6,
+          "admitted": 7,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 15.476,
+          "max20": 17.52,
+          "avg20": 16.483,
+          "min600": 464.3,
+          "max600": 525.6,
+          "admitted": 4,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 13.213,
+          "max20": 15.806,
+          "avg20": 14.16,
+          "min600": 396.4,
+          "max600": 474.2,
+          "admitted": 3,
+          "applicants": null
+        }
+      },
+      "I3": {
+        "general": {
+          "min20": 12.946,
+          "max20": 18.17,
+          "avg20": 15.132,
+          "min600": 388.4,
+          "max600": 545.1,
+          "admitted": 5,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 15.17,
+          "max20": 16.2,
+          "avg20": 15.685,
+          "min600": 455.1,
+          "max600": 486.0,
+          "admitted": 2,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 12.946,
+          "max20": 18.17,
+          "avg20": 14.763,
+          "min600": 388.4,
+          "max600": 545.1,
+          "admitted": 3,
+          "applicants": null
+        }
+      },
+      "G1": {
+        "general": {
+          "min20": 10.49,
+          "max20": 14.823,
+          "avg20": 12.526,
+          "min600": 314.7,
+          "max600": 444.7,
+          "admitted": 4,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 10.49,
+          "max20": 14.823,
+          "avg20": 12.043,
+          "min600": 314.7,
+          "max600": 444.7,
+          "admitted": 3,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 13.973,
+          "max20": 13.973,
+          "avg20": 13.973,
+          "min600": 419.2,
+          "max600": 419.2,
+          "admitted": 1,
+          "applicants": null
+        }
+      },
+      "G2": {
+        "general": {
+          "min20": 12.22,
+          "max20": 12.22,
+          "avg20": 12.22,
+          "min600": 366.6,
+          "max600": 366.6,
+          "admitted": 1,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 12.22,
+          "max20": 12.22,
+          "avg20": 12.22,
+          "min600": 366.6,
+          "max600": 366.6,
+          "admitted": 1,
+          "applicants": null
+        }
+      },
+      "G3": {
+        "general": {
+          "min20": 11.386,
+          "max20": 15.1,
+          "avg20": 12.731,
+          "min600": 341.6,
+          "max600": 453.0,
+          "admitted": 8,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 11.556,
+          "max20": 15.1,
+          "avg20": 13.39,
+          "min600": 346.7,
+          "max600": 453.0,
+          "admitted": 4,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 11.386,
+          "max20": 12.82,
+          "avg20": 12.071,
+          "min600": 341.6,
+          "max600": 384.6,
+          "admitted": 4,
+          "applicants": null
+        }
+      },
+      "S2": {
+        "general": {
+          "min20": 10.36,
+          "max20": 10.36,
+          "avg20": 10.36,
+          "min600": 310.8,
+          "max600": 310.8,
+          "admitted": 1,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 10.36,
+          "max20": 10.36,
+          "avg20": 10.36,
+          "min600": 310.8,
+          "max600": 310.8,
+          "admitted": 1,
+          "applicants": null
+        }
+      },
+      "S3": {
+        "general": {
+          "min20": 10.0,
+          "max20": 15.666,
+          "avg20": 11.594,
+          "min600": 300.0,
+          "max600": 470.0,
+          "admitted": 7,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 10.54,
+          "max20": 15.666,
+          "avg20": 12.291,
+          "min600": 316.2,
+          "max600": 470.0,
+          "admitted": 4,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 10.0,
+          "max20": 11.26,
+          "avg20": 10.664,
+          "min600": 300.0,
+          "max600": 337.8,
+          "admitted": 3,
+          "applicants": null
+        }
+      },
+      "E1": {
+        "general": {
+          "min20": 10.263,
+          "max20": 15.386,
+          "avg20": 12.187,
+          "min600": 307.9,
+          "max600": 461.6,
+          "admitted": 12,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 10.32,
+          "max20": 14.606,
+          "avg20": 11.626,
+          "min600": 309.6,
+          "max600": 438.2,
+          "admitted": 6,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 10.263,
+          "max20": 15.386,
+          "avg20": 12.748,
+          "min600": 307.9,
+          "max600": 461.6,
+          "admitted": 6,
+          "applicants": null
+        }
+      },
+      "E3": {
+        "general": {
+          "min20": 10.663,
+          "max20": 14.646,
+          "avg20": 12.186,
+          "min600": 319.9,
+          "max600": 439.4,
+          "admitted": 5,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 10.663,
+          "max20": 14.646,
+          "avg20": 12.086,
+          "min600": 319.9,
+          "max600": 439.4,
+          "admitted": 4,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 12.586,
+          "max20": 12.586,
+          "avg20": 12.586,
+          "min600": 377.6,
+          "max600": 377.6,
+          "admitted": 1,
+          "applicants": null
+        }
+      },
+      "Q1": {
+        "general": {
+          "min20": 10.053,
+          "max20": 14.883,
+          "avg20": 11.542,
+          "min600": 301.6,
+          "max600": 446.5,
+          "admitted": 15,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 10.053,
+          "max20": 14.883,
+          "avg20": 11.432,
+          "min600": 301.6,
+          "max600": 446.5,
+          "admitted": 12,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 11.193,
+          "max20": 12.693,
+          "avg20": 11.982,
+          "min600": 335.8,
+          "max600": 380.8,
+          "admitted": 3,
+          "applicants": null
+        }
+      },
+      "P2": {
+        "general": {
+          "min20": 12.89,
+          "max20": 16.37,
+          "avg20": 14.63,
+          "min600": 386.7,
+          "max600": 491.1,
+          "admitted": 2,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 16.37,
+          "max20": 16.37,
+          "avg20": 16.37,
+          "min600": 491.1,
+          "max600": 491.1,
+          "admitted": 1,
+          "applicants": null
+        },
+        "regiones": {
+          "min20": 12.89,
+          "max20": 12.89,
+          "avg20": 12.89,
+          "min600": 386.7,
+          "max600": 386.7,
+          "admitted": 1,
+          "applicants": null
+        }
+      },
+      "P3": {
+        "general": {
+          "min20": 13.126,
+          "max20": 13.126,
+          "avg20": 13.126,
+          "min600": 393.8,
+          "max600": 393.8,
+          "admitted": 1,
+          "applicants": null
+        },
+        "lima": {
+          "min20": 13.126,
+          "max20": 13.126,
+          "avg20": 13.126,
+          "min600": 393.8,
+          "max600": 393.8,
+          "admitted": 1,
+          "applicants": null
+        }
+      }
+    }
+  },
+  "vacancies2027": {
+    "C1": {
+      "lima": 25,
+      "regiones": 15,
+      "beca18": 5
+    },
+    "A1": {
+      "lima": 15,
+      "regiones": 10,
+      "beca18": 0
+    },
+    "M3": {
+      "lima": 18,
+      "regiones": 12,
+      "beca18": 4
+    },
+    "M6": {
+      "lima": 14,
+      "regiones": 8,
+      "beca18": 0
+    },
+    "L1": {
+      "lima": 12,
+      "regiones": 8,
+      "beca18": 3
+    },
+    "L2": {
+      "lima": 12,
+      "regiones": 8,
+      "beca18": 3
+    },
+    "L3": {
+      "lima": 10,
+      "regiones": 0,
+      "beca18": 0
+    },
+    "I1": {
+      "lima": 16,
+      "regiones": 10,
+      "beca18": 4
+    },
+    "I2": {
+      "lima": 14,
+      "regiones": 10,
+      "beca18": 4
+    },
+    "G3": {
+      "lima": 10,
+      "regiones": 0,
+      "beca18": 0
+    },
+    "G1": {
+      "lima": 8,
+      "regiones": 0,
+      "beca18": 0
+    },
+    "G2": {
+      "lima": 8,
+      "regiones": 0,
+      "beca18": 0
+    },
+    "Q1": {
+      "lima": 10,
+      "regiones": 0,
+      "beca18": 2
+    },
+    "Q2": {
+      "lima": 8,
+      "regiones": 0,
+      "beca18": 0
+    },
+    "S3": {
+      "lima": 12,
+      "regiones": 8,
+      "beca18": 3
+    },
+    "S1": {
+      "lima": 10,
+      "regiones": 0,
+      "beca18": 0
+    },
+    "P3": {
+      "lima": 8,
+      "regiones": 0,
+      "beca18": 0
+    },
+    "P2": {
+      "lima": 8,
+      "regiones": 0,
+      "beca18": 0
+    },
+    "E1": {
+      "lima": 10,
+      "regiones": 6,
+      "beca18": 0
+    },
+    "E3": {
+      "lima": 8,
+      "regiones": 0,
+      "beca18": 0
+    },
+    "N6": {
+      "lima": 14,
+      "regiones": 8,
+      "beca18": 3
+    },
+    "N1": {
+      "lima": 10,
+      "regiones": 6,
+      "beca18": 0
+    },
+    "N2": {
+      "lima": 10,
+      "regiones": 6,
+      "beca18": 2
+    },
+    "N3": {
+      "lima": 8,
+      "regiones": 0,
+      "beca18": 0
+    },
+    "N5": {
+      "lima": 8,
+      "regiones": 0,
+      "beca18": 0
+    }
+  },
+  "simulacro2027_1": {
+    "title": "Simulacro Oficial IEN UNI 2027-1",
+    "maxScore": 600,
+    "totalParticipants": 2781,
+    "morning": {
+      "name": "SIMULACRO IEN 2027-1 DE 9H00 A 12H00",
+      "participants": 2693,
+      "stats": {
+        "n": 2693,
+        "min": 1.0,
+        "max": 600.0,
+        "media": 281.415,
+        "mediana": 277.5,
+        "desv": 146.734,
+        "p10": 90.1,
+        "p25": 161.625,
+        "p75": 390.75,
+        "p90": 483.3
+      }
+    },
+    "afternoon": {
+      "name": "SIMULACRO IEN 2027-1 DE 15H00 A 18H00",
+      "participants": 88,
+      "stats": {
+        "n": 88,
+        "min": -1.5,
+        "max": 600.0,
+        "media": 262.276,
+        "mediana": 276.0,
+        "desv": 172.401,
+        "p10": 44.8,
+        "p25": 96.812,
+        "p75": 410.312,
+        "p90": 509.1
+      }
+    },
+    "histogram": [
+      {
+        "from": 0,
+        "to": 30,
+        "count": 57
+      },
+      {
+        "from": 30,
+        "to": 60,
+        "count": 88
+      },
+      {
+        "from": 60,
+        "to": 90,
+        "count": 141
+      },
+      {
+        "from": 90,
+        "to": 120,
+        "count": 188
+      },
+      {
+        "from": 120,
+        "to": 150,
+        "count": 154
+      },
+      {
+        "from": 150,
+        "to": 180,
+        "count": 191
+      },
+      {
+        "from": 180,
+        "to": 210,
+        "count": 183
+      },
+      {
+        "from": 210,
+        "to": 240,
+        "count": 177
+      },
+      {
+        "from": 240,
+        "to": 270,
+        "count": 166
+      },
+      {
+        "from": 270,
+        "to": 300,
+        "count": 200
+      },
+      {
+        "from": 300,
+        "to": 330,
+        "count": 165
+      },
+      {
+        "from": 330,
+        "to": 360,
+        "count": 197
+      },
+      {
+        "from": 360,
+        "to": 390,
+        "count": 171
+      },
+      {
+        "from": 390,
+        "to": 420,
+        "count": 135
+      },
+      {
+        "from": 420,
+        "to": 450,
+        "count": 138
+      },
+      {
+        "from": 450,
+        "to": 480,
+        "count": 127
+      },
+      {
+        "from": 480,
+        "to": 510,
+        "count": 103
+      },
+      {
+        "from": 510,
+        "to": 540,
+        "count": 73
+      },
+      {
+        "from": 540,
+        "to": 570,
+        "count": 60
+      },
+      {
+        "from": 570,
+        "to": 600,
+        "count": 45
+      },
+      {
+        "from": 600,
+        "to": 630,
+        "count": 22
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Plataforma Nacional de Datos Abiertos del Perú (Microdatos Admisión UNI 2021-1 a 2025-1, licencia ODC-BY)",
+      "url": "https://www.datosabiertos.gob.pe/"
+    },
+    {
+      "name": "Portal Oficial IEN UNI 2027-1 (Vacantes y Sedes)",
+      "url": "https://ien.admision.uni.edu.pe/"
+    },
+    {
+      "name": "Admisión UNI en cifras — unimauro/uni-admision-stats (Simulacro Oficial IEN 2027-1)",
+      "url": "https://github.com/unimauro/uni-admision-stats"
+    }
+  ]
+}

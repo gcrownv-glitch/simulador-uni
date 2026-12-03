@@ -1,0 +1,322 @@
+{
+  "ien": {
+    "name": "Ingreso Escolar Nacional (IEN UNI)",
+    "examDate2027_1": "2026-12-13",
+    "totalQuestions": 60,
+    "durationMinutes": 180,
+    "maxScore": 600,
+    "vigesimalDivisor": 30,
+    "clampZero": true,
+    "note": "En el examen único IEN UNI de 60 preguntas (3 horas, máx. 600 pts), la calificación UNI bonifica aciertos, descuenta 20% por error y no descuenta por pregunta en blanco. El peso por pregunta puede variar según el bloque en cada convocatoria.",
+    "scoringPresets": {
+      "uniforme": {
+        "id": "uniforme",
+        "label": "Uniforme (10 pts/preg · -2.0 error)",
+        "description": "60 preguntas de igual peso: +10.0 correcta, -2.0 incorrecta, 0 en blanco (600 pts máx.).",
+        "blocks": [
+          {
+            "id": "aptitud_humanidades",
+            "name": "Aptitud Académica y Humanidades",
+            "questions": 28,
+            "correct": 10.0,
+            "wrong": -2.0,
+            "maxScore": 280.0,
+            "courses": [
+              {
+                "id": "rl",
+                "name": "Razonamiento Lógico",
+                "questions": 4
+              },
+              {
+                "id": "rm",
+                "name": "Razonamiento Matemático",
+                "questions": 6
+              },
+              {
+                "id": "rv",
+                "name": "Razonamiento Verbal",
+                "questions": 11
+              },
+              {
+                "id": "hist",
+                "name": "Historia",
+                "questions": 1
+              },
+              {
+                "id": "geo",
+                "name": "Geografía",
+                "questions": 1
+              },
+              {
+                "id": "econ",
+                "name": "Economía",
+                "questions": 1
+              },
+              {
+                "id": "psic",
+                "name": "Psicología",
+                "questions": 2
+              },
+              {
+                "id": "act",
+                "name": "Actualidad",
+                "questions": 2
+              }
+            ]
+          },
+          {
+            "id": "fisica_quimica",
+            "name": "Física y Química",
+            "questions": 16,
+            "correct": 10.0,
+            "wrong": -2.0,
+            "maxScore": 160.0,
+            "courses": [
+              {
+                "id": "fis",
+                "name": "Física",
+                "questions": 8
+              },
+              {
+                "id": "qui",
+                "name": "Química",
+                "questions": 8
+              }
+            ]
+          },
+          {
+            "id": "matematica",
+            "name": "Matemática",
+            "questions": 16,
+            "correct": 10.0,
+            "wrong": -2.0,
+            "maxScore": 160.0,
+            "courses": [
+              {
+                "id": "arit",
+                "name": "Aritmética",
+                "questions": 4
+              },
+              {
+                "id": "alg",
+                "name": "Álgebra",
+                "questions": 4
+              },
+              {
+                "id": "geom",
+                "name": "Geometría",
+                "questions": 4
+              },
+              {
+                "id": "trig",
+                "name": "Trigonometría",
+                "questions": 4
+              }
+            ]
+          }
+        ]
+      },
+      "bloques_200": {
+        "id": "bloques_200",
+        "label": "3 Bloques de 200 pts c/u (200 + 200 + 200)",
+        "description": "Ponderación equitativa por área (200 pts Aptitud/Hum, 200 pts Física/Química, 200 pts Matemática) con penalización del 20%.",
+        "blocks": [
+          {
+            "id": "aptitud_humanidades",
+            "name": "Aptitud Académica y Humanidades",
+            "questions": 28,
+            "correct": 7.142857142857143,
+            "wrong": -1.4285714285714288,
+            "maxScore": 200.0
+          },
+          {
+            "id": "fisica_quimica",
+            "name": "Física y Química",
+            "questions": 16,
+            "correct": 12.5,
+            "wrong": -2.5,
+            "maxScore": 200.0
+          },
+          {
+            "id": "matematica",
+            "name": "Matemática",
+            "questions": 16,
+            "correct": 12.5,
+            "wrong": -2.5,
+            "maxScore": 200.0
+          }
+        ]
+      }
+    }
+  },
+  "ordinario": {
+    "name": "Admisión Ordinario UNI",
+    "maxScore": 1800,
+    "vigesimalDivisor": 90,
+    "exams": [
+      {
+        "id": "aptitud_humanidades",
+        "order": "1.ª prueba",
+        "name": "Aptitud Académica y Humanidades",
+        "questions": 100,
+        "durationMinutes": 180,
+        "correct": 6.0,
+        "wrong": -1.2,
+        "maxScore": 600
+      },
+      {
+        "id": "matematica",
+        "order": "2.ª prueba",
+        "name": "Matemática",
+        "questions": 40,
+        "durationMinutes": 180,
+        "correct": 15.0,
+        "wrong": -3.0,
+        "maxScore": 600
+      },
+      {
+        "id": "fisica_quimica",
+        "order": "3.ª prueba",
+        "name": "Física y Química",
+        "questions": 40,
+        "durationMinutes": 180,
+        "correct": 15.0,
+        "wrong": -3.0,
+        "maxScore": 600
+      }
+    ]
+  },
+  "cepre": {
+    "name": "CEPRE-UNI Ciclo Pre",
+    "internalScale": 150,
+    "vigesimalScale": 20,
+    "vocationalCodeSet": [
+      "A1",
+      "A2"
+    ],
+    "padMax": 3701,
+    "evaluations": [
+      {
+        "id": "pc1",
+        "label": "1.ª práctica",
+        "weight": 1,
+        "droppable": true,
+        "max": 150
+      },
+      {
+        "id": "pc2",
+        "label": "2.ª práctica",
+        "weight": 1,
+        "droppable": true,
+        "max": 150
+      },
+      {
+        "id": "ep1",
+        "label": "1.er parcial",
+        "weight": 2,
+        "droppable": false,
+        "max": 150
+      },
+      {
+        "id": "pc3",
+        "label": "3.ª práctica",
+        "weight": 1,
+        "droppable": true,
+        "max": 150
+      },
+      {
+        "id": "pc4",
+        "label": "4.ª práctica",
+        "weight": 1,
+        "droppable": true,
+        "max": 150
+      },
+      {
+        "id": "ep2",
+        "label": "2.º parcial",
+        "weight": 4,
+        "droppable": false,
+        "max": 150
+      },
+      {
+        "id": "pc5",
+        "label": "5.ª práctica",
+        "weight": 1,
+        "droppable": true,
+        "max": 150
+      },
+      {
+        "id": "pc6",
+        "label": "6.ª práctica",
+        "weight": 1,
+        "droppable": true,
+        "max": 150
+      },
+      {
+        "id": "pc7",
+        "label": "7.ª práctica",
+        "weight": 1,
+        "droppable": false,
+        "max": 150
+      },
+      {
+        "id": "ef",
+        "label": "Examen final",
+        "weight": 6,
+        "droppable": false,
+        "max": 150
+      }
+    ],
+    "vocational": [
+      {
+        "id": "v1",
+        "label": "Vocacional 1",
+        "weight": 1.54,
+        "droppable": true,
+        "max": 90
+      },
+      {
+        "id": "v2",
+        "label": "Vocacional 2",
+        "weight": 1.54,
+        "droppable": true,
+        "max": 90
+      },
+      {
+        "id": "v3",
+        "label": "Vocacional 3",
+        "weight": 1.54,
+        "droppable": true,
+        "max": 90
+      },
+      {
+        "id": "v4",
+        "label": "Vocacional 4",
+        "weight": 1.54,
+        "droppable": true,
+        "max": 90
+      },
+      {
+        "id": "v5",
+        "label": "Vocacional 5",
+        "weight": 1.54,
+        "droppable": true,
+        "max": 90
+      },
+      {
+        "id": "v6",
+        "label": "Vocacional 6",
+        "weight": 1.54,
+        "droppable": true,
+        "max": 90
+      },
+      {
+        "id": "pvd",
+        "label": "Aptitud vocacional (PVD)",
+        "weight": 1.54,
+        "droppable": false,
+        "max": 200
+      }
+    ]
+  }
+}

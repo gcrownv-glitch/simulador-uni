@@ -1,0 +1,2330 @@
+{
+  "maxScore": 1800,
+  "examMax": 600,
+  "vigesimalDivisor": 90,
+  "cycles": [
+    "2022-2",
+    "2023-1",
+    "2023-2",
+    "2024-1",
+    "2024-2",
+    "2025-1",
+    "2025-2",
+    "2026-1",
+    "2026-2"
+  ],
+  "totals": {
+    "2022-2": {
+      "applicants": 4158,
+      "admitted": 1013,
+      "ordinaryApplicants": 2770
+    },
+    "2023-1": {
+      "applicants": 8689,
+      "admitted": 1102,
+      "ordinaryApplicants": null
+    },
+    "2023-2": {
+      "applicants": 4951,
+      "admitted": 922,
+      "ordinaryApplicants": 3154
+    },
+    "2024-1": {
+      "applicants": 9910,
+      "admitted": 1319,
+      "ordinaryApplicants": 4025
+    },
+    "2024-2": {
+      "applicants": 5317,
+      "admitted": 1073,
+      "ordinaryApplicants": 3323
+    },
+    "2025-1": {
+      "applicants": 10608,
+      "admitted": 1482,
+      "ordinaryApplicants": 4501
+    },
+    "2025-2": {
+      "applicants": 5428,
+      "admitted": 1275,
+      "ordinaryApplicants": 4821
+    },
+    "2026-1": {
+      "applicants": null,
+      "admitted": null,
+      "ordinaryApplicants": null
+    },
+    "2026-2": {
+      "applicants": 4454,
+      "admitted": 924,
+      "ordinaryApplicants": 4387,
+      "ordinaryEntrants": 857
+    }
+  },
+  "data": {
+    "2022-2": {
+      "A1": {
+        "minRaw": 855,
+        "maxRaw": 1234.62,
+        "min20": 9.5,
+        "max20": 13.718,
+        "applicants": 488,
+        "capacity": 38
+      },
+      "N6": {
+        "minRaw": 738,
+        "maxRaw": 1509.12,
+        "min20": 8.2,
+        "max20": 16.768,
+        "applicants": 95,
+        "capacity": 14
+      },
+      "N1": {
+        "minRaw": 708.84,
+        "maxRaw": 1084.86,
+        "min20": 7.876,
+        "max20": 12.054,
+        "applicants": 65,
+        "capacity": 14
+      },
+      "N5": {
+        "minRaw": 631.17,
+        "maxRaw": 1099.53,
+        "min20": 7.013,
+        "max20": 12.217,
+        "applicants": 26,
+        "capacity": 18
+      },
+      "N2": {
+        "minRaw": 634.5,
+        "maxRaw": 1138.14,
+        "min20": 7.05,
+        "max20": 12.646,
+        "applicants": 25,
+        "capacity": 12
+      },
+      "N3": {
+        "minRaw": 632.16,
+        "maxRaw": 1496.61,
+        "min20": 7.024,
+        "max20": 16.629,
+        "applicants": 14,
+        "capacity": 12
+      },
+      "S3": {
+        "minRaw": 639.63,
+        "maxRaw": 992.43,
+        "min20": 7.107,
+        "max20": 11.027,
+        "applicants": 64,
+        "capacity": 18
+      },
+      "S2": {
+        "minRaw": 662.4,
+        "maxRaw": 763.2,
+        "min20": 7.36,
+        "max20": 8.48,
+        "applicants": 14,
+        "capacity": 18
+      },
+      "S1": {
+        "minRaw": 630.99,
+        "maxRaw": 1303.92,
+        "min20": 7.011,
+        "max20": 14.488,
+        "applicants": 29,
+        "capacity": 18
+      },
+      "C1": {
+        "minRaw": 1062.81,
+        "maxRaw": 1395.63,
+        "min20": 11.809,
+        "max20": 15.507,
+        "applicants": 763,
+        "capacity": 72
+      },
+      "L4": {
+        "minRaw": 837.9,
+        "maxRaw": 1320.84,
+        "min20": 9.31,
+        "max20": 14.676,
+        "applicants": 72,
+        "capacity": 15
+      },
+      "L3": {
+        "minRaw": 858.87,
+        "maxRaw": 1299.87,
+        "min20": 9.543,
+        "max20": 14.443,
+        "applicants": 91,
+        "capacity": 15
+      },
+      "L1": {
+        "minRaw": 888.48,
+        "maxRaw": 1235.97,
+        "min20": 9.872,
+        "max20": 13.733,
+        "applicants": 81,
+        "capacity": 15
+      },
+      "L2": {
+        "minRaw": 946.26,
+        "maxRaw": 1261.26,
+        "min20": 10.514,
+        "max20": 14.014,
+        "applicants": 149,
+        "capacity": 15
+      },
+      "E1": {
+        "minRaw": 718.02,
+        "maxRaw": 1252.71,
+        "min20": 7.978,
+        "max20": 13.919,
+        "applicants": 129,
+        "capacity": 24
+      },
+      "E3": {
+        "minRaw": 723.87,
+        "maxRaw": 1233.63,
+        "min20": 8.043,
+        "max20": 13.707,
+        "applicants": 36,
+        "capacity": 20
+      },
+      "G3": {
+        "minRaw": 860.85,
+        "maxRaw": 1329.75,
+        "min20": 9.565,
+        "max20": 14.775,
+        "applicants": 117,
+        "capacity": 15
+      },
+      "G1": {
+        "minRaw": 810.54,
+        "maxRaw": 1012.32,
+        "min20": 9.006,
+        "max20": 11.248,
+        "applicants": 65,
+        "capacity": 12
+      },
+      "G2": {
+        "minRaw": 686.61,
+        "maxRaw": 976.41,
+        "min20": 7.629,
+        "max20": 10.849,
+        "applicants": 25,
+        "capacity": 15
+      },
+      "I2": {
+        "minRaw": 1047.24,
+        "maxRaw": 1411.65,
+        "min20": 11.636,
+        "max20": 15.685,
+        "applicants": 679,
+        "capacity": 45
+      },
+      "I1": {
+        "minRaw": 1019.52,
+        "maxRaw": 1338.12,
+        "min20": 11.328,
+        "max20": 14.868,
+        "applicants": 379,
+        "capacity": 45
+      },
+      "M3": {
+        "minRaw": 1068.12,
+        "maxRaw": 1320.66,
+        "min20": 11.868,
+        "max20": 14.674,
+        "applicants": 147,
+        "capacity": 18
+      },
+      "M4": {
+        "minRaw": 997.02,
+        "maxRaw": 1261.08,
+        "min20": 11.078,
+        "max20": 14.012,
+        "applicants": 57,
+        "capacity": 18
+      },
+      "M6": {
+        "minRaw": 1134.18,
+        "maxRaw": 1652.94,
+        "min20": 12.602,
+        "max20": 18.366,
+        "applicants": 376,
+        "capacity": 18
+      },
+      "M5": {
+        "minRaw": 941.22,
+        "maxRaw": 1067.58,
+        "min20": 10.458,
+        "max20": 11.862,
+        "applicants": 21,
+        "capacity": 12
+      },
+      "P3": {
+        "minRaw": 755.1,
+        "maxRaw": 1309.41,
+        "min20": 8.39,
+        "max20": 14.549,
+        "applicants": 15,
+        "capacity": 6
+      },
+      "P2": {
+        "minRaw": 653.4,
+        "maxRaw": 1010.88,
+        "min20": 7.26,
+        "max20": 11.232,
+        "applicants": 15,
+        "capacity": 6
+      },
+      "Q1": {
+        "minRaw": 630.99,
+        "maxRaw": 1348.11,
+        "min20": 7.011,
+        "max20": 14.979,
+        "applicants": 106,
+        "capacity": 30
+      },
+      "Q2": {
+        "minRaw": 643.32,
+        "maxRaw": 904.32,
+        "min20": 7.148,
+        "max20": 10.048,
+        "applicants": 15,
+        "capacity": 18
+      }
+    },
+    "2023-1": {
+      "A1": {
+        "minRaw": 1181.16,
+        "maxRaw": 1443.42,
+        "min20": 13.124,
+        "max20": 16.038,
+        "applicants": 1038,
+        "capacity": 28
+      },
+      "N6": {
+        "minRaw": 1184.31,
+        "maxRaw": 1550.61,
+        "min20": 13.159,
+        "max20": 17.229,
+        "applicants": 166,
+        "capacity": 10
+      },
+      "N1": {
+        "minRaw": 1089.54,
+        "maxRaw": 1538.46,
+        "min20": 12.106,
+        "max20": 17.094,
+        "applicants": 102,
+        "capacity": 10
+      },
+      "N5": {
+        "minRaw": 1012.77,
+        "maxRaw": 1420.38,
+        "min20": 11.253,
+        "max20": 15.782,
+        "applicants": 53,
+        "capacity": 10
+      },
+      "N2": {
+        "minRaw": 1019.25,
+        "maxRaw": 1310.76,
+        "min20": 11.325,
+        "max20": 14.564,
+        "applicants": 61,
+        "capacity": 10
+      },
+      "N3": {
+        "minRaw": 911.61,
+        "maxRaw": 1364.22,
+        "min20": 10.129,
+        "max20": 15.158,
+        "applicants": 25,
+        "capacity": 10
+      },
+      "S3": {
+        "minRaw": 903.78,
+        "maxRaw": 1257.48,
+        "min20": 10.042,
+        "max20": 13.972,
+        "applicants": 199,
+        "capacity": 19
+      },
+      "S2": {
+        "minRaw": 981.45,
+        "maxRaw": 1106.64,
+        "min20": 10.905,
+        "max20": 12.296,
+        "applicants": 36,
+        "capacity": 19
+      },
+      "S1": {
+        "minRaw": 902.07,
+        "maxRaw": 1500.21,
+        "min20": 10.023,
+        "max20": 16.669,
+        "applicants": 68,
+        "capacity": 19
+      },
+      "C1": {
+        "minRaw": 1253.88,
+        "maxRaw": 1518.3,
+        "min20": 13.932,
+        "max20": 16.87,
+        "applicants": 1740,
+        "capacity": 55
+      },
+      "L4": {
+        "minRaw": 1064.88,
+        "maxRaw": 1359,
+        "min20": 11.832,
+        "max20": 15.1,
+        "applicants": 210,
+        "capacity": 17
+      },
+      "L3": {
+        "minRaw": 1091.25,
+        "maxRaw": 1476.36,
+        "min20": 12.125,
+        "max20": 16.404,
+        "applicants": 133,
+        "capacity": 17
+      },
+      "L1": {
+        "minRaw": 1096.2,
+        "maxRaw": 1395.36,
+        "min20": 12.18,
+        "max20": 15.504,
+        "applicants": 143,
+        "capacity": 16
+      },
+      "L2": {
+        "minRaw": 1151.37,
+        "maxRaw": 1515.87,
+        "min20": 12.793,
+        "max20": 16.843,
+        "applicants": 269,
+        "capacity": 16
+      },
+      "E1": {
+        "minRaw": 905.85,
+        "maxRaw": 1485.99,
+        "min20": 10.065,
+        "max20": 16.511,
+        "applicants": 281,
+        "capacity": 22
+      },
+      "E3": {
+        "minRaw": 903.24,
+        "maxRaw": 1165.41,
+        "min20": 10.036,
+        "max20": 12.949,
+        "applicants": 85,
+        "capacity": 20
+      },
+      "G3": {
+        "minRaw": 1011.69,
+        "maxRaw": 1242,
+        "min20": 11.241,
+        "max20": 13.8,
+        "applicants": 301,
+        "capacity": 15
+      },
+      "G1": {
+        "minRaw": 924.84,
+        "maxRaw": 1389.87,
+        "min20": 10.276,
+        "max20": 15.443,
+        "applicants": 94,
+        "capacity": 13
+      },
+      "G2": {
+        "minRaw": 910.26,
+        "maxRaw": 1011.6,
+        "min20": 10.114,
+        "max20": 11.24,
+        "applicants": 42,
+        "capacity": 14
+      },
+      "I2": {
+        "minRaw": 1204.29,
+        "maxRaw": 1579.95,
+        "min20": 13.381,
+        "max20": 17.555,
+        "applicants": 1453,
+        "capacity": 41
+      },
+      "I1": {
+        "minRaw": 1168.29,
+        "maxRaw": 1458.72,
+        "min20": 12.981,
+        "max20": 16.208,
+        "applicants": 736,
+        "capacity": 41
+      },
+      "M3": {
+        "minRaw": 1171.17,
+        "maxRaw": 1388.52,
+        "min20": 13.013,
+        "max20": 15.428,
+        "applicants": 237,
+        "capacity": 22
+      },
+      "M4": {
+        "minRaw": 1121.94,
+        "maxRaw": 1409.4,
+        "min20": 12.466,
+        "max20": 15.66,
+        "applicants": 91,
+        "capacity": 22
+      },
+      "M6": {
+        "minRaw": 1260.63,
+        "maxRaw": 1554.12,
+        "min20": 14.007,
+        "max20": 17.268,
+        "applicants": 792,
+        "capacity": 22
+      },
+      "M5": {
+        "minRaw": 1101.33,
+        "maxRaw": 1367.64,
+        "min20": 12.237,
+        "max20": 15.196,
+        "applicants": 42,
+        "capacity": 11
+      },
+      "P3": {
+        "minRaw": 982.62,
+        "maxRaw": 1177.74,
+        "min20": 10.918,
+        "max20": 13.086,
+        "applicants": 28,
+        "capacity": 5
+      },
+      "P2": {
+        "minRaw": 942.75,
+        "maxRaw": 1334.25,
+        "min20": 10.475,
+        "max20": 14.825,
+        "applicants": 45,
+        "capacity": 5
+      },
+      "Q1": {
+        "minRaw": 908.01,
+        "maxRaw": 1394.01,
+        "min20": 10.089,
+        "max20": 15.489,
+        "applicants": 193,
+        "capacity": 36
+      },
+      "Q2": {
+        "minRaw": 916.65,
+        "maxRaw": 916.65,
+        "min20": 10.185,
+        "max20": 10.185,
+        "applicants": 26,
+        "capacity": 22
+      }
+    },
+    "2023-2": {
+      "A1": {
+        "minRaw": 1006.65,
+        "maxRaw": 1386,
+        "min20": 11.185,
+        "max20": 15.4,
+        "applicants": 522,
+        "capacity": 30
+      },
+      "N6": {
+        "minRaw": 981.81,
+        "maxRaw": 1348.11,
+        "min20": 10.909,
+        "max20": 14.979,
+        "applicants": 116,
+        "capacity": 11
+      },
+      "N1": {
+        "minRaw": 1006.38,
+        "maxRaw": 1618.92,
+        "min20": 11.182,
+        "max20": 17.988,
+        "applicants": 73,
+        "capacity": 11
+      },
+      "N5": {
+        "minRaw": 926.64,
+        "maxRaw": 1618.92,
+        "min20": 10.296,
+        "max20": 17.988,
+        "applicants": 26,
+        "capacity": 11
+      },
+      "N2": {
+        "minRaw": 972.09,
+        "maxRaw": 1279.89,
+        "min20": 10.801,
+        "max20": 14.221,
+        "applicants": 53,
+        "capacity": 11
+      },
+      "N3": {
+        "minRaw": 910.08,
+        "maxRaw": 985.32,
+        "min20": 10.112,
+        "max20": 10.948,
+        "applicants": 21,
+        "capacity": 11
+      },
+      "S3": {
+        "minRaw": 912.51,
+        "maxRaw": 1114.92,
+        "min20": 10.139,
+        "max20": 12.388,
+        "applicants": 122,
+        "capacity": 21
+      },
+      "S2": {
+        "minRaw": 1017.27,
+        "maxRaw": 1017.27,
+        "min20": 11.303,
+        "max20": 11.303,
+        "applicants": 29,
+        "capacity": 21
+      },
+      "S1": {
+        "minRaw": 906.75,
+        "maxRaw": 1088.46,
+        "min20": 10.075,
+        "max20": 12.094,
+        "applicants": 59,
+        "capacity": 21
+      },
+      "C1": {
+        "minRaw": 1199.61,
+        "maxRaw": 1451.52,
+        "min20": 13.329,
+        "max20": 16.128,
+        "applicants": 742,
+        "capacity": 60
+      },
+      "L4": {
+        "minRaw": 1041.3,
+        "maxRaw": 1477.26,
+        "min20": 11.57,
+        "max20": 16.414,
+        "applicants": 130,
+        "capacity": 18
+      },
+      "L3": {
+        "minRaw": 1020.51,
+        "maxRaw": 1268.28,
+        "min20": 11.339,
+        "max20": 14.092,
+        "applicants": 100,
+        "capacity": 18
+      },
+      "L1": {
+        "minRaw": 1046.88,
+        "maxRaw": 1324.35,
+        "min20": 11.632,
+        "max20": 14.715,
+        "applicants": 96,
+        "capacity": 18
+      },
+      "L2": {
+        "minRaw": 1116.9,
+        "maxRaw": 1366.92,
+        "min20": 12.41,
+        "max20": 15.188,
+        "applicants": 193,
+        "capacity": 18
+      },
+      "E1": {
+        "minRaw": 905.4,
+        "maxRaw": 1376.1,
+        "min20": 10.06,
+        "max20": 15.29,
+        "applicants": 200,
+        "capacity": 24
+      },
+      "E3": {
+        "minRaw": 905.49,
+        "maxRaw": 1254.51,
+        "min20": 10.061,
+        "max20": 13.939,
+        "applicants": 73,
+        "capacity": 21
+      },
+      "G3": {
+        "minRaw": 1059.75,
+        "maxRaw": 1517.94,
+        "min20": 11.775,
+        "max20": 16.866,
+        "applicants": 216,
+        "capacity": 16
+      },
+      "G1": {
+        "minRaw": 931.5,
+        "maxRaw": 1280.16,
+        "min20": 10.35,
+        "max20": 14.224,
+        "applicants": 72,
+        "capacity": 12
+      },
+      "G2": {
+        "minRaw": 915.21,
+        "maxRaw": 1055.79,
+        "min20": 10.169,
+        "max20": 11.731,
+        "applicants": 37,
+        "capacity": 16
+      },
+      "I2": {
+        "minRaw": 1132.11,
+        "maxRaw": 1461.24,
+        "min20": 12.579,
+        "max20": 16.236,
+        "applicants": 688,
+        "capacity": 45
+      },
+      "I3": {
+        "minRaw": 1114.56,
+        "maxRaw": 1425.51,
+        "min20": 12.384,
+        "max20": 15.839,
+        "applicants": 136,
+        "capacity": 18
+      },
+      "I1": {
+        "minRaw": 1087.29,
+        "maxRaw": 1405.53,
+        "min20": 12.081,
+        "max20": 15.617,
+        "applicants": 371,
+        "capacity": 45
+      },
+      "M3": {
+        "minRaw": 1143.09,
+        "maxRaw": 1407.69,
+        "min20": 12.701,
+        "max20": 15.641,
+        "applicants": 169,
+        "capacity": 19
+      },
+      "M4": {
+        "minRaw": 1123.65,
+        "maxRaw": 1312.92,
+        "min20": 12.485,
+        "max20": 14.588,
+        "applicants": 69,
+        "capacity": 19
+      },
+      "M6": {
+        "minRaw": 1244.52,
+        "maxRaw": 1686.15,
+        "min20": 13.828,
+        "max20": 18.735,
+        "applicants": 383,
+        "capacity": 19
+      },
+      "M5": {
+        "minRaw": 1072.89,
+        "maxRaw": 1117.17,
+        "min20": 11.921,
+        "max20": 12.413,
+        "applicants": 27,
+        "capacity": 12
+      },
+      "P3": {
+        "minRaw": 945,
+        "maxRaw": 945,
+        "min20": 10.5,
+        "max20": 10.5,
+        "applicants": 11,
+        "capacity": 6
+      },
+      "P2": {
+        "minRaw": 919.89,
+        "maxRaw": 1120.32,
+        "min20": 10.221,
+        "max20": 12.448,
+        "applicants": 35,
+        "capacity": 6
+      },
+      "Q1": {
+        "minRaw": 905.85,
+        "maxRaw": 1556.28,
+        "min20": 10.065,
+        "max20": 17.292,
+        "applicants": 171,
+        "capacity": 32
+      },
+      "Q2": {
+        "minRaw": 970.29,
+        "maxRaw": 970.29,
+        "min20": 10.781,
+        "max20": 10.781,
+        "applicants": 11,
+        "capacity": 17
+      }
+    },
+    "2024-1": {
+      "A1": {
+        "minRaw": 1096.92,
+        "maxRaw": 1274.13,
+        "min20": 12.188,
+        "max20": 14.157,
+        "applicants": 1046,
+        "capacity": 28
+      },
+      "N6": {
+        "minRaw": 988.56,
+        "maxRaw": 1505.34,
+        "min20": 10.984,
+        "max20": 16.726,
+        "applicants": 120,
+        "capacity": 10
+      },
+      "N1": {
+        "minRaw": 1030.95,
+        "maxRaw": 1695.06,
+        "min20": 11.455,
+        "max20": 18.834,
+        "applicants": 109,
+        "capacity": 10
+      },
+      "N5": {
+        "minRaw": 916.74,
+        "maxRaw": 1403.37,
+        "min20": 10.186,
+        "max20": 15.593,
+        "applicants": 55,
+        "capacity": 10
+      },
+      "N2": {
+        "minRaw": 902.52,
+        "maxRaw": 1556.73,
+        "min20": 10.028,
+        "max20": 17.297,
+        "applicants": 59,
+        "capacity": 10
+      },
+      "N3": {
+        "minRaw": 961.29,
+        "maxRaw": 1160.73,
+        "min20": 10.681,
+        "max20": 12.897,
+        "applicants": 30,
+        "capacity": 10
+      },
+      "S3": {
+        "minRaw": 904.95,
+        "maxRaw": 1516.5,
+        "min20": 10.055,
+        "max20": 16.85,
+        "applicants": 218,
+        "capacity": 19
+      },
+      "S2": {
+        "minRaw": 1119.6,
+        "maxRaw": 1169.46,
+        "min20": 12.44,
+        "max20": 12.994,
+        "applicants": 41,
+        "capacity": 19
+      },
+      "S1": {
+        "minRaw": 913.41,
+        "maxRaw": 1240.29,
+        "min20": 10.149,
+        "max20": 13.781,
+        "applicants": 98,
+        "capacity": 19
+      },
+      "C1": {
+        "minRaw": 1242.99,
+        "maxRaw": 1700.55,
+        "min20": 13.811,
+        "max20": 18.895,
+        "applicants": 1612,
+        "capacity": 55
+      },
+      "L4": {
+        "minRaw": 1031.76,
+        "maxRaw": 1668.51,
+        "min20": 11.464,
+        "max20": 18.539,
+        "applicants": 197,
+        "capacity": 17
+      },
+      "L3": {
+        "minRaw": 1035.9,
+        "maxRaw": 1461.24,
+        "min20": 11.51,
+        "max20": 16.236,
+        "applicants": 132,
+        "capacity": 17
+      },
+      "L1": {
+        "minRaw": 1093.86,
+        "maxRaw": 1339.83,
+        "min20": 12.154,
+        "max20": 14.887,
+        "applicants": 200,
+        "capacity": 16
+      },
+      "L2": {
+        "minRaw": 1152.27,
+        "maxRaw": 1649.34,
+        "min20": 12.803,
+        "max20": 18.326,
+        "applicants": 326,
+        "capacity": 16
+      },
+      "E1": {
+        "minRaw": 996.84,
+        "maxRaw": 1512,
+        "min20": 11.076,
+        "max20": 16.8,
+        "applicants": 382,
+        "capacity": 22
+      },
+      "E3": {
+        "minRaw": 900.99,
+        "maxRaw": 1239.48,
+        "min20": 10.011,
+        "max20": 13.772,
+        "applicants": 156,
+        "capacity": 20
+      },
+      "G3": {
+        "minRaw": 1082.97,
+        "maxRaw": 1333.53,
+        "min20": 12.033,
+        "max20": 14.817,
+        "applicants": 421,
+        "capacity": 15
+      },
+      "G1": {
+        "minRaw": 959.58,
+        "maxRaw": 1291.23,
+        "min20": 10.662,
+        "max20": 14.347,
+        "applicants": 121,
+        "capacity": 13
+      },
+      "G2": {
+        "minRaw": 920.52,
+        "maxRaw": 1160.01,
+        "min20": 10.228,
+        "max20": 12.889,
+        "applicants": 64,
+        "capacity": 14
+      },
+      "I2": {
+        "minRaw": 1210.32,
+        "maxRaw": 1639.62,
+        "min20": 13.448,
+        "max20": 18.218,
+        "applicants": 1465,
+        "capacity": 41
+      },
+      "I3": {
+        "minRaw": 1196.01,
+        "maxRaw": 1577.97,
+        "min20": 13.289,
+        "max20": 17.533,
+        "applicants": 391,
+        "capacity": 21
+      },
+      "I1": {
+        "minRaw": 1166.22,
+        "maxRaw": 1424.52,
+        "min20": 12.958,
+        "max20": 15.828,
+        "applicants": 849,
+        "capacity": 41
+      },
+      "M3": {
+        "minRaw": 1183.86,
+        "maxRaw": 1478.52,
+        "min20": 13.154,
+        "max20": 16.428,
+        "applicants": 315,
+        "capacity": 22
+      },
+      "M4": {
+        "minRaw": 1107.45,
+        "maxRaw": 1424.07,
+        "min20": 12.305,
+        "max20": 15.823,
+        "applicants": 120,
+        "capacity": 22
+      },
+      "M6": {
+        "minRaw": 1265.58,
+        "maxRaw": 1623.51,
+        "min20": 14.062,
+        "max20": 18.039,
+        "applicants": 877,
+        "capacity": 22
+      },
+      "M5": {
+        "minRaw": 1092.87,
+        "maxRaw": 1220.85,
+        "min20": 12.143,
+        "max20": 13.565,
+        "applicants": 55,
+        "capacity": 11
+      },
+      "P3": {
+        "minRaw": 1104.66,
+        "maxRaw": 1104.66,
+        "min20": 12.274,
+        "max20": 12.274,
+        "applicants": 40,
+        "capacity": 5
+      },
+      "P2": {
+        "minRaw": 926.19,
+        "maxRaw": 1218.42,
+        "min20": 10.291,
+        "max20": 13.538,
+        "applicants": 68,
+        "capacity": 5
+      },
+      "Q1": {
+        "minRaw": 900.18,
+        "maxRaw": 1601.1,
+        "min20": 10.002,
+        "max20": 17.79,
+        "applicants": 318,
+        "capacity": 36
+      },
+      "Q2": {
+        "minRaw": 956.43,
+        "maxRaw": 1000.35,
+        "min20": 10.627,
+        "max20": 11.115,
+        "applicants": 25,
+        "capacity": 22
+      }
+    },
+    "2024-2": {
+      "A1": {
+        "minRaw": 1026.36,
+        "maxRaw": 1299.6,
+        "min20": 11.404,
+        "max20": 14.44,
+        "applicants": 511,
+        "capacity": 28
+      },
+      "N6": {
+        "minRaw": 991.8,
+        "maxRaw": 1223.37,
+        "min20": 11.02,
+        "max20": 13.593,
+        "applicants": 94,
+        "capacity": 10
+      },
+      "N1": {
+        "minRaw": 901.26,
+        "maxRaw": 1323.27,
+        "min20": 10.014,
+        "max20": 14.703,
+        "applicants": 58,
+        "capacity": 11
+      },
+      "N5": {
+        "minRaw": 905.31,
+        "maxRaw": 1351.35,
+        "min20": 10.059,
+        "max20": 15.015,
+        "applicants": 32,
+        "capacity": 11
+      },
+      "N2": {
+        "minRaw": 907.11,
+        "maxRaw": 1491.93,
+        "min20": 10.079,
+        "max20": 16.577,
+        "applicants": 43,
+        "capacity": 11
+      },
+      "N3": {
+        "minRaw": 910.98,
+        "maxRaw": 1139.4,
+        "min20": 10.122,
+        "max20": 12.66,
+        "applicants": 30,
+        "capacity": 17
+      },
+      "S3": {
+        "minRaw": 902.07,
+        "maxRaw": 1530.45,
+        "min20": 10.023,
+        "max20": 17.005,
+        "applicants": 137,
+        "capacity": 21
+      },
+      "S2": {
+        "minRaw": 928.89,
+        "maxRaw": 1151.01,
+        "min20": 10.321,
+        "max20": 12.789,
+        "applicants": 37,
+        "capacity": 21
+      },
+      "S1": {
+        "minRaw": 925.83,
+        "maxRaw": 1198.53,
+        "min20": 10.287,
+        "max20": 13.317,
+        "applicants": 80,
+        "capacity": 21
+      },
+      "C1": {
+        "minRaw": 1199.07,
+        "maxRaw": 1382.22,
+        "min20": 13.323,
+        "max20": 15.358,
+        "applicants": 716,
+        "capacity": 54
+      },
+      "L4": {
+        "minRaw": 1094.49,
+        "maxRaw": 1302.84,
+        "min20": 12.161,
+        "max20": 14.476,
+        "applicants": 143,
+        "capacity": 18
+      },
+      "L3": {
+        "minRaw": 1027.62,
+        "maxRaw": 1226.43,
+        "min20": 11.418,
+        "max20": 13.627,
+        "applicants": 89,
+        "capacity": 18
+      },
+      "L1": {
+        "minRaw": 1041.12,
+        "maxRaw": 1348.29,
+        "min20": 11.568,
+        "max20": 14.981,
+        "applicants": 132,
+        "capacity": 18
+      },
+      "L2": {
+        "minRaw": 1075.23,
+        "maxRaw": 1204.38,
+        "min20": 11.947,
+        "max20": 13.382,
+        "applicants": 194,
+        "capacity": 18
+      },
+      "E1": {
+        "minRaw": 904.86,
+        "maxRaw": 1332.63,
+        "min20": 10.054,
+        "max20": 14.807,
+        "applicants": 214,
+        "capacity": 24
+      },
+      "E3": {
+        "minRaw": 900.99,
+        "maxRaw": 1222.2,
+        "min20": 10.011,
+        "max20": 13.58,
+        "applicants": 106,
+        "capacity": 22
+      },
+      "G3": {
+        "minRaw": 1020.96,
+        "maxRaw": 1412.28,
+        "min20": 11.344,
+        "max20": 15.692,
+        "applicants": 249,
+        "capacity": 15
+      },
+      "G1": {
+        "minRaw": 928.53,
+        "maxRaw": 1201.68,
+        "min20": 10.317,
+        "max20": 13.352,
+        "applicants": 75,
+        "capacity": 12
+      },
+      "G2": {
+        "minRaw": 904.59,
+        "maxRaw": 1281.69,
+        "min20": 10.051,
+        "max20": 14.241,
+        "applicants": 49,
+        "capacity": 18
+      },
+      "I2": {
+        "minRaw": 1187.37,
+        "maxRaw": 1421.37,
+        "min20": 13.193,
+        "max20": 15.793,
+        "applicants": 669,
+        "capacity": 33
+      },
+      "I3": {
+        "minRaw": 1182.24,
+        "maxRaw": 1558.17,
+        "min20": 13.136,
+        "max20": 17.313,
+        "applicants": 211,
+        "capacity": 18
+      },
+      "I1": {
+        "minRaw": 1151.73,
+        "maxRaw": 1552.32,
+        "min20": 12.797,
+        "max20": 17.248,
+        "applicants": 392,
+        "capacity": 33
+      },
+      "M3": {
+        "minRaw": 1138.95,
+        "maxRaw": 1413.18,
+        "min20": 12.655,
+        "max20": 15.702,
+        "applicants": 189,
+        "capacity": 18
+      },
+      "M4": {
+        "minRaw": 1111.23,
+        "maxRaw": 1593.54,
+        "min20": 12.347,
+        "max20": 17.706,
+        "applicants": 82,
+        "capacity": 18
+      },
+      "M6": {
+        "minRaw": 1232.37,
+        "maxRaw": 1373.04,
+        "min20": 13.693,
+        "max20": 15.256,
+        "applicants": 391,
+        "capacity": 18
+      },
+      "M5": {
+        "minRaw": 1094.49,
+        "maxRaw": 1270.35,
+        "min20": 12.161,
+        "max20": 14.115,
+        "applicants": 56,
+        "capacity": 12
+      },
+      "P3": {
+        "minRaw": 958.86,
+        "maxRaw": 1166.49,
+        "min20": 10.654,
+        "max20": 12.961,
+        "applicants": 26,
+        "capacity": 11
+      },
+      "P2": {
+        "minRaw": 905.76,
+        "maxRaw": 1186.65,
+        "min20": 10.064,
+        "max20": 13.185,
+        "applicants": 58,
+        "capacity": 11
+      },
+      "Q1": {
+        "minRaw": 912.24,
+        "maxRaw": 1109.07,
+        "min20": 10.136,
+        "max20": 12.323,
+        "applicants": 237,
+        "capacity": 30
+      },
+      "Q2": {
+        "minRaw": 901.98,
+        "maxRaw": 907.29,
+        "min20": 10.022,
+        "max20": 10.081,
+        "applicants": 17,
+        "capacity": 20
+      }
+    },
+    "2025-1": {
+      "A1": {
+        "minRaw": 1134,
+        "maxRaw": 1348.65,
+        "min20": 12.6,
+        "max20": 14.985,
+        "applicants": 874,
+        "capacity": 65
+      },
+      "N6": {
+        "minRaw": 984.96,
+        "maxRaw": 1345.59,
+        "min20": 10.944,
+        "max20": 14.951,
+        "applicants": 185,
+        "capacity": 36
+      },
+      "N1": {
+        "minRaw": 926.55,
+        "maxRaw": 1456.83,
+        "min20": 10.295,
+        "max20": 16.187,
+        "applicants": 110,
+        "capacity": 31
+      },
+      "N5": {
+        "minRaw": 921.51,
+        "maxRaw": 1130.4,
+        "min20": 10.239,
+        "max20": 12.56,
+        "applicants": 59,
+        "capacity": 27
+      },
+      "N2": {
+        "minRaw": 925.65,
+        "maxRaw": 1243.62,
+        "min20": 10.285,
+        "max20": 13.818,
+        "applicants": 90,
+        "capacity": 33
+      },
+      "N3": {
+        "minRaw": 699.48,
+        "maxRaw": 1143.09,
+        "min20": 7.772,
+        "max20": 12.701,
+        "applicants": 44,
+        "capacity": 37
+      },
+      "S3": {
+        "minRaw": 873.81,
+        "maxRaw": 1283.04,
+        "min20": 9.709,
+        "max20": 14.256,
+        "applicants": 239,
+        "capacity": 49
+      },
+      "S2": {
+        "minRaw": 754.02,
+        "maxRaw": 1027.17,
+        "min20": 8.378,
+        "max20": 11.413,
+        "applicants": 51,
+        "capacity": 45
+      },
+      "S1": {
+        "minRaw": 851.58,
+        "maxRaw": 1358.91,
+        "min20": 9.462,
+        "max20": 15.099,
+        "applicants": 138,
+        "capacity": 46
+      },
+      "C1": {
+        "minRaw": 1209.96,
+        "maxRaw": 1545.75,
+        "min20": 13.444,
+        "max20": 17.175,
+        "applicants": 1544,
+        "capacity": 132
+      },
+      "L4": {
+        "minRaw": 1099.53,
+        "maxRaw": 1470.96,
+        "min20": 12.217,
+        "max20": 16.344,
+        "applicants": 258,
+        "capacity": 41
+      },
+      "L3": {
+        "minRaw": 1086.39,
+        "maxRaw": 1381.77,
+        "min20": 12.071,
+        "max20": 15.353,
+        "applicants": 131,
+        "capacity": 46
+      },
+      "L1": {
+        "minRaw": 1102.68,
+        "maxRaw": 1406.43,
+        "min20": 12.252,
+        "max20": 15.627,
+        "applicants": 246,
+        "capacity": 47
+      },
+      "L2": {
+        "minRaw": 1124.82,
+        "maxRaw": 1370.07,
+        "min20": 12.498,
+        "max20": 15.223,
+        "applicants": 327,
+        "capacity": 51
+      },
+      "E1": {
+        "minRaw": 1017.36,
+        "maxRaw": 1566.9,
+        "min20": 11.304,
+        "max20": 17.41,
+        "applicants": 495,
+        "capacity": 58
+      },
+      "E3": {
+        "minRaw": 947.79,
+        "maxRaw": 1240.92,
+        "min20": 10.531,
+        "max20": 13.788,
+        "applicants": 153,
+        "capacity": 51
+      },
+      "G3": {
+        "minRaw": 1082.43,
+        "maxRaw": 1307.61,
+        "min20": 12.027,
+        "max20": 14.529,
+        "applicants": 513,
+        "capacity": 37
+      },
+      "G1": {
+        "minRaw": 954.18,
+        "maxRaw": 1313.55,
+        "min20": 10.602,
+        "max20": 14.595,
+        "applicants": 128,
+        "capacity": 36
+      },
+      "G2": {
+        "minRaw": 939.15,
+        "maxRaw": 1188.18,
+        "min20": 10.435,
+        "max20": 13.202,
+        "applicants": 67,
+        "capacity": 43
+      },
+      "I2": {
+        "minRaw": 1220.85,
+        "maxRaw": 1555.83,
+        "min20": 13.565,
+        "max20": 17.287,
+        "applicants": 1412,
+        "capacity": 72
+      },
+      "I3": {
+        "minRaw": 1224.9,
+        "maxRaw": 1589.85,
+        "min20": 13.61,
+        "max20": 17.665,
+        "applicants": 451,
+        "capacity": 40
+      },
+      "I1": {
+        "minRaw": 1209.96,
+        "maxRaw": 1556.28,
+        "min20": 13.444,
+        "max20": 17.292,
+        "applicants": 759,
+        "capacity": 71
+      },
+      "M7": {
+        "minRaw": 1140.3,
+        "maxRaw": 1412.82,
+        "min20": 12.67,
+        "max20": 15.698,
+        "applicants": 263,
+        "capacity": 30
+      },
+      "M3": {
+        "minRaw": 1118.16,
+        "maxRaw": 1474.83,
+        "min20": 12.424,
+        "max20": 16.387,
+        "applicants": 368,
+        "capacity": 55
+      },
+      "M4": {
+        "minRaw": 1122.66,
+        "maxRaw": 1367.37,
+        "min20": 12.474,
+        "max20": 15.193,
+        "applicants": 168,
+        "capacity": 55
+      },
+      "M6": {
+        "minRaw": 1219.86,
+        "maxRaw": 1590.48,
+        "min20": 13.554,
+        "max20": 17.672,
+        "applicants": 891,
+        "capacity": 57
+      },
+      "M5": {
+        "minRaw": 1080,
+        "maxRaw": 1206.9,
+        "min20": 12,
+        "max20": 13.41,
+        "applicants": 82,
+        "capacity": 31
+      },
+      "P3": {
+        "minRaw": 622.26,
+        "maxRaw": 1184.4,
+        "min20": 6.914,
+        "max20": 13.16,
+        "applicants": 40,
+        "capacity": 25
+      },
+      "P2": {
+        "minRaw": 754.2,
+        "maxRaw": 1500.3,
+        "min20": 8.38,
+        "max20": 16.67,
+        "applicants": 67,
+        "capacity": 31
+      },
+      "Q1": {
+        "minRaw": 974.7,
+        "maxRaw": 1316.79,
+        "min20": 10.83,
+        "max20": 14.631,
+        "applicants": 420,
+        "capacity": 69
+      },
+      "Q2": {
+        "minRaw": 873.99,
+        "maxRaw": 1133.46,
+        "min20": 9.711,
+        "max20": 12.594,
+        "applicants": 35,
+        "capacity": 35
+      }
+    },
+    "2025-2": {
+      "A1": {
+        "minRaw": 1135.8,
+        "maxRaw": 1357.65,
+        "min20": 12.62,
+        "max20": 15.085,
+        "applicants": 424,
+        "capacity": 58
+      },
+      "A2": {
+        "minRaw": 825.57,
+        "maxRaw": 1176.57,
+        "min20": 9.173,
+        "max20": 13.073,
+        "applicants": 14,
+        "capacity": 33
+      },
+      "N6": {
+        "minRaw": 1009.17,
+        "maxRaw": 1226.43,
+        "min20": 11.213,
+        "max20": 13.627,
+        "applicants": 140,
+        "capacity": 30
+      },
+      "N1": {
+        "minRaw": 804.6,
+        "maxRaw": 1095.57,
+        "min20": 8.94,
+        "max20": 12.173,
+        "applicants": 60,
+        "capacity": 26
+      },
+      "N5": {
+        "minRaw": 828,
+        "maxRaw": 1135.8,
+        "min20": 9.2,
+        "max20": 12.62,
+        "applicants": 49,
+        "capacity": 25
+      },
+      "N2": {
+        "minRaw": 800.37,
+        "maxRaw": 1364.4,
+        "min20": 8.893,
+        "max20": 15.16,
+        "applicants": 37,
+        "capacity": 26
+      },
+      "N3": {
+        "minRaw": 807.03,
+        "maxRaw": 1193.4,
+        "min20": 8.967,
+        "max20": 13.26,
+        "applicants": 53,
+        "capacity": 35
+      },
+      "S3": {
+        "minRaw": 876.6,
+        "maxRaw": 1195.2,
+        "min20": 9.74,
+        "max20": 13.28,
+        "applicants": 130,
+        "capacity": 43
+      },
+      "S2": {
+        "minRaw": 799.83,
+        "maxRaw": 1042.83,
+        "min20": 8.887,
+        "max20": 11.587,
+        "applicants": 55,
+        "capacity": 36
+      },
+      "S1": {
+        "minRaw": 796.77,
+        "maxRaw": 1194.57,
+        "min20": 8.853,
+        "max20": 13.273,
+        "applicants": 90,
+        "capacity": 40
+      },
+      "C1": {
+        "minRaw": 1213.83,
+        "maxRaw": 1464.03,
+        "min20": 13.487,
+        "max20": 16.267,
+        "applicants": 606,
+        "capacity": 108
+      },
+      "L4": {
+        "minRaw": 1086.03,
+        "maxRaw": 1443.6,
+        "min20": 12.067,
+        "max20": 16.04,
+        "applicants": 149,
+        "capacity": 39
+      },
+      "L3": {
+        "minRaw": 965.43,
+        "maxRaw": 1460.43,
+        "min20": 10.727,
+        "max20": 16.227,
+        "applicants": 90,
+        "capacity": 38
+      },
+      "L1": {
+        "minRaw": 1034.37,
+        "maxRaw": 1316.97,
+        "min20": 11.493,
+        "max20": 14.633,
+        "applicants": 130,
+        "capacity": 41
+      },
+      "L2": {
+        "minRaw": 1089.63,
+        "maxRaw": 1492.2,
+        "min20": 12.107,
+        "max20": 16.58,
+        "applicants": 168,
+        "capacity": 40
+      },
+      "E1": {
+        "minRaw": 1003.23,
+        "maxRaw": 1559.43,
+        "min20": 11.147,
+        "max20": 17.327,
+        "applicants": 253,
+        "capacity": 51
+      },
+      "E3": {
+        "minRaw": 796.23,
+        "maxRaw": 1159.83,
+        "min20": 8.847,
+        "max20": 12.887,
+        "applicants": 99,
+        "capacity": 44
+      },
+      "G3": {
+        "minRaw": 1066.23,
+        "maxRaw": 1328.4,
+        "min20": 11.847,
+        "max20": 14.76,
+        "applicants": 256,
+        "capacity": 37
+      },
+      "G1": {
+        "minRaw": 853.2,
+        "maxRaw": 1328.4,
+        "min20": 9.48,
+        "max20": 14.76,
+        "applicants": 82,
+        "capacity": 29
+      },
+      "G2": {
+        "minRaw": 837.63,
+        "maxRaw": 1170.63,
+        "min20": 9.307,
+        "max20": 13.007,
+        "applicants": 69,
+        "capacity": 39
+      },
+      "I2": {
+        "minRaw": 1223.37,
+        "maxRaw": 1586.43,
+        "min20": 13.593,
+        "max20": 17.627,
+        "applicants": 575,
+        "capacity": 63
+      },
+      "I3": {
+        "minRaw": 1190.97,
+        "maxRaw": 1573.2,
+        "min20": 13.233,
+        "max20": 17.48,
+        "applicants": 240,
+        "capacity": 30
+      },
+      "I1": {
+        "minRaw": 1141.83,
+        "maxRaw": 1426.23,
+        "min20": 12.687,
+        "max20": 15.847,
+        "applicants": 298,
+        "capacity": 62
+      },
+      "M7": {
+        "minRaw": 1200.6,
+        "maxRaw": 1404.63,
+        "min20": 13.34,
+        "max20": 15.607,
+        "applicants": 226,
+        "capacity": 32
+      },
+      "M3": {
+        "minRaw": 1068.03,
+        "maxRaw": 1320.57,
+        "min20": 11.867,
+        "max20": 14.673,
+        "applicants": 177,
+        "capacity": 39
+      },
+      "M4": {
+        "minRaw": 1015.2,
+        "maxRaw": 1511.37,
+        "min20": 11.28,
+        "max20": 16.793,
+        "applicants": 120,
+        "capacity": 39
+      },
+      "M6": {
+        "minRaw": 1188.63,
+        "maxRaw": 1501.2,
+        "min20": 13.207,
+        "max20": 16.68,
+        "applicants": 336,
+        "capacity": 41
+      },
+      "M5": {
+        "minRaw": 855.63,
+        "maxRaw": 1200.6,
+        "min20": 9.507,
+        "max20": 13.34,
+        "applicants": 49,
+        "capacity": 27
+      },
+      "P3": {
+        "minRaw": 798.57,
+        "maxRaw": 1005.57,
+        "min20": 8.873,
+        "max20": 11.173,
+        "applicants": 82,
+        "capacity": 25
+      },
+      "P2": {
+        "minRaw": 883.8,
+        "maxRaw": 1116,
+        "min20": 9.82,
+        "max20": 12.4,
+        "applicants": 100,
+        "capacity": 28
+      },
+      "Q1": {
+        "minRaw": 1012.77,
+        "maxRaw": 1361.97,
+        "min20": 11.253,
+        "max20": 15.133,
+        "applicants": 222,
+        "capacity": 46
+      },
+      "Q2": {
+        "minRaw": 844.2,
+        "maxRaw": 1002.6,
+        "min20": 9.38,
+        "max20": 11.14,
+        "applicants": 49,
+        "capacity": 25
+      }
+    },
+    "2026-1": {
+      "A1": {
+        "minRaw": 1147.8,
+        "maxRaw": 1692,
+        "min20": 12.753333,
+        "max20": 18.8,
+        "applicants": null,
+        "capacity": null
+      },
+      "N6": {
+        "minRaw": 1074.6,
+        "maxRaw": 1336.8,
+        "min20": 11.94,
+        "max20": 14.853333,
+        "applicants": null,
+        "capacity": null
+      },
+      "N1": {
+        "minRaw": 975,
+        "maxRaw": 1357.8,
+        "min20": 10.833333,
+        "max20": 15.086667,
+        "applicants": null,
+        "capacity": null
+      },
+      "M7": {
+        "minRaw": 1231.2,
+        "maxRaw": 1502.4,
+        "min20": 13.68,
+        "max20": 16.693333,
+        "applicants": null,
+        "capacity": null
+      },
+      "S3": {
+        "minRaw": 846,
+        "maxRaw": 1140.6,
+        "min20": 9.4,
+        "max20": 12.673333,
+        "applicants": null,
+        "capacity": null
+      },
+      "L5": {
+        "minRaw": 858,
+        "maxRaw": 1515.6,
+        "min20": 9.533333,
+        "max20": 16.84,
+        "applicants": null,
+        "capacity": null
+      },
+      "C1": {
+        "minRaw": 1190.4,
+        "maxRaw": 1519.8,
+        "min20": 13.226667,
+        "max20": 16.886667,
+        "applicants": null,
+        "capacity": null
+      },
+      "L4": {
+        "minRaw": 1061.4,
+        "maxRaw": 1401.6,
+        "min20": 11.793333,
+        "max20": 15.573333,
+        "applicants": null,
+        "capacity": null
+      },
+      "S2": {
+        "minRaw": 853.8,
+        "maxRaw": 1008,
+        "min20": 9.486667,
+        "max20": 11.2,
+        "applicants": null,
+        "capacity": null
+      },
+      "I4": {
+        "minRaw": 1079.4,
+        "maxRaw": 1450.2,
+        "min20": 11.993333,
+        "max20": 16.113333,
+        "applicants": null,
+        "capacity": null
+      },
+      "G3": {
+        "minRaw": 1053,
+        "maxRaw": 1452.6,
+        "min20": 11.7,
+        "max20": 16.14,
+        "applicants": null,
+        "capacity": null
+      },
+      "P3": {
+        "minRaw": 850.2,
+        "maxRaw": 1320,
+        "min20": 9.446667,
+        "max20": 14.666667,
+        "applicants": null,
+        "capacity": null
+      },
+      "I2": {
+        "minRaw": 1261.8,
+        "maxRaw": 1533.6,
+        "min20": 14.02,
+        "max20": 17.04,
+        "applicants": null,
+        "capacity": null
+      },
+      "I3": {
+        "minRaw": 1285.2,
+        "maxRaw": 1692,
+        "min20": 14.28,
+        "max20": 18.8,
+        "applicants": null,
+        "capacity": null
+      },
+      "L3": {
+        "minRaw": 936,
+        "maxRaw": 1285.2,
+        "min20": 10.4,
+        "max20": 14.28,
+        "applicants": null,
+        "capacity": null
+      },
+      "E1": {
+        "minRaw": 991.8,
+        "maxRaw": 1353.6,
+        "min20": 11.02,
+        "max20": 15.04,
+        "applicants": null,
+        "capacity": null
+      },
+      "L1": {
+        "minRaw": 1039.2,
+        "maxRaw": 1228.8,
+        "min20": 11.546667,
+        "max20": 13.653333,
+        "applicants": null,
+        "capacity": null
+      },
+      "L2": {
+        "minRaw": 1095.6,
+        "maxRaw": 1576.2,
+        "min20": 12.173333,
+        "max20": 17.513333,
+        "applicants": null,
+        "capacity": null
+      },
+      "E3": {
+        "minRaw": 850.2,
+        "maxRaw": 1311.6,
+        "min20": 9.446667,
+        "max20": 14.573333,
+        "applicants": null,
+        "capacity": null
+      },
+      "N5": {
+        "minRaw": 876.6,
+        "maxRaw": 1552.8,
+        "min20": 9.74,
+        "max20": 17.253333,
+        "applicants": null,
+        "capacity": null
+      },
+      "G1": {
+        "minRaw": 853.8,
+        "maxRaw": 1407.6,
+        "min20": 9.486667,
+        "max20": 15.64,
+        "applicants": null,
+        "capacity": null
+      },
+      "I1": {
+        "minRaw": 1160.4,
+        "maxRaw": 1401,
+        "min20": 12.893333,
+        "max20": 15.566667,
+        "applicants": null,
+        "capacity": null
+      },
+      "M3": {
+        "minRaw": 1060.8,
+        "maxRaw": 1477.2,
+        "min20": 11.786667,
+        "max20": 16.413333,
+        "applicants": null,
+        "capacity": null
+      },
+      "M4": {
+        "minRaw": 997.2,
+        "maxRaw": 1420.2,
+        "min20": 11.08,
+        "max20": 15.78,
+        "applicants": null,
+        "capacity": null
+      },
+      "M6": {
+        "minRaw": 1226.4,
+        "maxRaw": 1647.6,
+        "min20": 13.626667,
+        "max20": 18.306667,
+        "applicants": null,
+        "capacity": null
+      },
+      "G2": {
+        "minRaw": 855.6,
+        "maxRaw": 1350,
+        "min20": 9.506667,
+        "max20": 15,
+        "applicants": null,
+        "capacity": null
+      },
+      "M5": {
+        "minRaw": 1003.8,
+        "maxRaw": 1285.2,
+        "min20": 11.153333,
+        "max20": 14.28,
+        "applicants": null,
+        "capacity": null
+      },
+      "P2": {
+        "minRaw": 883.8,
+        "maxRaw": 1539.6,
+        "min20": 9.82,
+        "max20": 17.106667,
+        "applicants": null,
+        "capacity": null
+      },
+      "Q1": {
+        "minRaw": 849,
+        "maxRaw": 1369.8,
+        "min20": 9.433333,
+        "max20": 15.22,
+        "applicants": null,
+        "capacity": null
+      },
+      "S1": {
+        "minRaw": 856.8,
+        "maxRaw": 1162.8,
+        "min20": 9.52,
+        "max20": 12.92,
+        "applicants": null,
+        "capacity": null
+      },
+      "Q2": {
+        "minRaw": 892.8,
+        "maxRaw": 1524.6,
+        "min20": 9.92,
+        "max20": 16.94,
+        "applicants": null,
+        "capacity": null
+      },
+      "N2": {
+        "minRaw": 895.8,
+        "maxRaw": 1202.4,
+        "min20": 9.953333,
+        "max20": 13.36,
+        "applicants": null,
+        "capacity": null
+      },
+      "N3": {
+        "minRaw": 859.2,
+        "maxRaw": 1243.2,
+        "min20": 9.546667,
+        "max20": 13.813333,
+        "applicants": null,
+        "capacity": null
+      },
+      "A2": {
+        "minRaw": 848.4,
+        "maxRaw": 1131,
+        "min20": 9.426667,
+        "max20": 12.566667,
+        "applicants": null,
+        "capacity": null
+      }
+    },
+    "2026-2": {
+      "I1": {
+        "minRaw": 1069.2,
+        "maxRaw": 1601.4,
+        "min20": 11.88,
+        "max20": 17.793333,
+        "applicants": null,
+        "capacity": 37
+      },
+      "E1": {
+        "minRaw": 932.4,
+        "maxRaw": 1564.8,
+        "min20": 10.36,
+        "max20": 17.386667,
+        "applicants": null,
+        "capacity": 29
+      },
+      "M6": {
+        "minRaw": 1191.6,
+        "maxRaw": 1538.4,
+        "min20": 13.24,
+        "max20": 17.093333,
+        "applicants": null,
+        "capacity": 32
+      },
+      "L2": {
+        "minRaw": 916.8,
+        "maxRaw": 1493.4,
+        "min20": 10.186667,
+        "max20": 16.593333,
+        "applicants": null,
+        "capacity": 29
+      },
+      "I3": {
+        "minRaw": 1179.6,
+        "maxRaw": 1470.6,
+        "min20": 13.106667,
+        "max20": 16.34,
+        "applicants": null,
+        "capacity": 18
+      },
+      "L1": {
+        "minRaw": 870,
+        "maxRaw": 1435.2,
+        "min20": 9.666667,
+        "max20": 15.946667,
+        "applicants": null,
+        "capacity": 30
+      },
+      "I4": {
+        "minRaw": 1187.4,
+        "maxRaw": 1425,
+        "min20": 13.193333,
+        "max20": 15.833333,
+        "applicants": null,
+        "capacity": 17
+      },
+      "I2": {
+        "minRaw": 1209,
+        "maxRaw": 1422.6,
+        "min20": 13.433333,
+        "max20": 15.806667,
+        "applicants": null,
+        "capacity": 38
+      },
+      "M7": {
+        "minRaw": 1166.4,
+        "maxRaw": 1422,
+        "min20": 12.96,
+        "max20": 15.8,
+        "applicants": null,
+        "capacity": 21
+      },
+      "M3": {
+        "minRaw": 1104.6,
+        "maxRaw": 1403.4,
+        "min20": 12.273333,
+        "max20": 15.593333,
+        "applicants": null,
+        "capacity": 29
+      },
+      "C1": {
+        "minRaw": 1132.2,
+        "maxRaw": 1403.4,
+        "min20": 12.58,
+        "max20": 15.593333,
+        "applicants": null,
+        "capacity": 71
+      },
+      "L3": {
+        "minRaw": 903,
+        "maxRaw": 1376.4,
+        "min20": 10.033333,
+        "max20": 15.293333,
+        "applicants": null,
+        "capacity": 30
+      },
+      "M4": {
+        "minRaw": 1041.6,
+        "maxRaw": 1308.6,
+        "min20": 11.573333,
+        "max20": 14.54,
+        "applicants": null,
+        "capacity": 35
+      },
+      "L4": {
+        "minRaw": 1048.8,
+        "maxRaw": 1285.2,
+        "min20": 11.653333,
+        "max20": 14.28,
+        "applicants": null,
+        "capacity": 29
+      },
+      "Q1": {
+        "minRaw": 802.8,
+        "maxRaw": 1279.2,
+        "min20": 8.92,
+        "max20": 14.213333,
+        "applicants": null,
+        "capacity": 53
+      },
+      "L5": {
+        "minRaw": 838.2,
+        "maxRaw": 1263,
+        "min20": 9.313333,
+        "max20": 14.033333,
+        "applicants": null,
+        "capacity": 27
+      },
+      "N6": {
+        "minRaw": 993.6,
+        "maxRaw": 1254,
+        "min20": 11.04,
+        "max20": 13.933333,
+        "applicants": null,
+        "capacity": 15
+      },
+      "G3": {
+        "minRaw": 1009.2,
+        "maxRaw": 1253.4,
+        "min20": 11.213333,
+        "max20": 13.926667,
+        "applicants": null,
+        "capacity": 21
+      },
+      "E3": {
+        "minRaw": 858.6,
+        "maxRaw": 1237.2,
+        "min20": 9.54,
+        "max20": 13.746667,
+        "applicants": null,
+        "capacity": 34
+      },
+      "A1": {
+        "minRaw": 927,
+        "maxRaw": 1235.4,
+        "min20": 10.3,
+        "max20": 13.726667,
+        "applicants": null,
+        "capacity": 34
+      },
+      "M5": {
+        "minRaw": 856.8,
+        "maxRaw": 1189.2,
+        "min20": 9.52,
+        "max20": 13.213333,
+        "applicants": null,
+        "capacity": 19
+      },
+      "N5": {
+        "minRaw": 843.6,
+        "maxRaw": 1179.6,
+        "min20": 9.373333,
+        "max20": 13.106667,
+        "applicants": null,
+        "capacity": 14
+      },
+      "P3": {
+        "minRaw": 816,
+        "maxRaw": 1168.2,
+        "min20": 9.066667,
+        "max20": 12.98,
+        "applicants": null,
+        "capacity": 10
+      },
+      "S3": {
+        "minRaw": 849,
+        "maxRaw": 1166.4,
+        "min20": 9.433333,
+        "max20": 12.96,
+        "applicants": null,
+        "capacity": 23
+      },
+      "N1": {
+        "minRaw": 816,
+        "maxRaw": 1154.4,
+        "min20": 9.066667,
+        "max20": 12.826667,
+        "applicants": null,
+        "capacity": 15
+      },
+      "S1": {
+        "minRaw": 808.2,
+        "maxRaw": 1147.2,
+        "min20": 8.98,
+        "max20": 12.746667,
+        "applicants": null,
+        "capacity": 22
+      },
+      "G2": {
+        "minRaw": 832.8,
+        "maxRaw": 1141.2,
+        "min20": 9.253333,
+        "max20": 12.68,
+        "applicants": null,
+        "capacity": 29
+      },
+      "Q2": {
+        "minRaw": 897.6,
+        "maxRaw": 1135.2,
+        "min20": 9.973333,
+        "max20": 12.613333,
+        "applicants": null,
+        "capacity": 2
+      },
+      "N2": {
+        "minRaw": 828.6,
+        "maxRaw": 1111.2,
+        "min20": 9.206667,
+        "max20": 12.346667,
+        "applicants": null,
+        "capacity": 15
+      },
+      "S2": {
+        "minRaw": 807,
+        "maxRaw": 1057.8,
+        "min20": 8.966667,
+        "max20": 11.753333,
+        "applicants": null,
+        "capacity": 11
+      },
+      "P2": {
+        "minRaw": 826.8,
+        "maxRaw": 1057.2,
+        "min20": 9.186667,
+        "max20": 11.746667,
+        "applicants": null,
+        "capacity": 8
+      },
+      "G1": {
+        "minRaw": 818.4,
+        "maxRaw": 1048.8,
+        "min20": 9.093333,
+        "max20": 11.653333,
+        "applicants": null,
+        "capacity": 31
+      },
+      "A2": {
+        "minRaw": 829.2,
+        "maxRaw": 1020,
+        "min20": 9.213333,
+        "max20": 11.333333,
+        "applicants": null,
+        "capacity": 24
+      },
+      "N3": {
+        "minRaw": 801,
+        "maxRaw": 881.4,
+        "min20": 8.9,
+        "max20": 9.793333,
+        "applicants": null,
+        "capacity": 5
+      }
+    }
+  },
+  "sources": {
+    "primary": "https://universetostudy.com/admision",
+    "officialUrls": {
+      "2022-2": "https://admision.uni.edu.pe/wp-content/uploads/2025/08/Estadisticas_2022-2.pdf",
+      "2023-1": "https://admision.uni.edu.pe/wp-content/uploads/2023/07/Estadisticas-2023-1-1.pdf",
+      "2023-2": "https://admision.uni.edu.pe/wp-content/uploads/2025/03/Estadisticas_2023-2.pdf",
+      "2024-1": "https://admision.uni.edu.pe/wp-content/uploads/2025/03/Estadisticas_2024-1.pdf",
+      "2024-2": "https://admision.uni.edu.pe/wp-content/uploads/2025/03/Estadisticas_2024-2.pdf",
+      "2025-1": "https://admision.uni.edu.pe/wp-content/uploads/2025/03/Estadisticas_2025-1.pdf",
+      "2025-2": "https://admision.uni.edu.pe/wp-content/uploads/2025/09/Estadisticas_2025-2.pdf",
+      "2026-1": "https://admision.uni.edu.pe/wp-content/uploads/2026/01/CUADRO-DE-VACANTES-2026-1-AVL-12_01R.pdf",
+      "2026-2": "https://puntajes.admision.uni.edu.pe/admision-concurso-2026-2.html"
+    }
+  }
+}

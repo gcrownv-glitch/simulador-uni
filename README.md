@@ -1,0 +1,78 @@
+# Simulador UNI · IEN UNI, Admisión Ordinario, CEPRE-UNI y Exámenes Pasados
+
+Aplicación web estática (sin dependencias ni build step) inspirada en la Calculadora PRE de UNIverse, adaptada con soporte completo para:
+
+1. **Simulador IEN UNI (Ingreso Escolar Nacional)**:
+   - Simulación **por preguntas (60 preguntas en 3 bloques / 14 cursos)** o **por puntaje directo (`/600` o `/20`)**.
+   - Dos reglas de calificación (`Uniforme +10 / -2` o `3 Bloques de 200 pts`).
+   - Comparación directa contra **cortes históricos reales IEN UNI (2023-1, 2024-1, 2025-1)** por especialidad y ámbito (**Todos**, **Lima Metropolitana y Callao**, **Regiones y Lima Provincias**).
+   - Vacantes oficiales **IEN 2027-1** (`LM+C`, `OR+LP`, `Beca 18`) y percentil calculado sobre la distribución real del **Simulacro Oficial IEN 2027-1** (`n = 2,781` participantes).
+2. **Simulador Admisión Ordinario UNI**:
+   - Ingreso por puntaje (`0–600` por prueba, `/1800`) o por preguntas (`100 / 40 / 40`), proyección parcial, nota requerida en exámenes restantes y modelo **Meta 2027-1** con cortes reales `2022-2` a `2026-2`.
+3. **Calculadora CEPRE-UNI (Ciclo Pre)**:
+   - Regla oficial de 10 evaluaciones con descarte automático de la práctica más baja (`1.ª–6.ª`), escala `/20` ↔ `/150`, fórmula **PAD (`3701`)** para Arquitectura y Urbanismo, sedes **Lima** y **Juliaca**, y cálculo de nota mínima necesaria.
+4. **Archivo de Exámenes Pasados IEN UNI (2007–2027)**:
+   - **47 documentos** organizados y filtrables por año, tipo (`Examen`, `Solucionario`, `Claves`) y fuente (`Oficial UNI`, `Saco Oliveros`, `ASEUNI`, `Delta`, `Pamer`, `Logical`, `Nostradamus`).
+   - Acceso directo a la carpeta maestra en Google Drive y al simulacro IEN 2027 en línea.
+
+---
+
+## Demo en vivo
+
+- **GitHub Pages:** _(se actualizará tras publicar)_
+
+---
+
+## Estructura del proyecto
+
+```text
+simulador-uni/
+├── index.html               # Interfaz principal (4 pestañas + tema oscuro/claro)
+├── css/
+│   └── styles.css           # Diseño minimalista responsivo
+├── js/
+│   ├── calc-engine.js       # Motor de cálculo puro (IEN, Ordinario, CEPRE-UNI)
+│   └── app.js               # Estado, gráficos, comparador de 34 carreras y archivo IEN
+├── data/
+│   ├── careers.json         # 34 carreras agrupadas por las 11 facultades UNI
+│   ├── ien_cutoffs.json     # Cortes reales IEN (2023-1..2025-1), vacantes 2027-1 y simulacro
+│   ├── ien_rules.json       # Estructura oficial 60 preguntas IEN, Ordinario y CEPRE
+│   ├── ien_exams.json       # 47 documentos históricos IEN UNI (2007–2027)
+│   ├── ordinario_cutoffs.json
+│   └── cepre_cutoffs.json
+├── docs/
+│   └── IEN_UNI_GUIA.md      # Guía en Markdown con tabla de cortes y exámenes IEN
+├── scripts/
+│   ├── fetch_uni_data.py    # Descarga fuentes públicas oficiales
+│   ├── fetch_datosabiertos.py
+│   ├── build_data.py        # Normaliza datasets y genera docs/IEN_UNI_GUIA.md
+│   └── validate_data.py     # Valida integridad de los JSON
+└── tests/
+    └── calc.test.mjs        # Pruebas unitarias (node --test)
+```
+
+---
+
+## Cómo ejecutar en local
+
+```bash
+# 1. Servir la web estática
+python -m http.server 8000
+
+# 2. Abrir en el navegador
+# http://localhost:8000
+
+# 3. Correr pruebas unitarias
+node --test tests/calc.test.mjs
+```
+
+---
+
+## Fuentes y atribución
+
+Los datos son 100 % reales y públicos, obtenidos sin inventar ni estimar cortes faltantes:
+
+- **Cortes históricos IEN UNI (2023-1 a 2025-1):** Microdatos oficiales de la UNI publicados en la [Plataforma Nacional de Datos Abiertos del Perú (`datosabiertos.gob.pe`)](https://www.datosabiertos.gob.pe/) bajo licencia **ODC-BY**.
+- **Vacantes IEN 2027-1 y sedes oficiales:** [Portal IEN Admisión UNI](https://ien.admision.uni.edu.pe/) y [Dirección de Admisión UNI](https://admision.uni.edu.pe/).
+- **Distribución Simulacro Oficial IEN 2027-1:** [`unimauro/uni-admision-stats`](https://github.com/unimauro/uni-admision-stats).
+- **Cortes Ordinario, CEPRE-UNI, estructura IEN 60 preguntas y archivo de exámenes pasados:** [`universetostudy.com`](https://universetostudy.com/).
