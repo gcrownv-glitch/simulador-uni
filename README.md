@@ -19,7 +19,8 @@ Aplicación web estática (sin dependencias ni build step) inspirada en la Calcu
 
 ## Demo en vivo
 
-- **GitHub Pages:** _(se actualizará tras publicar)_
+- **GitHub Pages:** https://gcrownv-glitch.github.io/simulador-uni/
+- **Repositorio:** https://github.com/gcrownv-glitch/simulador-uni
 
 ---
 
