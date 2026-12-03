@@ -8,6 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="./css/styles.css" />
 </head>
 <body>
@@ -325,6 +328,64 @@
     <section id="predictor-view" hidden>
       <div class="ia-kpi-grid" id="ia-kpis"></div>
 
+      <!-- 60 Predicted IEN 2027-1 Problems Interactive Simulator -->
+      <div class="card ia-section-card" id="ia-problems-card">
+        <div class="section-head comparator-head">
+          <div>
+            <h2>60 Problemas Predichos · Examen Tipo IEN UNI 2027-1</h2>
+            <p class="muted-sm">Estructura real (28 Aptitud/Hum · 16 Física/Química · 16 Matemática) basada en los temas de mayor probabilidad ML y arquetipos repetidos. Calificación oficial: +10 / -2 / 0.</p>
+          </div>
+          <div class="banner-actions">
+            <button type="button" class="btn-outline" id="ia-prob-toggle-sol">Mostrar todas las soluciones</button>
+            <button type="button" class="btn-ghost" id="ia-prob-reset">Reiniciar intentos</button>
+          </div>
+        </div>
+
+        <div class="prob-score-bar" id="ia-prob-scorebar">
+          <div class="prob-score-stats">
+            <span class="prob-stat">Respondidas: <strong id="prob-answered">0 / 60</strong></span>
+            <span class="prob-stat is-good">Correctas: <strong id="prob-correct">0</strong></span>
+            <span class="prob-stat is-bad">Incorrectas: <strong id="prob-wrong">0</strong></span>
+            <span class="prob-stat is-accent">Puntaje IEN: <strong id="prob-score">0 / 600</strong> (<span id="prob-score20">0.00 / 20</span>)</span>
+            <span class="percentile-badge" id="prob-percentile" hidden></span>
+          </div>
+          <button type="button" class="btn-primary" id="ia-prob-to-sim">Ver carreras con esta nota →</button>
+        </div>
+
+        <div class="filter-bar ia-filter-bar">
+          <input type="search" id="ia-prob-search" class="search-input" placeholder="Buscar problema por curso, tema o palabra clave…" />
+          <div class="seg seg-sm" id="ia-prob-mode-seg" role="group" aria-label="Filtro de área">
+            <button type="button" class="seg-btn is-active" data-prob-filter="all" aria-pressed="true">Todos (60)</button>
+            <button type="button" class="seg-btn" data-prob-filter="logica_rm" aria-pressed="false">Lógico/RM (10)</button>
+            <button type="button" class="seg-btn" data-prob-filter="rv" aria-pressed="false">RV (11)</button>
+            <button type="button" class="seg-btn" data-prob-filter="humanidades" aria-pressed="false">Humanidades (7)</button>
+            <button type="button" class="seg-btn" data-prob-filter="fisica" aria-pressed="false">Física (8)</button>
+            <button type="button" class="seg-btn" data-prob-filter="quimica" aria-pressed="false">Química (8)</button>
+            <button type="button" class="seg-btn" data-prob-filter="matematica" aria-pressed="false">Matemática (16)</button>
+          </div>
+        </div>
+
+        <div class="prob-list" id="ia-problems-list"></div>
+      </div>
+
+      <!-- 86 Recurring Archetypes + 16 Literal Repeats -->
+      <div class="card ia-section-card" id="ia-archetypes-card">
+        <div class="section-head comparator-head">
+          <div>
+            <h2>86 Arquetipos de Problemas Repetidos + 16 Preguntas Literales</h2>
+            <p class="muted-sm">Patrones específicos de enunciado y datos que se repiten ciclo tras ciclo en CEPRE-UNI y Admisión UNI.</p>
+          </div>
+        </div>
+        <div class="filter-bar ia-filter-bar">
+          <input type="search" id="ia-arch-search" class="search-input" placeholder="Buscar arquetipo (ej. tubo en U, estequiometría, dominio, arcotangentes)…" />
+          <select id="ia-arch-course" class="select-sm">
+            <option value="all">Todos los cursos</option>
+          </select>
+        </div>
+        <div class="arch-grid" id="ia-arch-grid"></div>
+        <div class="repeats-box" id="ia-repeats-box"></div>
+      </div>
+
       <!-- 10-Day Pareto Plan -->
       <div class="card ia-section-card">
         <div class="section-head comparator-head">
@@ -456,7 +517,8 @@
       </div>
       <div class="footer-links">
         <a href="./docs/IEN_UNI_GUIA.md" target="_blank" rel="noopener noreferrer">Guía IEN</a> ·
-        <a href="./docs/ANALISIS_PATRONES_IEN.md" target="_blank" rel="noopener noreferrer">Informe IA (Markdown)</a>
+        <a href="./docs/ANALISIS_PATRONES_IEN.md" target="_blank" rel="noopener noreferrer">Informe IA</a> ·
+        <a href="./docs/PROBLEMAS_PREDICHOS_IEN_2027.md" target="_blank" rel="noopener noreferrer">60 Problemas (Markdown)</a>
       </div>
     </div>
   </footer>

@@ -215,3 +215,19 @@ test('Pattern ML & Cross-Modality datasets satisfy integrity invariants', () => 
   assert.ok(mc.microdataRowsAnalyzed > 60000);
   assert.ok(mc.pairwiseCorrelations.every((c) => c.pearsonR == null || (c.pearsonR >= -1 && c.pearsonR <= 1)));
 });
+
+test('Predicted IEN 2027-1 problems & 86 archetypes follow exact 28/16/16 structure', () => {
+  const pp = loadJson('predicted_problems.json');
+  assert.equal(pp.problems.length, 60);
+  assert.equal(pp.archetypes.length, 86);
+  assert.equal(pp.repeatedQuestions.length, 16);
+
+  const byBlock = pp.problems.reduce((acc, p) => {
+    acc[p.block] = (acc[p.block] || 0) + 1;
+    return acc;
+  }, {});
+  assert.equal(byBlock['Aptitud Académica y Humanidades'], 28);
+  assert.equal(byBlock['Física y Química'], 16);
+  assert.equal(byBlock['Matemática'], 16);
+  assert.ok(pp.problems.every((p) => p.options.length === 5 && p.answer >= 0 && p.answer <= 4));
+});

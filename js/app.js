@@ -86,6 +86,12 @@ function defaultState() {
       course: 'all',
       query: '',
       doneDays: [],
+      probFilter: 'all',
+      probSearch: '',
+      showAllSolutions: false,
+      probAnswers: {},
+      archCourse: 'all',
+      archSearch: '',
     },
     compSearch: '',
   };
@@ -93,6 +99,21 @@ function defaultState() {
 
 let state = defaultState();
 let DATA = null;
+
+function typesetMath(el) {
+  if (!el || typeof window.renderMathInElement !== 'function') return;
+  try {
+    window.renderMathInElement(el, {
+      delimiters: [
+        { left: '\\[', right: '\\]', display: true },
+        { left: '\\(', right: '\\)', display: false },
+      ],
+      throwOnError: false,
+    });
+  } catch {
+    // Ignore KaTeX edge errors
+  }
+}
 
 function loadSavedState() {
   try {
@@ -114,6 +135,7 @@ function loadSavedState() {
         ...state.predictor,
         ...raw.predictor,
         doneDays: Array.isArray(raw.predictor.doneDays) ? raw.predictor.doneDays : [],
+        probAnswers: raw.predictor.probAnswers && typeof raw.predictor.probAnswers === 'object' ? raw.predictor.probAnswers : {},
       };
     }
   } catch {
@@ -135,7 +157,10 @@ function saveState() {
       ien: state.ien,
       ordinario: state.ordinario,
       cepre: state.cepre,
-      predictor: { doneDays: state.predictor.doneDays },
+      predictor: {
+        doneDays: state.predictor.doneDays,
+        probAnswers: state.predictor.probAnswers,
+      },
     }));
   } catch {
     // Ignore private mode storage errors
@@ -157,6 +182,7 @@ async function loadAllData() {
     'ien_exams.json',
     'pattern_predictions.json',
     'modality_correlations.json',
+    'predicted_problems.json',
   ];
   const results = await Promise.all(
     files.map((f) => fetch(`./data/${f}`).then((r) => {
@@ -173,6 +199,7 @@ async function loadAllData() {
     exams: results[5],
     patterns: results[6],
     correlations: results[7],
+    predicted: results[8],
   };
 }
 
@@ -927,14 +954,14 @@ function renderPredictorView() {
 
   $('#ia-kpis').innerHTML = `
     <div class="card ia-kpi-card">
-      <div class="ia-kpi-label">ROC-AUC Modelo de Temas</div>
-      <div class="ia-kpi-val">${fmt(mv.rocAucEnsemble, 3)}</div>
-      <div class="ia-kpi-sub">Precisión Top-40: ${Math.round(mv.precisionAtTop40 * 100)}% fuera de muestra</div>
+      <div class="ia-kpi-label">Problemas y Patrones IA</div>
+      <div class="ia-kpi-val">${DATA.predicted.count} / ${DATA.predicted.archetypesCount}</div>
+      <div class="ia-kpi-sub">60 problemas predichos + 86 arquetipos repetidos</div>
     </div>
     <div class="card ia-kpi-card">
-      <div class="ia-kpi-label">Microdatos UNI analizados</div>
-      <div class="ia-kpi-val">${corr.microdataRowsAnalyzed.toLocaleString('es-PE')}</div>
-      <div class="ia-kpi-sub">Procesos 2021-1 a 2026-1 (todas las modalidades)</div>
+      <div class="ia-kpi-label">ROC-AUC Modelo de Temas</div>
+      <div class="ia-kpi-val">${fmt(mv.rocAucEnsemble, 3)}</div>
+      <div class="ia-kpi-sub">Precisión Top-40: ${Math.round(mv.precisionAtTop40 * 100)}% · ${corr.microdataRowsAnalyzed.toLocaleString('es-PE')} registros</div>
     </div>
     <div class="card ia-kpi-card">
       <div class="ia-kpi-label">Correlación IEN ↔ Ordinario</div>
@@ -947,6 +974,9 @@ function renderPredictorView() {
       <div class="ia-kpi-sub">±${fmt(cv.mae600, 1)} pts (/600) · LOO IEN 2025-1</div>
     </div>
   `;
+
+  renderIaProblems();
+  renderIaArchetypes();
 
   // 10-Day Pareto Plan
   const doneSet = new Set(state.predictor.doneDays);
@@ -1053,6 +1083,184 @@ function renderPredictorView() {
     `
     )
     .join('');
+}
+
+function computePredictedExamStats() {
+  const probs = DATA.predicted.problems;
+  const ans = state.predictor.probAnswers || {};
+  let answered = 0;
+  let correct = 0;
+  let wrong = 0;
+  const byBlock = {
+    aptitud_humanidades: { correct: 0, wrong: 0 },
+    fisica_quimica: { correct: 0, wrong: 0 },
+    matematica: { correct: 0, wrong: 0 },
+  };
+  for (const p of probs) {
+    const picked = ans[p.num];
+    if (typeof picked !== 'number') continue;
+    answered++;
+    const blkKey =
+      p.block === 'Aptitud Académica y Humanidades'
+        ? 'aptitud_humanidades'
+        : p.block === 'Física y Química'
+          ? 'fisica_quimica'
+          : 'matematica';
+    if (picked === p.answer) {
+      correct++;
+      byBlock[blkKey].correct++;
+    } else {
+      wrong++;
+      byBlock[blkKey].wrong++;
+    }
+  }
+  const raw = Math.max(0, correct * 10 - wrong * 2);
+  return { answered, correct, wrong, score600: raw, score20: raw / 30, byBlock };
+}
+
+function updateProbScoreBar() {
+  const st = computePredictedExamStats();
+  $('#prob-answered').textContent = `${st.answered} / 60`;
+  $('#prob-correct').textContent = `${st.correct}`;
+  $('#prob-wrong').textContent = `${st.wrong}`;
+  $('#prob-score').textContent = `${st.score600} / 600`;
+  $('#prob-score20').textContent = `${fmt(st.score20, 2)} / 20`;
+  const pct = st.answered > 0 ? computeIenPercentile(st.score600, DATA.ien.simulacro2027_1.histogram) : null;
+  const pctEl = $('#prob-percentile');
+  pctEl.hidden = pct == null;
+  if (pct != null) pctEl.textContent = `Percentil ${Math.round(pct)}% en Simulacro 2027-1`;
+}
+
+function renderIaProblems() {
+  updateProbScoreBar();
+  const f = state.predictor.probFilter;
+  const q = state.predictor.probSearch.trim().toLowerCase();
+  const ans = state.predictor.probAnswers || {};
+  const showAll = !!state.predictor.showAllSolutions;
+
+  $$('[data-prob-filter]').forEach((b) => {
+    const active = b.dataset.probFilter === f;
+    b.classList.toggle('is-active', active);
+    b.setAttribute('aria-pressed', active);
+  });
+  $('#ia-prob-toggle-sol').textContent = showAll ? 'Ocultar soluciones abiertas' : 'Mostrar todas las soluciones';
+
+  const matchesFilter = (p) => {
+    if (f === 'logica_rm') return p.courseId === 'logica' || p.courseId === 'razonamientomatematico';
+    if (f === 'rv') return p.courseId === 'razonamientoverbal';
+    if (f === 'humanidades') return ['historia', 'geografia', 'economia', 'psicologia', 'actualidad'].includes(p.courseId);
+    if (f === 'fisica') return p.courseId === 'fisica';
+    if (f === 'quimica') return p.courseId === 'quimica';
+    if (f === 'matematica') return ['aritmetica', 'algebra', 'geometria', 'trigonometria'].includes(p.courseId);
+    return true;
+  };
+
+  const filtered = DATA.predicted.problems.filter((p) => {
+    if (!matchesFilter(p)) return false;
+    if (q) {
+      const hay = `${p.num} ${p.courseName} ${p.topicTitle} ${p.archetype} ${p.statement}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  const listEl = $('#ia-problems-list');
+  listEl.innerHTML = filtered.length
+    ? filtered
+        .map((p) => {
+          const picked = ans[p.num];
+          const hasPicked = typeof picked === 'number';
+          return `
+          <article class="prob-card" data-prob-num="${p.num}">
+            <div class="prob-card-head">
+              <div class="prob-card-meta">
+                <span class="prob-num">P${p.num}</span>
+                <span class="type-badge">${esc(p.courseName)}</span>
+                <span class="type-badge">${esc(p.topicTitle)}</span>
+              </div>
+              <span class="prob-pill">Prob. IA ${fmt(p.mlProb, 1)}%</span>
+            </div>
+            <div class="prob-arch-tag">Patrón: ${esc(p.archetype)}</div>
+            <p class="prob-statement">${esc(p.statement)}</p>
+            <div class="prob-opts">
+              ${p.options
+                .map((opt, idx) => {
+                  const letter = 'ABCDE'[idx];
+                  let cls = '';
+                  if (hasPicked) {
+                    if (idx === p.answer) cls = 'is-right';
+                    else if (idx === picked) cls = 'is-wrong';
+                  }
+                  return `<button type="button" class="prob-opt ${cls}" data-prob-choice="${p.num}:${idx}"><b>${letter})</b> <span>${esc(opt)}</span></button>`;
+                })
+                .join('')}
+            </div>
+            <details class="prob-drawer" ${showAll || hasPicked ? 'open' : ''}>
+              <summary>Ver solución, fórmula clave y trampa UNI</summary>
+              <div class="prob-solution-body">
+                <p><strong>Clave:</strong> ${'ABCDE'[p.answer]}</p>
+                <p><strong>Fórmula / Método:</strong> ${esc(p.formula)}</p>
+                <p><strong>Trampa típica UNI:</strong> ${esc(p.trap)}</p>
+                <p><strong>Resolución:</strong> ${esc(p.solution)}</p>
+              </div>
+            </details>
+          </article>
+        `;
+        })
+        .join('')
+    : `<p class="muted-sm">No hay problemas que coincidan con el filtro actual.</p>`;
+
+  typesetMath(listEl);
+}
+
+function renderIaArchetypes() {
+  const crsSel = $('#ia-arch-course');
+  if (crsSel.options.length <= 1) {
+    const courses = [...new Set(DATA.predicted.archetypes.map((a) => `${a.courseId}|${a.courseName}`))];
+    crsSel.innerHTML =
+      '<option value="all">Todos los cursos</option>' +
+      courses
+        .map((c) => {
+          const [id, name] = c.split('|');
+          return `<option value="${esc(id)}">${esc(name)}</option>`;
+        })
+        .join('');
+    crsSel.value = state.predictor.archCourse;
+  }
+
+  const q = state.predictor.archSearch.trim().toLowerCase();
+  const cFilter = state.predictor.archCourse;
+  const filtered = DATA.predicted.archetypes.filter((a) => {
+    if (cFilter !== 'all' && a.courseId !== cFilter) return false;
+    if (q) {
+      const hay = `${a.courseName} ${a.name} ${a.hint} ${a.periods}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  $('#ia-arch-grid').innerHTML = filtered.slice(0, 30).map((a) => `
+    <article class="arch-card">
+      <div class="arch-top">
+        <span class="type-badge">${esc(a.courseName)}</span>
+        <span class="mono-muted">${a.totalQuestions} preg. · ${a.examsCount} exámenes</span>
+      </div>
+      <h4>${esc(a.name)}</h4>
+      <p class="arch-hint">${esc(a.hint)}${a.periods ? ` · Ciclos: ${esc(a.periods)}` : ''}</p>
+    </article>
+  `).join('') || '<p class="muted-sm">No se encontraron arquetipos con ese filtro.</p>';
+
+  $('#ia-repeats-box').innerHTML = `
+    <h3>16 Preguntas Repetidas Casi Literalmente en CEPRE-UNI / UNI</h3>
+    <ul class="repeats-list">
+      ${DATA.predicted.repeatedQuestions
+        .map(
+          (r) =>
+            `<li><strong>${esc(r.courseName)}:</strong> ${esc(r.question)} <span class="mono-muted">(${esc(r.where)})</span></li>`
+        )
+        .join('')}
+    </ul>
+  `;
 }
 
 function renderIaTopics() {
@@ -1502,6 +1710,70 @@ function bindEvents() {
     $('#career-select').value = state.career;
     saveState();
     renderIaCareerComparison();
+  });
+
+  // Predicted 60 Problems events
+  $('#ia-problems-list').addEventListener('click', (ev) => {
+    const btn = ev.target.closest('[data-prob-choice]');
+    if (!btn) return;
+    const [numStr, choiceStr] = btn.dataset.probChoice.split(':');
+    const num = Number(numStr);
+    const choice = Number(choiceStr);
+    if (state.predictor.probAnswers[num] === choice) {
+      delete state.predictor.probAnswers[num];
+    } else {
+      state.predictor.probAnswers[num] = choice;
+    }
+    saveState();
+    renderIaProblems();
+  });
+
+  $('#ia-prob-mode-seg').addEventListener('click', (ev) => {
+    const btn = ev.target.closest('[data-prob-filter]');
+    if (!btn) return;
+    state.predictor.probFilter = btn.dataset.probFilter;
+    renderIaProblems();
+  });
+
+  $('#ia-prob-search').addEventListener('input', (ev) => {
+    state.predictor.probSearch = ev.target.value;
+    renderIaProblems();
+  });
+
+  $('#ia-prob-toggle-sol').addEventListener('click', () => {
+    state.predictor.showAllSolutions = !state.predictor.showAllSolutions;
+    renderIaProblems();
+  });
+
+  $('#ia-prob-reset').addEventListener('click', () => {
+    state.predictor.probAnswers = {};
+    saveState();
+    renderIaProblems();
+  });
+
+  $('#ia-prob-to-sim').addEventListener('click', () => {
+    const st = computePredictedExamStats();
+    state.ien.mode = 'questions';
+    state.ien.presetId = 'uniforme';
+    state.ien.blocks = {
+      aptitud_humanidades: { ...st.byBlock.aptitud_humanidades },
+      fisica_quimica: { ...st.byBlock.fisica_quimica },
+      matematica: { ...st.byBlock.matematica },
+    };
+    state.tab = 'ien';
+    history.replaceState(null, '', '#ien');
+    saveState();
+    renderActiveTab();
+  });
+
+  $('#ia-arch-search').addEventListener('input', (ev) => {
+    state.predictor.archSearch = ev.target.value;
+    renderIaArchetypes();
+  });
+
+  $('#ia-arch-course').addEventListener('change', (ev) => {
+    state.predictor.archCourse = ev.target.value;
+    renderIaArchetypes();
   });
 }
 

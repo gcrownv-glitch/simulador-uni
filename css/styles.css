@@ -1480,6 +1480,225 @@ select {
   background: var(--good);
 }
 
+/* Predicted 60 Problems Interactive Runner */
+.prob-score-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
+  margin-top: 14px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.prob-score-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.prob-stat strong {
+  font-family: var(--font-mono);
+}
+
+.prob-stat.is-good strong {
+  color: var(--good);
+}
+
+.prob-stat.is-bad strong {
+  color: var(--bad);
+}
+
+.prob-stat.is-accent strong {
+  color: var(--accent);
+}
+
+.prob-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.prob-card {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+}
+
+.prob-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.prob-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.prob-num {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+}
+
+.prob-arch-tag {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.prob-statement {
+  font-size: 0.94rem;
+  line-height: 1.62;
+  margin: 0 0 12px;
+}
+
+.prob-opts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 8px;
+}
+
+.prob-opt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  font-size: 0.86rem;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.prob-opt:hover {
+  border-color: var(--border-strong);
+}
+
+.prob-opt b {
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+}
+
+.prob-opt.is-right {
+  border-color: var(--good);
+  background: var(--good-soft);
+}
+
+.prob-opt.is-right b {
+  color: var(--good);
+}
+
+.prob-opt.is-wrong {
+  border-color: var(--bad);
+  background: var(--bad-soft);
+}
+
+.prob-opt.is-wrong b {
+  color: var(--bad);
+}
+
+.prob-drawer {
+  margin-top: 10px;
+}
+
+.prob-drawer summary {
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent);
+  user-select: none;
+}
+
+.prob-solution-body {
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.prob-solution-body p {
+  margin: 0;
+}
+
+/* 86 Archetypes & 16 Repeats */
+.arch-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.arch-card {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+
+.arch-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.arch-card h4 {
+  margin: 0 0 4px;
+  font-size: 0.9rem;
+}
+
+.arch-hint {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.repeats-box {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.repeats-box h3 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+}
+
+.repeats-list {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 18px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
 @media (max-width: 960px) {
   .sim-grid,
   .lower-two-col,
@@ -1487,7 +1706,9 @@ select {
   .exams-grid,
   .ia-kpi-grid,
   .plan-grid,
-  .topics-ia-grid {
+  .topics-ia-grid,
+  .arch-grid,
+  .repeats-list {
     grid-template-columns: 1fr;
   }
 

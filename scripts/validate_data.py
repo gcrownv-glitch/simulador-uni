@@ -29,6 +29,7 @@ def main() -> None:
         "ien_exams.json",
         "pattern_predictions.json",
         "modality_correlations.json",
+        "predicted_problems.json",
     ]
     loaded = {}
     for f in files:
@@ -90,13 +91,23 @@ def main() -> None:
     for code in mc["careerForecasts"]:
         assert code in codes
 
+    # Check predicted_problems.json
+    pp = loaded["predicted_problems.json"]
+    assert pp["count"] == 60 and len(pp["problems"]) == 60
+    assert pp["archetypesCount"] == 86 and len(pp["archetypes"]) == 86
+    assert pp["repeatsCount"] == 16 and len(pp["repeatedQuestions"]) == 16
+    for pr in pp["problems"]:
+        assert len(pr["options"]) == 5 and 0 <= pr["answer"] <= 4
+
     print(
         f"VALIDATION PASSED: {len(careers)} careers, "
         f"{len(ien['cycles'])} IEN cycles, "
         f"{len(ord_d['cycles'])} Ordinario cycles, "
         f"{len(exams)} IEN exams, "
         f"{len(pat['topics'])} ML-scored topics, "
-        f"{mc['microdataRowsAnalyzed']} microdata rows."
+        f"{mc['microdataRowsAnalyzed']} microdata rows, "
+        f"{len(pp['problems'])} predicted problems, "
+        f"{len(pp['archetypes'])} archetypes."
     )
 
 
